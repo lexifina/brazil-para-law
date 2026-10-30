@@ -1,0 +1,696 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2021-141": {
+   "label": "Lei Complementar nº 141, de 2021",
+   "title": "Altera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-17",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei141_2021_95838.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-143": {
+   "label": "Lei Complementar nº 143, de 2021",
+   "title": "Altera o art. 11 da Lei Complementar n° 081, de 26 de abril de 2012, Lei Orgânica do Tribunal de Contas do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2021-12-28",
+   "published": "2021-12-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei143_2021_61475.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-145": {
+   "label": "Lei Complementar nº 145, de 2022",
+   "title": "Altera a Lei Complementar Estadual n° 133, de 06 de novembro de 2020, que trata sobre a destinação da compensação financeira pela Exploração de Recursos Minerais (CFEM), no Estado do Pará.",
+   "kind": "law",
+   "enacted": "2022-03-29",
+   "published": "2022-03-30",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei145_2022_46919.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-146": {
+   "label": "Lei Complementar nº 146, de 2022",
+   "title": "Dispõe sobre a revogação dos §§ 1° e 2° do art. 3° da Lei Complementar n° 14, de 17 de novembro de 1993.",
+   "kind": "law",
+   "enacted": "2022-05-11",
+   "published": "2022-05-13",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei146_2022_82451.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-147": {
+   "label": "Lei Complementar nº 147, de 2022",
+   "title": "Altera a Lei Complementar Estadual nº 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2022-05-16",
+   "published": "2022-05-18",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei147_2022_83647.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-148": {
+   "label": "Lei Complementar nº 148, de 2022",
+   "title": "Altera a Lei Complementar Estadual n° 039, de 9 de janeiro de 2002.",
+   "kind": "law",
+   "enacted": "2022-05-19",
+   "published": "2022-05-23",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei148_2022_42396.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-149": {
+   "label": "Lei Complementar nº 149, de 2022",
+   "title": "Altera dispositivos da Lei Complementar Estadual n° 142, de 16 de dezembro de 2021, e revoga a Lei Estadual n° 6.108, de 19 de janeiro de 1998.",
+   "kind": "law",
+   "enacted": "2022-05-20",
+   "published": "2022-05-27",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei149_2022_34477.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-150": {
+   "label": "Lei Complementar nº 150, de 2022",
+   "title": "Transforma cargos de provimento em comissão no quadro de servidores do Ministério Público do Estado do Pará (MPPA).",
+   "kind": "law",
+   "enacted": "2022-06-15",
+   "published": "2022-06-15",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei150_2022_33615.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-151": {
+   "label": "Lei Complementar nº 151, de 2022",
+   "title": "Altera dispositivos da Lei Complementar nº 09, de 27 de janeiro de 1992 - Lei Orgânica do Ministério Público de Contas do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2022-06-15",
+   "published": "2022-06-15",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei151_2022_41771.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-153": {
+   "label": "Lei Complementar nº 153, de 2022",
+   "title": "Altera a Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, que dispõe sobre a Organização Básica e fixa o efetivo da Polícia Militar do Pará (PMPA).",
+   "kind": "law",
+   "enacted": "2022-07-01",
+   "published": "2022-07-01",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei153_2022_79775.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2021-141",
+   "short": "LC 141/2021",
+   "title": "Lei Complementar nº 141, de 2021",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei141_2021_95838.pdf",
+   "first_law": "lc-2021-141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-17",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei141_2021_95838.pdf",
+     "sha256": "7459d1191e63cf6337006ec98fe771fde9a4350a117cfc874a60241fdc47b950",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLEIA LEGISLATIVA - ASSESORIA TÉCNICA\nLEI COMPLEMENTAR N° 141, DE 16 DE DEZEMBRO DE 2021.\nAltera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar Estadual no 022, de 15 de março de 1994, passa a vigorar com a seguinte redação:\n\"Art. 48. ........................\n§ 3° Concluída a primeira etapa do concurso, o candidato nela aprovado será convocado para a matrícula no curso de formação de Polícia Civil, observada a ordem de classificação e o número de vagas previstas no edital.\n§ 4° Os candidatos aprovados na primeira etapa e não convocados na forma do § 3° deste artigo poderão ser convocados para a matrícula em outra turma no curso de formação de Polícia Civil, durante o prazo de validade do concurso e observada a ordem de classificação, conforme critérios de conveniência e oportunidade da Administração Pública e disponibilidade orçamentária e financeira. ........................\n§ 6° A classificação final do candidato no concurso público será por turma, de acordo com a média geral das disciplinas do curso de formação de Polícia Civil.\n§ 7° A nota obtida no curso de formação, resultante da média geral das disciplinas, será obedecida para efeito de lotação dos candidatos aprovados na mesma turma. ........................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 16 de dezembro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.801, DE 17.12.2021.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-12-17; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-143",
+   "short": "LC 143/2021",
+   "title": "Lei Complementar nº 143, de 2021 (Altera o art. 11 da Lei Complementar n° 081, de 26 de abril de 2012, Lei Orgânica do Tribunal de Contas do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei143_2021_61475.pdf",
+   "first_law": "lc-2021-143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei143_2021_61475.pdf",
+     "sha256": "6cd7e144d44152bda83ddba162ed798a226e56b2d72cfe52f5e06d954b1453db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLEIA LEGISLATIVA - ASSESORIA TÉCNICA\nLEI COMPLEMENTAR Nº 143, DE 28 DE DEZEMBRO DE 2021.\nAltera o art. 11 da Lei Complementar n° 081, de 26 de abril de 2012, Lei Orgânica do Tribunal de Contas do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O caput do art. 11 da Lei Complementar n° 081, de 26 de abril de 2012, Lei Orgânica do Tribunal de Contas do Estado do Pará, passa a vigorar com a seguinte redação:\n\"Art. 11. O Presidente, o Vice-Presidente e o Corregedor serão eleitos por seus pares, conforme processo estabelecido no Regimento Interno, para mandato correspondente a 02 (dois) anos.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de dezembro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.815, DE 29.12.2021 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-12-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-145",
+   "short": "LC 145/2022",
+   "title": "Lei Complementar nº 145, de 2022",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei145_2022_46919.pdf",
+   "first_law": "lc-2022-145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei145_2022_46919.pdf",
+     "sha256": "9e06f90026e9ec51977889635d00db145889e8cf8577c98da86bbdca9802762a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 145, DE 29 DE MARÇO DE 2022.\nAltera a Lei Complementar Estadual n° 133, de 06 de novembro de 2020, que trata sobre a destinação da compensação financeira pela Exploração de Recursos Minerais (CFEM), no Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar Estadual n° 133, de 06 de novembro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 1° Dos recursos da compensação financeira pela Exploração de Recursos Minerais (CFEM), destinada ao Estado do Pará, ficam reservados, preferencialmente, pelo menos 20% (vinte por cento) a serem aplicados em atividades relativas à diversificação econômica, ao desenvolvimento mineral sustentável e ao desenvolvimento científico e tecnológico, conforme prevê o inciso V do § 6° do art. 2° da Lei Federal n° 8.001, de 13 de março de 1990. .......................................................................................................\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°-A O saldo financeiro decorrente dos recursos de que trata esta Lei Complementar e seus respectivos rendimentos de aplicação deverão ser restituídos integralmente ao caixa único do Tesouro Estadual, após a data limite para emissão de Nota de Empenho de Despesa.\n§ 1° Entende-se como data limite para emissão de empenho, aquela fixada em Decreto Estadual de Encerramento de Exercício e publicado, anualmente, em Diário Oficial.\n§ 2° Fica a Secretaria de Estado de Planejamento e Administração (SEPLAD), autorizada a utilizar os saldos disponíveis das dotações orçamentárias que trata esta Lei Complementar, para fins de abertura de créditos adicionais dos órgãos e entidades, ressalvadas as vedações a pagamentos de pessoal e serviços da dívida. ......................................................................................................\"\nArt. 2° Fica revogado o art. 2° da Lei Complementar Estadual n° 133, de 2020.\nArt. 3° Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo os seus efeitos a 10 de dezembro de 2021.\nPALÁCIO DO GOVERNO, 29 de março de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.913, DE 30/03/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-03-30; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-146",
+   "short": "LC 146/2022",
+   "title": "Lei Complementar nº 146, de 2022 (Dispõe sobre a revogação dos §§ 1° e 2° do art. 3° da Lei Complementar n° 14, de 17 de novembro de 1993.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei146_2022_82451.pdf",
+   "first_law": "lc-2022-146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-13",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei146_2022_82451.pdf",
+     "sha256": "1fc8763f0fbef5c9909aa2b0c5fbaf33b7bf6a5248d4cebc8b115b60688b82b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 146, DE 11 DE MAIO DE 2022.\nDispõe sobre a revogação dos §§ 1° e 2° do art. 3° da Lei Complementar n° 14, de 17 de novembro de 1993.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte lei complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Ficam revogados os §§ 1° e 2° do art. 3° da Lei Complementar n° 14, de 17 de novembro de 1993.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 11 de maio de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.969, DE 13/05/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-05-13; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-147",
+   "short": "LC 147/2022",
+   "title": "Lei Complementar nº 147, de 2022 (Altera a Lei Complementar Estadual nº 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei147_2022_83647.pdf",
+   "first_law": "lc-2022-147",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-18",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei147_2022_83647.pdf",
+     "sha256": "2a0871881e54ca0b4576ab338e1e8e01f3400e41cd8ce6be7cea81f843735dc1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 147, DE 16 DE MAIO DE 2022.\nAltera a Lei Complementar Estadual nº 131, de 16 de abril de 2020.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 131, de 16 de abril de 2020, passa a vigorar com a seguinte redação:\n\"Art. 2º-A Os servidores temporários contratados na forma do art. 2º desta Lei, após o término deste vínculo, poderão ser contratados na próxima vez, sem a observância do prazo de 6 (seis) meses do término da primeira contratação.\nParágrafo único. A dispensa do cumprimento do parágrafo único do art. 2º da Lei Complementar Estadual nº 07, de 25 de setembro de 1991, na forma prevista no caput deste artigo, não afasta o cumprimento das demais regras previstas na Lei Complementar Estadual nº 07, de 1991. ..............................\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 16 de maio de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.973, DE 18/05/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-05-18; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-148",
+   "short": "LC 148/2022",
+   "title": "Lei Complementar nº 148, de 2022 (Altera a Lei Complementar Estadual n° 039, de 9 de janeiro de 2002.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei148_2022_42396.pdf",
+   "first_law": "lc-2022-148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei148_2022_42396.pdf",
+     "sha256": "896e74961eba6e478f4d47c03df8339c99f58a412085eb9cc479bbd5ba16aa58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 148, DE 19 DE MAIO DE 2022.\nAltera a Lei Complementar Estadual n° 039, de 9 de janeiro de 2002.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar Estadual n° 039, de 9 de janeiro de 2002, passa a vigorar com a seguinte alteração:\n\"Art. 96. Os requisitos e critérios para a concessão de aposentadoria aos policiais civis atenderão ao que dispuser a legislação federal, sendo assegurado àqueles que tenham ingressado na Polícia Civil até a entrada em vigor da Emenda Constitucional n° 77, de 23 de dezembro de 2019, a paridade e integralidade dos proventos. ..............................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 19 de maio de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34. 798, DE 23/05/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-05-23; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-149",
+   "short": "LC 149/2022",
+   "title": "Lei Complementar nº 149, de 2022 (Altera dispositivos da Lei Complementar Estadual n° 142, de 16 de dezembro de 2021, e revoga a Lei Estadual n° 6.108, de 19 de janeiro de 1998.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei149_2022_34477.pdf",
+   "first_law": "lc-2022-149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-27",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei149_2022_34477.pdf",
+     "sha256": "e642c8d3e92ffb33b99033283d4e3df887e776c7804b151ac46300ad1c279188",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 149, DE 20 DE MAIO DE 2022.\nAltera dispositivos da Lei Complementar Estadual n° 142, de 16 de dezembro de 2021, e revoga a Lei Estadual n° 6.108, de 19 de janeiro de 1998.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar Estadual n° 142, de 16 de dezembro de 2021, passa a vigorar com a seguinte redação:\n\"TÍTULO II DA ASSISTÊNCIA AOS MILITARES, A SEUS DEPENDENTES E AOS BENEFICIÁRIOS DE PENSÃO MILITAR ESPECIAL\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "## CAPÍTULO I ........................................\nArt. 3° O Estado proporcionará assistência ao militar, aos seus dependentes e aos beneficiários de pensão militar especial, de acordo com as normas estabelecidas no presente Título.\n..............................................\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° A inscrição dos dependentes mencionados na alínea \"b\" do inciso II do caput do art. 4° e nos incisos I, II e III do § 1° do art. 4° desta Lei Complementar depende de comprovação dos requisitos especificados em relação a cada classe, devendo se fazer acompanhar dos documentos exigidos por regulamento.\n..............................................\n"
+      },
+      "art-0017-a": {
+       "label": "Art. 17-A",
+       "kind": "article",
+       "text": "## CAPÍTULO III .............................................\n## Seção I Do Funeral ..............................................\n## Seção II Do Auxílio-morte\nArt. 17-A. A cobertura por acidente de trabalho de que trata o inciso III do caput do art. 48 da Constituição Estadual será concedida aos beneficiários de pensão militar especial, sob a forma de auxílio-morte.\nParágrafo único. As expressões \"acidente de trabalho\" e \"acidente em serviço\" são equivalentes para fins de concessão do auxílio de que trata o caput deste artigo.\n"
+      },
+      "art-0017-b": {
+       "label": "Art. 17-B",
+       "kind": "article",
+       "text": "Art. 17-B. Os beneficiários de pensão militar especial farão jus ao pagamento de auxílio-morte no valor de R$ 70.000,00 (setenta mil reais), em parcela única, após o registro da pensão militar especial pelo Tribunal de Contas do Estado do Pará.\n§ 1° As despesas decorrentes do auxílio-morte serão de responsabilidade exclusiva do Estado do Pará, mediante a alocação de recursos ao Instituto de Gestão Previdenciária e de Proteção Social do Estado do Pará (IGEPPS), nos termos do art. 41 desta Lei Complementar.\n§ 2° O valor referido no caput deste artigo será objeto de rateio entre os beneficiários da pensão militar especial, na forma do art. 30 desta Lei Complementar.\n§ 3° Compete ao Instituto de Gestão Previdenciária e de Proteção Social do Estado do Pará (IGEPPS), a gestão, a concessão e o pagamento de auxílio-morte aos beneficiários de pensão militar especial. ..............................................\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. ..............................\n§ 1° O militar da ativa ou na inatividade não enquadrado no caput deste artigo terá tratamento e hospitalização custeados pelo Estado, na forma do regulamento.\n§ 2° Fica assegurado ao militar da ativa ou na inatividade o atendimento emergencial em hospitais da rede particular mais próxima do local de ocorrência de acidente em serviço, até a estabilização do seu quadro clínico, na ausência de hospitais das redes estadual e/ou municipal ou de hospitais conveniados ao Sistema Único de Saúde (SUS).\n§ 3° As despesas decorrentes do atendimento emergencial de que trata o § 2° deste artigo serão pagas pela respectiva Corporação Militar ao hospital da rede particular, após a apresentação de Nota Fiscal e/ou outros documentos relativos à prestação do serviço, nos quais constem a discriminação do gasto efetuado durante a internação no referido nosocômio, na forma do regulamento. ..............................................\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## TÍTULO III DA GESTÃO DAS RESERVAS REMUNERADAS, REFORMAS, AUXÍLIO- ACIDENTE E PENSÕES MILITARES\n## CAPÍTULO I ..............................................\nArt. 22. ..............................\nI - ......................................... ..............................................\nc) auxílio-acidente; ...............................................\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. ................................\nI - executar, coordenar e supervisionar os procedimentos operacionais de concessão de reserva remunerada, reforma, auxílio-acidente e pensão; ..............................................\nIII - processar a concessão e o pagamento de reserva remunerada, reforma, auxílio- acidente e pensão; ..............................................\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "## TÍTULO IV DA INATIVIDADE, DO AUXÍLIO-ACIDENTE E DA PENSÃO MILITAR ..............................................\nArt. 69. ...............................\nI - .........................................\na) ......................................... ..............................................\n2. Tenente-Coronel PM/BM - 65 anos; 3. Major PM/BM - 64 anos; 4. Capitão PM/BM - 56 anos; 5. 1° Tenente PM/BM - 56 anos; ou 6. 2° Tenente PM/BM - 56 anos;\nb) ......................................... 1. Capitão PM/BM - 65 anos; 2. 1° Tenente PM/BM - 65 anos; ou 3. 2° Tenente PM/BM - 65 anos; ou\nc) .........................................\n1. Subtenente PM/BM - 65 anos; 2. 1° Sargento PM/BM - 65 anos; 3. 2° Sargento PM/BM - 65 anos; 4. 3° Sargento PM/BM - 56 anos; 5. Cabo PM/BM - 56 anos; ou 6. Soldado PM/BM - 56 anos; ..............................................\nV - tomar posse em cargo, emprego ou função pública civil permanente, ressalvada a hipótese prevista no inciso XVI do caput do art. 37 da Constituição Federal, com prevalência da atividade militar;\nVI - ser diplomado em cargo eletivo, na forma prevista em lei; ou\nVII - atingir 35 (trinta e cinco) anos de efetivo serviço, independentemente dos limites de idade elencados no inciso I do caput deste artigo. ..............................................\n"
+      },
+      "art-0098-a": {
+       "label": "Art. 98-A",
+       "kind": "article",
+       "text": "## CAPÍTULO IV-A DO AUXÍLIO-ACIDENTE\nArt. 98-A. A cobertura por acidente de trabalho de que trata o inciso III do caput do art. 48 da Constituição Estadual será concedida ao militar reformado por incapacidade definitiva, em consequência de uma das hipóteses dos incisos I a IV do caput do art. 89 desta Lei Complementar, sob a forma de auxílio-acidente.\n§ 1° As expressões \"acidente de trabalho\" e \"acidente em serviço\" são equivalentes para fins de concessão do auxílio de que trata o caput deste artigo.\n§ 2° Para efeito de concessão de auxílio-acidente, considera-se acidente em serviço as hipóteses previstas no § 2° do art. 107 desta Lei Complementar.\n"
+      },
+      "art-0098-b": {
+       "label": "Art. 98-B",
+       "kind": "article",
+       "text": "Art. 98-B. O militar reformado por incapacidade definitiva, em consequência de uma das hipóteses dos incisos I a IV do caput do art. 89 desta Lei Complementar, fará jus ao pagamento de auxílio-acidente no valor de R$ 30.000,00 (trinta mil reais), em parcela única, após finalizada a apuração a que se refere o § 1° do art. 89 desta Lei Complementar.\nParágrafo único. As despesas decorrentes do auxílio-acidente serão de responsabilidade exclusiva do Estado do Pará, mediante a alocação de recursos ao Instituto de Gestão Previdenciária e de Proteção Social do Estado do Pará (IGEPPS), nos termos do art. 41 desta Lei Complementar.\n"
+      },
+      "art-0098-c": {
+       "label": "Art. 98-C",
+       "kind": "article",
+       "text": "Art. 98-C. Compete ao Instituto de Gestão Previdenciária e de Proteção Social do Estado do Pará (IGEPPS), a gestão, a concessão e o pagamento de auxílio-acidente, uma vez concluídos os procedimentos de reforma e a apuração a que se refere o § 1° do art. 89 desta Lei Complementar.\"\nArt. 2° Revogam-se:\nI - a Seção Única do Capítulo III do Título II da Lei Complementar Estadual n° 142, de 2021; e\nII - a Lei Estadual n° 6.108, de 19 de janeiro de 1998.\nArt. 3° Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos a 20 de dezembro de 2021.\nPALÁCIO DO GOVERNO, 20 de maio de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.986, DE 27/05/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-05-27; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-150",
+   "short": "LC 150/2022",
+   "title": "Lei Complementar nº 150, de 2022 (Transforma cargos de provimento em comissão no quadro de servidores do Ministério Público do Estado do Pará (MPPA).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei150_2022_33615.pdf",
+   "first_law": "lc-2022-150",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-15",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei150_2022_33615.pdf",
+     "sha256": "31b7f92c1d73df4133414f94d9a733375fb1bfc1cee3199a4ff7b48f2f22463d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 150, DE 15 DE JUNHO DE 2022.\nTransforma cargos de provimento em comissão no quadro de servidores do Ministério Público do Estado do Pará (MPPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam transformados no cargo de Assessor Ministerial - Bacharel em Direito os seguintes cargos de provimento em comissão no quadro de servidores do Ministério Público do Estado do Pará (MPPA):\nI - 119 (cento e dezenove) cargos de Assessor de Promotoria de Justiça de Primeira Entrância criados pela Lei Complementar Estadual nº 108, de 28 de novembro de 2016;\nII - 161 (cento e sessenta e um) cargos de Assessor de Promotoria de Justiça de Segunda Entrância criados pela Lei no 8.060, de 25 de setembro de 2014; e\nIII - 20 (vinte) cargos de Assessor de Promotoria de Justiça de Terceira Entrância criados pela Lei no 8.849, de 13 de maio de 2019.\n§ 1º Os cargos de Assessor Ministerial - Bacharel em Direito de que trata este artigo serão distribuídos nos órgãos de execução do MPPA por ato do Procurador-Geral de Justiça e seu provimento ocorrerá de acordo com as necessidades do serviço e a disponibilidade orçamentário-financeira da Instituição.\n§ 2º O Anexo II da Lei nº 5.856, de 18 de agosto de 1994, passa a vigorar com as alterações constantes no Anexo II desta Lei.\n§ 3º Os cargos de que trata este artigo terão as características e atribuições estabelecidas nos Anexos I, II e III desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam revogados o art. 2º da Lei Complementar nº 108, de 2016, o art. 4º da Lei nº 8.060, de 2014, e o art. 3º da Lei nº 8.849, de 2019.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará (MPPA), respeitado o limite total de despesas com pessoal estabelecido na Lei Complementar Federal nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o disposto no art. 169 da Constituição Federal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 15 de junho de 2022.\nHELDER BARBALHO\nGovernador do Estado\nANEXO I\nCargos e Funções acrescidos ao Anexo II da Lei nº 5.856, 18 de agosto de 1994 QUANTIDADE\nDENOMINAÇÃO DO CARGO OU\nFUNÇÃO\nCÓDIGO\n300\nAssessor Ministerial - Bacharel em Direito\nMP.CPCP-102-3\nANEXO II\nCÓDIGO\nDENOMINAÇÃO DO CARGO OU\nFUNÇÃO\nVB (R$)\nMP.CPCP-102-3\nAssessor Ministerial - Bacharel em Direito\n3.237,82\nANEXO III\nDESCRIÇÃO DO CARGO\nGRUPO DE CARGOS DE PROVIMENTO EM COMISSÃO, ASSISTÊNCIA\nINTERMEDIÁRIA E FUNÇÕES GRATIFICADAS\nCategoria: CARGO DE PROVIMENTO EM COMISSÃO. Cargo: Assessor Ministerial - Bacharel em Direito. Escolaridade: Bacharel em Direito, com curso devidamente reconhecido pelo Ministério da Educação. Resumo das tarefas: Desempenhar atividades dentro de sua área de conhecimento, atuando em conjunto com outros órgãos da Instituição (administração superior, órgãos de execução, órgãos auxiliares e unidades administrativas) sempre que necessário, com o objetivo de desenvolver atividades voltadas à execução e ao aperfeiçoamento das funções institucionais do Ministério Público do Estado do Pará (MPPA). Atribuições: 1. prestar assessoria direta aos órgãos de execução em sua área de conhecimento; 2. auxiliar na elaboração de minutas de manifestações e peças processuais, informações, relatórios, estatísticas e pareceres que sirvam de base às manifestações dos órgãos de execução; 3. organizar e operacionalizar o trâmite de documentos e processos dos órgãos de execução; 4. realizar pesquisas necessárias ao desempenho das atividades funcionais dos órgãos de execução; 5. atender ao público, quando necessário; e 6. executar outras atribuições correlatas e do mesmo grau de complexidade do cargo.\nDOE Nº 35.010, DE 15/06/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-06-15; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-151",
+   "short": "LC 151/2022",
+   "title": "Lei Complementar nº 151, de 2022 (Altera dispositivos da Lei Complementar nº 09, de 27 de janeiro de 1992 - Lei Orgânica do Ministério Público de Contas do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei151_2022_41771.pdf",
+   "first_law": "lc-2022-151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-15",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei151_2022_41771.pdf",
+     "sha256": "99549109a8390e6d354f9c50c26ec37820f11d37625c0924482fe38ecf713a08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 151, DE 15 DE JUNHO DE 2022.\nAltera dispositivos da Lei Complementar nº 09, de 27 de janeiro de 1992 - Lei Orgânica do Ministério Público de Contas do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 3º-A, 8º, 9º, 9º-B, 16 e 17 da Lei Complementar nº 09, de 27 de janeiro de 1992, passam a vigorar com a seguinte redação:\n\"Art. 3º-A .................................... .......................................................\nIII - Órgãos Auxiliares:\na) Centro de Apoio Operacional (CAO);\nb) Centro de Estudos e Aperfeiçoamento Funcional (CEAF);\nc) Ouvidoria;\nd) Comissão de Concurso;\ne) Controle Interno;\nf) Órgãos de Apoio Técnico e Administrativo.\nParágrafo único. A organização, as atribuições e o funcionamento dos Órgãos Auxiliares, exceto os Órgãos de Apoio Técnico e Administrativo, serão definidos em ato do Colégio de Procuradores de Contas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Vagando o cargo de Procurador-Geral de Contas antes do término da primeira metade do mandato, exercerá interinamente o Subprocurador-Geral de Contas, até a posse do Procurador-Geral de Contas eleito para completar o mandato, que ocorrerá no prazo máximo de 30 (trinta) dias a contar da vacância, observado, no que couber, o disposto nesta Lei.\nParágrafo único. Ocorrendo a vacância na segunda metade do mandato, assumirá o Subprocurador-Geral de Contas para completá-lo, observado, no que couber, o disposto nesta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Nas ausências e impedimentos do Procurador-Geral de Contas e do Subprocurador-Geral de Contas, o substituto será escolhido pelo Colégio de Procuradores de Contas.\nArt. 9º-B O Conselho Superior é órgão consultivo, integrado pelo Procurador-Geral de Contas, pelo Subprocurador-Geral de Contas, pelo Corregedor-Geral e pelos Procuradores de Contas eleitos dentre os membros da carreira para mandato coincidente, cujas atribuições e composição serão definidas em ato do Colégio de Procuradores de Contas.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 .............................................. ...........................................................\n§ 3º Fica permitida a conversão em pecúnia das férias dos membros já adquiridas e não gozadas por necessidade de serviço, respeitada a disponibilidade orçamentário- financeira da Instituição e a ordem cronológica dos pedidos para fins de pagamento.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Conceder-se-á ao membro do Ministério Público de Contas do Estado:\nI - licença para tratamento de saúde;\nII - licença por motivo de doença em pessoa da família;\nIII - licenças-maternidade, paternidade e adoção;\nIV - licença para fins acadêmicos;\nV - licença por casamento;\nVI - licença por luto:\nVII - licença-prêmio;\nVIII - licença para tratar de interesses particulares;\nIX - licença para exercer cargo na diretoria de entidade de representação em nível nacional;\nX - outras licenças previstas em lei. ............................................\"\nArt. 2º A Lei Complementar no 09, de 27 de janeiro de 1992, passa a vigorar acrescida dos seguintes dispositivos:\n\"Art. 4º .................................. ...............................................\nParágrafo único. O Procurador-Geral de Contas terá, no exercício de função de assessoria, um Procurador de Contas por ele designado.\nArt. 4-A O Procurador-Geral de Contas designará, dentre os integrantes do Colégio de Procuradores de Contas, um Subprocurador-Geral de Contas para substituí-lo, bem como para exercer as funções e atribuições que lhe forem delegadas.\nArt. 9º-C ................................. ..............................................\n§ 4º Ao Corregedor-Geral incumbe ainda a função de orientar e fiscalizar a conduta, as atividades funcionais e o desempenho dos servidores do Ministério Público de Contas do Estado, com o propósito de zelar pelo fiel cumprimento dos deveres e obrigações legais e regulamentares, bem como atuar em processo disciplinar, presidindo-o e aplicando as sanções administrativas cabíveis.\nArt. 9º-D O Centro de Apoio Operacional (CAO) é órgão auxiliar da atividade funcional do Ministério Público de Contas do Estado, que tem por objetivo dar apoio técnico, jurídico, contábil e em outras áreas afins ao controle externo.\nArt. 9º-E O Centro de Estudos e Aperfeiçoamento Funcional (CEAF) é órgão auxiliar do Ministério Público de Contas do Estado, destinado a promover cursos, seminários, congressos, simpósios, pesquisas, atividades, estudos, publicações e congêneres, visando ao aprimoramento cultural, profissional e funcional dos membros e servidores da Instituição, bem como à melhor execução de seus serviços e à otimização, disponibilização, utilização e operacionalidade dos recursos materiais, tecnológicos, humanos e financeiros do órgão, para o melhor desempenho das funções institucionais, inclusive através da capacitação de outros agentes públicos e da sociedade civil em geral.\nArt. 9º-F A Ouvidoria é órgão auxiliar do Ministério Público de Contas do Estado, destinado a contribuir para elevar continuamente os padrões de transparência, presteza e segurança das atividades dos membros, órgãos e serviços auxiliares da Instituição.\nArt. 9º-G À Comissão de Concurso, órgão auxiliar de natureza transitória, incumbe realizar a seleção de candidatos ao ingresso no Quadro de Membros e de Servidores do Ministério Público de Contas do Estado, na forma prevista na Constituição Federal.\nArt. 9º-H O Controle Interno é órgão auxiliar que tem por finalidade assegurar a eficiência, eficácia e efetividade da gestão administrativa, orçamentária, financeira e patrimonial do Ministério Público de Contas do Estado, considerados os aspectos da legalidade, legitimidade, economicidade, publicidade e transparência.\nArt. 9º-I Os Órgãos de Apoio Técnico e Administrativo do Ministério Público de Contas do Estado, observadas as necessidades da administração, terão sua organização, atribuições e funcionamento definidos em ato próprio do Procurador-Geral de Contas.\nArt. 13-A. Estão sujeitas ao teto constitucional todas as parcelas remuneratórias, inclusive as vantagens pessoais, exceto as seguintes verbas:\nI - de caráter indenizatório:\na) auxílio-alimentação;\nb) auxílio-saúde;\nc) diárias;\nd) auxílio-funeral;\ne) indenização de férias não gozadas;\nf) indenização de transporte;\ng) licença-prêmio convertida em pecúnia;\nh) adicional de férias;\ni) indenização de remuneração, subsídio ou provento não recebido ou recebido a menor;\nj) restituições de contribuições previdenciárias e do imposto de renda;\nk) pagamento de hora-aula ministrada em curso de aperfeiçoamento cultural, profissional e funcional ou similares realizados ou patrocinados pelo Ministério Público de Contas do Estado, nos termos desta Lei;\nl) indenização por plantões, por dia trabalhado em finais de semana, feriados, pontos facultativos e recessos, que terá o valor fixado em ato do Procurador-Geral de Contas;\nm) outras parcelas indenizatórias previstas em lei.\nII - de caráter permanente:\na) benefícios percebidos de planos de previdência instituídos por entidades fechadas, ainda que extintas;\nb) benefícios percebidos do Instituto Nacional do Seguro Social (INSS) em decorrência de recolhimento de contribuição previdenciária oriunda de rendimentos de atividade exclusivamente privada.\nParágrafo único. Ato do Colégio de Procuradores de Contas regulamentará os assuntos previstos neste artigo.\nArt. 13-B. Ao cônjuge ou companheiro sobrevivente e, em sua falta, aos herdeiros ou dependentes do membro do Ministério Público de Contas do Estado, ainda que aposentado ou em disponibilidade, será pago, por morte deste, o auxílio-funeral, em importância igual a 1 (um) mês do subsídio ou proventos percebidos pelo falecido.\n"
+      },
+      "art-0017-a": {
+       "label": "Art. 17-A",
+       "kind": "article",
+       "text": "Art. 17-A. A licença para tratamento de saúde por prazo inferior a 30 (trinta) dias será concedida ao membro do Ministério Público de Contas do Estado, mediante requerimento do interessado instruído com atestado médico.\n§ 1º O requerimento de que trata este artigo, quando não puder ser apresentado com antecedência, deverá ser protocolado até 72 (setenta e duas) horas após o início do tratamento ou atendimento de urgência ou emergência.\n§ 2º A prorrogação da licença para tratamento de saúde ou a sua concessão por prazo superior a 30 (trinta) dias dependerá de requerimento do interessado e de inspeção em órgão médico oficial, cujo laudo instruirá o pedido, aplicando-se, no que couber, o disposto no parágrafo anterior.\n"
+      },
+      "art-0017-b": {
+       "label": "Art. 17-B",
+       "kind": "article",
+       "text": "Art. 17-B. Ao membro do Ministério Público de Contas do Estado que a requerer será concedida licença por motivo de doença do cônjuge ou companheiro e dos parentes por adoção ou consanguíneos na linha reta até o segundo grau:\nI - por até 30 (trinta) dias, com subsídio integral;\nII - por período superior a 30 (trinta) e inferior a 90 (noventa) dias, com redução de 1/3 (um terço) do subsídio;\nIII - por período superior a 90 (noventa) dias e inferior a 180 (cento e oitenta) dias, com redução de 2/3 (dois terços) do subsídio;\nIV - sem subsídio, por tempo superior a 6 (seis) meses e limitado a 2 (dois) anos.\n"
+      },
+      "art-0017-c": {
+       "label": "Art. 17-C",
+       "kind": "article",
+       "text": "Art. 17-C. À gestante integrante da carreira do Ministério Público de Contas do Estado será concedida licença de 180 (cento e oitenta) dias consecutivos, sem prejuízo do subsídio.\n§ 1º A licença à gestante terá início no primeiro dia do nono mês de gestação, salvo antecipação por prescrição médica.\n§ 2º No caso de nascimento prematuro, a licença à gestante terá início a partir do parto.\n§ 3º Em caso de aborto, devidamente atestado, a integrante da carreira do Ministério Público de Contas do Estado terá direito a 30 (trinta) dias de licença para repouso, sem prejuízo do subsídio.\n"
+      },
+      "art-0017-d": {
+       "label": "Art. 17-D",
+       "kind": "article",
+       "text": "Art. 17-D. Pelo nascimento de filho, ao integrante da carreira do Ministério Público de Contas do Estado que a requerer será concedida licença-paternidade por 20 (vinte) dias consecutivos, sem prejuízo do subsídio.\nParágrafo único. A licença de que trata este artigo tem início na data do nascimento do filho, devendo o interessado apresentar a certidão do seu competente registro até o término da licença.\n"
+      },
+      "art-0017-e": {
+       "label": "Art. 17-E",
+       "kind": "article",
+       "text": "Art. 17-E. À integrante do Ministério Público de Contas do Estado que adotar ou obtiver a guarda judicial de criança de até 1 (um) ano de idade, será concedida licença de 90 (noventa) dias, sem prejuízo do subsídio, mediante requerimento instruído com prova da adoção ou guarda.\n§ 1º A licença tem início na data do efetivo recebimento da criança pela adotante ou guardiã.\n§ 2º Não será concedida licença por adoção se, antes, já tiver sido concedida licença em razão da guarda do mesmo adotando.\n"
+      },
+      "art-0017-f": {
+       "label": "Art. 17-F",
+       "kind": "article",
+       "text": "Art. 17-F. Ao membro do Ministério Público de Contas do Estado que a requerer poderá ser concedida, sem prejuízo do subsídio, licença para frequentar curso de extensão, especialização, mestrado ou doutorado, e seus equivalentes, no país ou no exterior, pelo prazo máximo de 02 (dois) anos.\nParágrafo único. A licença dependerá de prévia aprovação do Conselho Superior do Ministério Público de Contas do Estado, que disporá, em ato normativo, sobre os critérios e mecanismos gerais de controle de frequência e de aproveitamento nos cursos.\n"
+      },
+      "art-0017-g": {
+       "label": "Art. 17-G",
+       "kind": "article",
+       "text": "Art. 17-G. Ao membro do Ministério Público de Contas do Estado que a requerer será concedida licença, por até 8 (oito) dias, sem prejuízo do subsídio, por casamento, devendo o requerente apresentar prova do enlace até 15 (quinze) dias após a cerimônia.\n"
+      },
+      "art-0017-h": {
+       "label": "Art.17-H",
+       "kind": "article",
+       "text": "Art.17-H. Ao membro do Ministério Público de Contas do Estado que a requerer, será concedida licença, por até 8 (oito) dias, sem prejuízo do subsídio, por morte do cônjuge ou companheiro, ou do parente por adoção ou consanguíneo na linha reta ou colateral até o segundo grau, devendo o requerente apresentar a certidão de óbito até 15 (quinze) dias após o falecimento.\n"
+      },
+      "art-0017-i": {
+       "label": "Art. 17-I",
+       "kind": "article",
+       "text": "Art. 17-I. Após cada triênio ininterrupto de efetivo exercício no serviço público, o membro do Ministério Público de Contas do Estado fará jus a licença-prêmio de 60 (sessenta) dias, sem prejuízo do subsídio.\n§ 1º A licença-prêmio poderá ser fracionada em 2 (dois) períodos de 30 (trinta) dias e deverá ser requerida e gozada após completado o período aquisitivo.\n§ 2º As licenças-prêmios não usufruídas por necessidade do serviço poderão ser convertidas em pecúnia a pedido do membro, ou indenizadas por ocasião da exoneração, aposentadoria ou morte do membro do Ministério Público de Comas do Estado.\n§ 3º Somente poderão ser objeto de conversão em pecúnia as licenças-prêmio cujo período aquisitivo considere exclusivamente tempo de efetivo exercício enquanto membro do Ministério Público de Contas do Estado do Pará.\n"
+      },
+      "art-0017-j": {
+       "label": "Art. 17-J",
+       "kind": "article",
+       "text": "Art. 17-J. Ao membro do Ministério Público de Contas do Estado que a requerer poderá ser concedida licença para tratar de interesses particulares, sem direito ao subsídio, pelo prazo de até 2 (dois) anos consecutivos.\n§ 1º A licença poderá ser interrompida pelo beneficiário a qualquer tempo, mediante simples comunicação escrita ao Procurador-Geral de Contas.\n§ 2º Não se concederá nova licença para tratamento de interesses particulares ao membro do Ministério Público de Contas do Estado antes de decorridos 2 (dois) anos do término de licença concedida anteriormente sob o mesmo fundamento.\n"
+      },
+      "art-0017-k": {
+       "label": "Art. 17-K",
+       "kind": "article",
+       "text": "Art. 17-K. Ao membro do Ministério Público de Contas de Estado que a requerer poderá ser concedida, sem prejuízo do subsídio e mediante prévia aprovação do Colégio de Procuradores, licença para exercer cargo na diretoria de entidade de representação em nível nacional.\n"
+      },
+      "art-0017-l": {
+       "label": "Art. 17-L",
+       "kind": "article",
+       "text": "Art. 17-L. Além das licenças previstas neste capítulo, poderão ser concedidas ao membro do Ministério Público de Contas do Estado outras licenças previstas em lei, observados os requisitos e condições nela estipulados.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. ............................................... ...........................................................\nIX - ordenar, na forma da delegação do Procurador-Geral de Contas, a execução de despesas.\"\nArt. 3º As gratificações pelo exercício de cargos ou funções previstas na Lei Orgânica e no Regimento Interno do Ministério Público de Contas do Estado do Pará serão pagas nos percentuais correspondentes ao valor percebido, a título de subsídio pelo membro do Ministério Público de Contas do Estado do Pará, nos seguintes percentuais:\nI - Procurador-Geral de Contas, 11,07%;\nII - Subprocurador-Geral de Contas, 10,00%;\nIII - Corregedor-Geral de Contas, 10,00%;\nIV - Coordenador do Centro de Apoio Operacional, 8,50%;\nV - Diretor do Centro de Estudos e Aperfeiçoamento Funcional, 8,50%.\nVI - Assessor da Procuradoria-Geral de Contas, 8,00%.\nArt. 4º A gratificação por substituição ou exercício cumulativo de Procuradoria de Contas, limitada a um ofício, será de 15% (quinze por cento) paga proporcionalmente aos dias trabalhados.\nArt. 5º O auxílio alimentação dos membros e dos servidores do Ministério Público de Contas do Estado do Pará terá seu valor e demais condicionantes regulamentados por ato do Colégio de Procuradores de Contas por proposta do Procurador-Geral de Contas, observada a disponibilidade orçamentária e financeira do Ministério Público de Contas do Estado do Pará.\nArt. 6º A assistência social a ser prestada aos membros, aos servidores e dependentes, na forma do art. 173 da Lei nº 5.810, de 24 de janeiro de 1994, compreenderá atuações diretas ou indiretas do Ministério Público de Contas do Estado, regulamentadas por ato do Colégio de Procuradores de Contas, de modo a estimular e promover a proteção à saúde do servidor e de sua família, inclusive o amparo às crianças em creche, observados a prévia disponibilidade orçamentária e as disposições da Lei de Responsabilidade Fiscal.\nArt. 7º As despesas resultantes da aplicação desta Lei correrão à conta das dotações e disponibilidades orçamentárias consignadas ao Ministério Público de Contas do Estado do Pará.\nArt. 8º A implementação do disposto nesta Lei observará as disposições do art. 169, da Constituição Federal e demais normas da Lei Complementar nº 101, de 04 de maio de 2000.\nArt. 9º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 15 de junho de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.010, DE 15/06/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-06-15; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-153",
+   "short": "LC 153/2022",
+   "title": "Lei Complementar nº 153, de 2022 (Altera a Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, que dispõe sobre a Organização Básica e fixa o efetivo da Polícia Militar do Pará (PMPA).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei153_2022_79775.pdf",
+   "first_law": "lc-2022-153",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-01",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei153_2022_79775.pdf",
+     "sha256": "0b1f533cdb4c799d4a212a862ca975b2c1dc16d7bd03fc89604aedc72902483a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 153, DE 1º DE JULHO DE 2022.\nAltera a Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, que dispõe sobre a Organização Básica e fixa o efetivo da Polícia Militar do Pará (PMPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 5º ........................................................................................... .................................\n§ 4º Os órgãos de direção intermediária ou setorial estão no mesmo nível hierárquico e destinam-se à realização das atividades de gestão setorizada de polícia ostensiva, de logística, de finanças, de licitação, de telemática, de projetos e convênios, de polícia comunitária e direitos humanos e de saúde, dirigindo e controlando, por meio de diretrizes e ordens emanadas dos órgãos de direção geral, a atuação dos órgãos de apoio e execução subordinados.\n§ 5º Os órgãos de apoio destinam-se ao atendimento das necessidades de pessoal, logística, educação, cultura, patrimônio, polícia comunitária e saúde, executando, por meio de diretrizes e ordens, as atividades-meio da Corporação para cumprimento de suas missões e de sua destinação.\" ......................................................................................................\n"
+      },
+      "art-0009-a": {
+       "label": "Art. 9º-A",
+       "kind": "article",
+       "text": "Art. 9º-A ........................................................................................ .................................\n§ 2º ............................................................................................... ..................................\nVIII - 8ª Seção (PM/8): Pesquisa Científica:\na) Subseção de Altos Estudos;\nb) Subseção de Integração Acadêmica; e\nc) Subseção de Publicação Científica. ...................................................................................................... ....................................\n§ 5º O Subchefe do Estado-Maior Geral será Oficial do último posto do Quadro de Oficiais Policiais Militares, competindo-lhe:\nI - responder pelo Estado-Maior Geral da Corporação, na ausência do Chefe do Estado- Maior Geral;\nII - assessorar diretamente o Chefe do Estado-Maior Geral;\nIII - monitorar e controlar a Secretaria e as Seções do Estado-Maior Geral;\nIV - difundir para as Seções do Estado-Maior Geral repartições e estabelecimentos e documentos que, por sua natureza, possam servir de subsídios para a operacionalização das atividades do Estado-Maior Geral;\nV - prestar e solicitar informações legalmente permitidas aos órgãos que compõem a estrutura básica da Corporação no que diz respeito ao desempenho de suas atividades; e\nVI - exercer outros encargos que lhe forem atribuídos pelo Chefe do Estado-Maior Geral ou dispositivo normativo em vigor.\n§ 5º-A No caso de ausência simultânea do Chefe do Estado-Maior Geral e do Comandante-Geral, a ordem de substituição do Comando da Corporação será aquela prevista nos §§ 3º e 4º do art. 8º desta Lei Complementar.\n...................................................................................................... ....................................\n§ 7º Os Chefes das Subseções e da Secretaria do Estado-Maior Geral serão Oficiais, preferencialmente do Quadro de Oficiais Policiais Militares. ...................................................................................................... ....................................\n§ 9º A Ajudância de Ordens do Chefe do Estado-Maior Geral será exercida por 2 (dois) Oficiais, por ele indicados e nomeados pelo Comandante-Geral. ...................................................................................................... ....................................\n"
+      },
+      "art-0009-e": {
+       "label": "Art. 9º-E",
+       "kind": "article",
+       "text": "Art. 9º-E ........................................................................................ ................................\nII - ................................................................................................. ...................................\nb) Subseção de Formação Continuada;\nc) Subseção de Formação Complementar; e\nd) Subseção de Educação Física;\nIII - Seção de Colégios da Polícia Militar e Supervisão Militar:\na) Subseção de Planejamento e Acompanhamento; e\nb) Subseção de Monitoramento e Avaliação;\nIII-A - Seção de Apoio Pedagógico:\na) Subseção de Cadastro e Seleção de Docentes;\nb) Subseção Tecnologia Educacional; e\nc) Subseção de Pesquisa e Avaliação de Resultados; ...................................................................................................... ....................................\n§ 1º As Seções do Departamento-Geral de Educação e Cultura serão chefiadas por Oficiais no posto de Tenente-Coronel do Quadro de Oficiais Policiais Militares, à exceção da seção de colégios da Polícia Militar e supervisão militar, que será chefiada por um Coronel do Quadro de Oficiais Policiais Militares. ...................................................................................................... ...................................\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A Corregedoria-Geral, diretamente vinculada ao Comandante-Geral, é o órgão correcional da Polícia Militar responsável pelo assessoramento disciplinar, pela orientação, prevenção e fiscalização das atividades funcionais e da conduta profissional, visando o aprimoramento da ética, da disciplina e da hierarquia entre os integrantes da Corporação, com sede na capital do Estado, em imóvel de fácil acesso ao público. ...................................................................................................... ....................................\n§ 2º ............................................................................................... ..................................\nIV-A - Comissão Processante de Conselhos de Disciplina e Processos Administrativos de Licenciamento;\nIV-B - Comissão Processante de Inquéritos Policiais Militares;\nIV-C - Comissão Processante de Processo Administrativo Disciplinar Simplificado;\nIV-D - Comissão de Sindicâncias e Apurações Preliminares; ...................................................................................................... ....................................\nXV - Companhia de Ronda Disciplinar Ostensiva. ...................................................................................................... ....................................\n§ 5º As Comissões de Correição dos Comandos Operacionais Intermediários deverão ser sediadas em local de fácil acesso ao público.\n§ 5º-A À Comissão Processante de Conselhos de Disciplina e Processos Administrativos de Licenciamento, composta de Oficiais membros e designados, em número conforme a necessidade do serviço e observado o limite do Anexo II desta Lei Complementar, compete realizar os processos administrativos de Conselho de Disciplina e Processos Administrativos Disciplinares Simplificados de licenciamento a bem da disciplina, sem prejuízo do que dispõe o art. 26 da Lei Estadual nº 6.833, de 13 de fevereiro de 2006.\n§ 5º-B À Comissão Processante de Inquéritos Policiais Militares, composta de Oficiais membros e designados, bem como por praças auxiliares, em número conforme a necessidade do serviço e observado o limite do Anexo II desta Lei Complementar, compete a realização de inquéritos policiais militares.\n§ 5º-C À Comissão Processante de Processo Administrativo Disciplinar Simplificado, composta de Oficiais membros e designados, bem como por Praças auxiliares, em número conforme a necessidade do serviço e observado o limite do Anexo II desta Lei Complementar, compete a realização de Processos Administrativos Disciplinares.\n§ 5º-D À Comissão de Sindicâncias e Apurações Preliminares, composta de Oficiais membros e designados, bem como por Praças auxiliares, em número conforme a necessidade do serviço e observado o limite do Anexo II desta Lei Complementar, compete a realização de sindicâncias e apurações preliminares.\n§ 5º-E À Divisão de Polícia Judiciária Militar será composta por 1 (um) Chefe Oficial superior do Quadro de Oficiais Policiais Militares, bacharel em Direito, e por até 6 (seis) Oficiais membros no posto de Tenente Coronel do Quadro de Oficiais Policiais Militares, bacharéis em Direito, todos com habilitação técnica, e auxiliares, competindo- lhes a realização das atividades de polícia judiciária militar de alta complexidade. ...................................................................................................... ...................................\n§ 12. É vedado o ingresso, nos quadros funcionais da Corregedoria-Geral, de policiais militares que tenham análises desfavoráveis dos seus assentamentos funcionais por parte do órgão correicional e/ou condenados criminalmente por órgão colegiado ou com trânsito em julgado. ...................................................................................................... ....................................\n§ 15. A Companhia de Ronda Disciplinar Ostensiva, subordinada à Divisão de Polícia Judiciária Militar, será composta de 1 (um) Comandante, Oficial no posto de Major do Quadro de Oficiais Policiais Militares, Oficiais rondantes no posto de Tenente e Praças rondantes, todos do quadro da Corregedoria, competindo a realização de orientação, prevenção e fiscalização das atividades funcionais e conduta profissional dos integrantes da Corporação. ...................................................................................................... ...................................\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. ........................................................................................... .................................\n§ 2º O Assistente será Oficial no posto de Coronel do Quadro de Oficiais Policiais Militares.\n...................................................................................................... ....................................\n§ 3º-A A Assessoria de Comunicação será composta por mais 3 (três) Oficiais, nos termos do regulamento desta Lei Complementar.\n...................................................................................................... ....................................\n§ 6º A Ajudância-de-Ordens será exercida por 3 (três) Oficiais de livre escolha e nomeação do Comandante-Geral.\n"
+      },
+      "art-0018-a": {
+       "label": "Art. 18-A",
+       "kind": "article",
+       "text": "Art. 18-A. ....................................................................................... ................................\n§ 2º A Subchefia será exercida por Oficial no posto de Coronel do Quadro de Oficiais Policiais Militares.\n§ 2º-A As Seções serão exercidas por Oficiais no posto de Tenente-Coronel do Quadro de Oficiais Policiais Militares. ...................................................................................................... ....................................\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. .......................................................................................... .................................\nIV - Batalhão de Comando e Serviços do Comando-Geral: ...................................................................................................... ....................................\n§ 4º O Batalhão de Comando e Serviços do Comando-Geral será comandado por Oficial no posto de Tenente-Coronel do Quadro de Oficiais Policiais-Militares.\n...................................................................................................... ....................................\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. .......................................................................................... .................................\nI-A - Subchefia, exercida por Oficial no posto de Tenente-Coronel do Quadro de Oficiais Policiais-Militares;\nII - Membros: 4 (quatro) oficiais superiores ou intermediários; ...................................................................................................... ....................................\n"
+      },
+      "art-0027-a": {
+       "label": "Art. 27-A",
+       "kind": "article",
+       "text": "Art. 27-A. ....................................................................................... ................................\n§ 1º Os Comandos Operacionais Intermediários serão comandados por Oficiais do Quadro de Oficiais Policiais-Militares no posto de Coronel e são constituídos, no mínimo, por 3 (três) unidades subordinadas e, excepcionalmente, por 2 (duas). ...................................................................................................... ....................................\n§ 3º Cada Comando Operacional Intermediário terá quatro Seções, que compõem o seu Estado-Maior, sendo chefiadas por Major do Quadro de Oficiais Policiais Militares, assim definidas: ...................................................................................................... ...................................\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. As Diretorias de Apoio Logístico, de Finanças, de Projetos e Convênios, de Telemática e de Licitações, dirigidas por Oficiais no Posto de Coronel do Quadro de Oficiais Policiais Militares, são subordinadas ao Departamento-Geral de Administração. ...................................................................................................... ....................................\n"
+      },
+      "art-0032-b": {
+       "label": "Art. 32-B",
+       "kind": "article",
+       "text": "Art. 32-B. À Diretoria de Projetos e Convênios cabe a gestão de projetos e convênios da Corporação, por intermédio da direção e controle das práticas, das metodologias, das ferramentas e das técnicas de gerenciamento de convênios e de projetos para a captação de recursos, sendo assim constituída:\nI - Diretor;\nII - Subdiretor;\nIII - Seção de Projetos Corporativos e Estratégicos;\nIV - Seção de Elaboração de Convênios;\nV - Seção de Controle, Fiscalização, Melhoria e Prestação de Contas dos Convênios; e\nVI - Seção de Expediente.\n§ 1º O Subdiretor da Diretoria de Projetos e Convênios será Oficial no Posto de Tenente Coronel do Quadro de Oficiais Policiais Militares.\n§ 2º As seções de que trata este artigo serão chefiadas por Oficiais no Posto de Major do Quadro de Oficiais Policiais Militares.\n"
+      },
+      "art-0032-c": {
+       "label": "Art. 32-C",
+       "kind": "article",
+       "text": "Art. 32-C. À Diretoria de Telemática cabe execução das ações referentes à Tecnologia da Informação e Telecomunicações da Corporação, sendo assim constituída:\nI - Diretor;\nII - Subdiretor;\nIII - Seção de Administração Tecnológica;\nIV - Seção de Suporte ao Usuário;\nV - Seção de Sistemas de Informação;\nVI - Seção de Telecomunicações; e\nVII - Seção de Expediente.\n§ 1º O Subdiretor da Diretoria de Telemática será Oficial no Posto de Tenente Coronel do Quadro de Oficiais Policiais Militares.\n§ 2º As seções de que trata este artigo serão chefiadas por Oficiais.\n"
+      },
+      "art-0032-d": {
+       "label": "Art. 32-D",
+       "kind": "article",
+       "text": "Art. 32-D. À Diretoria de Licitação cabe realizar os procedimentos licitatórios da Corporação, nos termos da legislação vigente, sendo assim constituída:\nI - Diretor;\nII - Subdiretor;\nIII - Seção de Planejamento de Compras;\nIV - Seção de Elaboração de Processos;\nV - Seção de Procedimentos Licitatórios;\nVI - Seção de Contratação Direta e Procedimentos Auxiliares; e\nVII - Seção de Expediente.\n§ 1º O Subdiretor da Diretoria de Licitação será Oficial no Posto de Tenente Coronel do Quadro de Oficiais Policiais Militares.\n§ 2º As Seções de que trata este artigo serão chefiadas por Oficiais no Posto de Major do Quadro de Oficiais Policiais Militares.\n§ 3º A Seção de expediente será chefiada por 1 (um) Oficial.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. ........................................................................................... .................................\nParágrafo único. O Estado-Maior Geral do Corpo Militar de Saúde terá 4 (quatro) Seções, sendo chefiadas por Oficiais do posto de Major ou Capitão, preferencialmente do Quadro de Oficiais de Saúde, assim definidas:\na) P/1 - Pessoal;\nb) P/2 - Inteligência;\nc) P/3 - Planejamento, Instrução e Operações; e\nd) P/4 - Administração. ...................................................................................................... ...............................\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. .......................................................................................... ..............................\n§ 12. O Batalhão de Comando e Serviços do Comando-Geral é considerado Batalhão de Polícia Militar. ...................................................................................................... ....................................\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. .......................................................................................... ................................\n§ 1º As unidades de apoio de saúde serão dirigidas por Oficiais superiores, preferencialmente do Quadro de Oficiais de Saúde.\n§ 2º As Subdireções das Unidades de Apoio de Saúde serão exercidas por Oficiais no posto de Major, preferencialmente do Quadro de Oficiais de Saúde. ...................................................................................................... ....................................\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. O efetivo da Polícia Militar do Pará é fixado em 32.128 (trinta e dois mil, cento e vinte e oito) policiais militares, distribuídos nos Quadros, categorias, postos e graduações constantes no Anexo I desta Lei Complementar. ...................................................................................................... ..................................\"\nArt. 2º Ficam criados 372 (trezentos e setenta e dois) cargos no âmbito da Polícia Militar do Pará, na forma do Anexo I desta Lei Complementar, divididos nos seguintes postos e graduações:\nI - 7 (sete) no posto de Coronel QOPM;\nII - 30 (trinta) no posto de Tenente-Coronel QOPM;\nIII - 15 (quinze) no posto de Capitão QOA;\nIV - 30 (trinta) no posto de 1o Tenente QOA;\nV - 10 (dez) no posto de Subtenente Combatente;\nVI - 10 (dez) na graduação de 1o Sargento Combatente;\nVII - 10 (dez) na graduação de 2o Sargento Combatente;\nVIII - 10 (dez) na graduação de 3o Sargento Combatente;\nIX - 100 (cem) na graduação de Cabo Combatente; e\nX - 150 (cento e cinquenta) na graduação de Soldado Combatente.\nParágrafo único. Os cargos criados por este artigo passam a integrar o Anexo I da Lei Complementar Estadual nº 053, de 2006.\nArt. 3º Ficam extintos 30 (trinta) cargos comissionados no âmbito da Polícia Militar do Pará, na forma Anexo II desta Lei Complementar, conforme o seguinte:\nI - 1 (um) de Chefe do Escritório de Projetos (código GEP-DAS-011.4);\nII - 1 (um) de Presidente da Comissão Permanente de Licitação (código GEP-DAS- 011.4);\nIII - 5 (cinco) de Membro da Comissão, Divisão e Seção de Corregedoria (código GEP- DAS-011.3);\nIV - 3 (três) de Chefe de Seção de Escritório de Projetos (código GEP-DAS-011.3);\nV - 3 (três) de Membro da Comissão Permanente de Licitação (código GEP-DAS- 011.3);\nVI - 8 (oito) de Comandante de Companhia Independente (código GEP-DAS-011.3);\nVII - 8 (oito) de Subcomandante de Companhia Independente (código GEP-DAS- 011.2); e\nVIII - 1 (um) de Secretário da Comissão Permanente de Licitação (código GEP-DAS- 011.3).\nArt. 4º Ficam criados 344 (trezentos e quarenta e quatro) cargos comissionados no âmbito da Polícia Militar do Pará, na forma Anexo III desta Lei Complementar, conforme o seguinte:\nI - 1 (um) de Comandante Operacional Intermediário Nível I (código GEP-DAS-011.5);\nII - 3 (três) de Diretor de Órgão de Direção Setorial (código GEP-DAS-011.5);\nIII - 10 (dez) de Assessor Técnico (código GEP-DAS-011.5);\nIV - 1 (um) de Subcomandante de Comando Operacional Intermediário Nível I e II (código GEP-DAS-011.4);\nV - 6 (seis) de Membro de Comissão Processante de Conselho de Disciplina e Processo Administrativo de Licenciamento (código GEP-DAS-011.4);\nVI - 5 (cinco) de Membro da Comissão de Correição Geral (código GEP-DAS-011.4);\nVII - 6 (seis) de Membro de Comissão Processante de Sindicância (código GEP-DAS- 011.3);\nVIII - 1 (um) de Comandante da Companhia de Ronda Disciplinar (código GEP-DAS- 011.3);\nIX - 6 (seis) de Membro de Comissão Processante de Processo Administrativo Disciplinar Simplificado (código GEP-DAS-011.3);\nX - 6 (seis) de Membro de Comissão Processante de Inquérito Policial Militar (código GEP-DAS-011.3);\nXI - 3 (três) de Subdiretor de Órgãos de Direção Setorial (código GEP-DAS-011.4);\nXII - 21 (vinte e um) de Comandante de Batalhão (código GEP-DAS-011.4);\nXIII - 1 (um) de Chefe de Seção do Estado-Maior Geral (código GEP-DAS-011.4);\nXIV - 1 (um) de Chefe de Seção de Departamento e Centro de Inteligência (código GEP-DAS-011.4);\nXV - 1 (um) de Subchefe da Controladoria Interna (código GEP-DAS-011.4);\nXVI - 1 (um) de Comandante, Chefe ou Diretor de Unidades de Apoio (código GEP- DAS-011.4);\nXVII - 1 (um) de Subcomandante, Subchefe ou Subdiretor de Unidades de Apoio (código GEP-DAS-011.3);\nXVIII - 21 (vinte e um) de Subcomandante de Batalhão (código GEP-DAS-011.3);\nXIX - 1 (um) de Membro da Controladoria Interna (código GEP-DAS-011.3);\nXX - 61 (sessenta e um) de Comandante de Companhia Orgânica (código GEP-DAS- 011.3);\nXXI - 3 (três) de Chefe de Subseção do Estado-Maior Geral (código GEP-DAS-011. 3);\nXXII - 3 (três) de Chefe de Subseção de Departamento e Centro de Inteligência (código GEP-DAS-011.3);\nXXIII - 14 (catorze) de Chefe de Seção dos Órgãos de Direção Setorial (código GEP- DAS-011.3);\nXXIV - 3 (três) de Chefe de Seção de Comando Intermediário (código GEP-DAS- 011.3);\nXXV -100 (cem) de Comandante de Posto Policial Destacado (código GEP-DAS- 011.2);\nXXVI - 40 (quarenta) de Comandante de Pelotão Policial Militar Destacado (código GEP-DAS-011.2); e\nXXVII - 24 (vinte e quatro) de Auxiliares de Comissão Processante (código GEP-DAS- 011.2).\nArt. 5º Ficam transformados os cargos comissionados e seus respectivos padrões no âmbito da Polícia Militar do Pará, na forma do Anexo IV desta Lei Complementar, conforme o seguinte:\nI - o Cargo de Subchefe do Estado-Maior Geral (código GEP-DAS-011.5) passa a ser Subchefe do Estado-Maior Geral (código GEP-DAS-011.6);\nII - 4 (quatro) cargos de Comandante Operacional Intermediário (de: Comandos Operacionais de Policiamento da Capital - CPC-I e CPC-II, Comando de Policiamento Regional Metropolitano - CPRM e o Comando de Missões Especiais - CME) (código GEP-DAS-011.5) passam a ser Comandante Operacional Intermediário, Nível II (de: Comandos Operacionais de Policiamento da Capital - CPC-I e CPC-II, Comando de Policiamento Regional Metropolitano - CPRM e o Comando de Missões Especiais - CME) (código GEP-DAS-011.6);\nIII - 15 (quinze) cargos de Comandante Operacional Intermediário (código GEP-DAS- 011.5) passam a ser Comandante Operacional Intermediário, Nível I (código GEP- DAS-011.5);\nIV - o cargo de Comandante da Companhia de Comando de Serviço (códigoGEP.DAS.011.3) passa a ser Comandante do Batalhão de Comando e Serviços (código GEP-DAS-011.4); e\nV - o cargo de Subcomandante da Companhia de Comando de Serviço (código GEP.DAS.011.2) passa a ser Comandante do Batalhão de Comando e Serviços (código GEP.DAS.011.3).\nArt. 6º O Quadro Geral de Indenização de Representação, com denominação, quantidade, código e padrão, consta no Anexo V desta Lei Complementar.\nParágrafo único. O Anexo II da Lei Complementar Estadual nº 053, de 2006, passa a vigorar com a redação do Anexo VIII desta Lei Complementar.\nArt. 7º Ficam transformadas as unidades constantes no Anexo VI desta Lei Complementar.\nParágrafo único. As unidades transformadas na forma do caput deste artigo ficam imediatamente ativadas.\nArt. 8º Ficam criadas as unidades constantes no Anexo VII desta Lei Complementar.\n§ 1º O Comando de Policiamento Regional XIV (CPR XIV/Parauapebas) fica imediatamente ativado.\n§ 2º O Comando de Polícia Rural/Marabá fica imediatamente ativado.\n§ 3º As demais unidades criadas na forma do caput deste artigo serão ativadas por meio de ato do Poder Executivo.\nArt. 9º O Anexo III da Lei Complementar Estadual nº 053, de 2006, passa a vigorar com a redação do Anexo VIII desta Lei Complementar.\nArt. 10. Revogam-se:\nI - os incisos XIV e XV do art. 6º da Lei Complementar Estadual nº 053, de 2006;\nII - a alínea \"c\" do inciso III do art. 9º-E da Lei Complementar Estadual nº 053, de 2006;\nIII - os arts. 22 e 22-A da Lei Complementar Estadual nº 053, de 2006;\nIV - os incisos I a V do caput do art. 28 da Lei Complementar Estadual nº 053, de 2006; e\nV - o art. 37-B da Lei Complementar Estadual nº 053, de 2006.\nArt. 11. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1º de julho de 2022.\nHELDER BARBALHO\nGovernador do Estado\nANEXO I\nQUADRO DE POSTOS E GRADUAÇÕES CRIADOS\nCARGOS\nQTD.\nCoronel QOPM\n7\nTenente-Coronel QOPM\n30\nCapitão QOA\n15\n1º Tenente QOA\n30\nSubtenente Combatente\n10\n1º Sargento Combatente\n10\n2º Sargento Combatente\n10\n3º Sargento Combatente\n10\nCabo Combatente\n100\nSoldado Combatente\n150\nTOTAL\n372\nANEXO II\nQUADRO DE CARGOS COMISSIONADOS EXTINTOS\nCARGOS\nPADRÃO\nQTD.\nChefe do Escritório de Projetos\nGEP-DAS-011.4\n1 Presidente da Comissão Permanente de Licitação\nGEP-DAS-011.4\n1 Membro da Comissão, Divisão e Seção de Corregedoria\nGEP-DAS-011.3\n5\nChefe de Seção de Escritório de Projetos\nGEP-DAS-011.3\n3\nMembro da Comissão Permanente de Licitação\nGEP-DAS-011.3\n3\nComandante de Companhia Independente\nGEP-DAS-011.3\n8\nSubcomandante de Companhia Independente\nGEP-DAS-011.2\n8 Secretário da Comissão Permanente de Licitação\nGEP-DAS-011.3\n1\nTOTAL\n30\nANEXO III\nQUADRO DE CARGOS COMISSIONADOS CRIADOS\nCARGOS\nPADRÃO\nQTD.\nComandante Operacional Intermediário Nível I\nGEP-DAS-011.5\n1\nDiretor de Órgão de Direção Setorial\nGEP-DAS-011.5\n3\nAssessor Técnico\nGEP-DAS-011.5\n10 Subcomandante de Comando Operacional Intermediário\nNível I e II\nGEP-DAS-011.4\n1\nMembro de Comissão Processante de Conselho de Disciplina e Processo Administrativo de Licenciamento\nGEP-DAS-011.4\n6\nMembro da Comissão de Correição Geral\nGEP-DAS-011.4\n5 Membro de Comissão Processante de Sindicância\nGEP-DAS-011.3\n6 Comandante da Companhia de Ronda Disciplinar\nGEP-DAS-011.3\n1\nMembro de Comissão Processante de Processo\nAdministrativo Disciplinar Simplificado\nGEP-DAS-011.3\n6\nMembro de Comissão Processante de Inquérito Policial\nMilitar\nGEP-DAS-011.3\n6\nSubdiretor de Órgãos de Direção Setorial\nGEP-DAS-011.4\n3\nComandante de Batalhão\nGEP-DAS-011.4\n21\nChefe de Seção do Estado-Maior Geral\nGEP-DAS-011.4\n1\nChefe de Seção de Departamento e Centro de\nInteligência\nGEP-DAS-011.4\n1\nSubchefe da Controladoria Interna\nGEP-DAS-011.4\n1 Comandante, Chefe ou Diretor de Unidades de Apoio\nGEP-DAS-011.4\n1 Subcomandante, Subchefe ou Subdiretor de Unidades\nde Apoio\nGEP-DAS-011.3\n1\nSubcomandante de Batalhão\nGEP-DAS-011.3\n21\nMembro da Controladoria Interna\nGEP-DAS-011.3\n1\nComandante de Companhia Orgânica\nGEP-DAS-011.3\n61\nChefe de Subseção do Estado-Maior Geral\nGEP-DAS-011.3\n3 Chefe de Subseção de Departamento e Centro de\nInteligência\nGEP-DAS-011.3\n3\nChefe de Seção dos Órgãos de Direção Setorial\nGEP-DAS-011.3\n14\nChefe de Seção de Comando Intermediário\nGEP-DAS-011.3\n3\nComandante de Posto Policial Destacado\nGEP-DAS-011.2\n100 Comandante de Pelotão Policial Militar Destacado\nGEP-DAS-011.2\n40\nAuxiliares de Comissão Processante\nGEP-DAS-011.2\n24\nTOTAL\n344\nANEXO IV\nQUADRO DE CARGOS COMISSIONADOS TRANSFORMADOS\nCARGOS\nPADRÃO\nCARGOS\nPADRÃO\nQTD.\nANTERIOR\nPOSTERIOR Subchefe do Estado-\nMaior Geral\nGEP.DAS.011.5\nSubchefe do\nEstado-Maior\nGeral\nGEP.DAS.011.6\n1\nComandante\nOperacional Intermediário (de:\nComandos Operacionais de\nPoliciamento da Capital - CPC-I e CPC- II, Comando de\nPoliciamento\nRegional Metropolitano - CPRM e o Comando de Missões Especiais\n- CME)\nGEP.DAS.011.5\nComandante\nOperacional\nIntermediário,\nNível II (de\nComandos\nOperacionais de\nPoliciamento da\nCapital - CPC-I e\nCPC- II,\nComando de\nPoliciamento\nRegional\nMetropolitano -\nCPRM e o\nComando de\nMissões\nEspeciais - CME)\nGEP.DAS.011.6\n4\nComandante\nOperacional\nIntermediário\nGEP.DAS.011.5\nComandante\nOperacional\nIntermediário,\nNível I\nGEP.DAS.011.5\n15\nComandante da Companhia de Comando de Serviço\nGEP.DAS.011.3\nComandante do\nBatalhão de\nComando e\nServiços\nGEP.DAS.011.4\n1\nSubcomandante da Companhia de Comando de Serviço\nGEP.DAS.011.2\nComandante do\nBatalhão de\nComando e\nServiços\nGEP.DAS.011.3\n1\nANEXO V\nANEXO II (LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006)\nQUADRO DE INDENIZAÇÃO POR REPRESENTAÇÃO\n(80% DO PADRÃO DO CARGO EM COMISSÃO)\nCARGOS\nPADRÃO\nQTD.\nComandante-Geral\n1\nChefe do Estado-Maior Geral\n1\nCorregedor-Geral\nGEP-DAS-011.6\n1 Chefe de Departamento e Centro de Inteligência\nGEP-DAS-011.6\n5\nComandante Operacional Intermediário Nível II\nGEP-DAS-011.6\n4\nSubchefe do Estado-Maior Geral\nGEP-DAS-011.6\n1\nChefe de Gabinete do Comandante-Geral\nGEP-DAS-011.5\n1\nComandante Operacional Intermediário Nível I\nGEP-DAS-011.5\n16\nDiretor de Órgãos de Direção Setorial\nGEP-DAS-011.5\n7\nDiretor de Fundos Vinculados\nGEP-DAS-011.5\n2\nAjudante Geral\nGEP-DAS-011.5\n1\nAssessor Técnico\nGEP-DAS-012.5\n17\nAssistente do Comandante-Geral\nGEP-DAS-011.5\n1\nSubcorregedor Geral\nGEP-DAS-011.5\n1\nSubchefe do Centro de Inteligência\nGEP-DAS-011.5\n1\nChefe de Divisão de Polícia Judiciária Militar\nGEP-DAS-011.5\n1\nComandante da Academia de Polícia Militar\nGEP-DAS-011.5\n1\nConsultor-Chefe\nGEP-DAS-011.5\n1\nChefe da Controladoria Interna\nGEP-DAS-011.5\n1\nSubchefe da Controladoria Interna\nGEP-DAS-011.4\n1 Comandante do Batalhão de Comando e Serviços\nGEP-DAS-011.4\n1 Subcomandante de Comando Operacional nível I e II\nIntermediário\nGEP-DAS-011.4\n20\nSubdiretor de Órgãos de Direção Setorial\nGEP-DAS-011.4\n7\nSubdiretor de Fundos Vinculados\nGEP-DAS-011.4\n2\nFiscal Administrativo do Comando-Geral\nGEP-DAS-011.4\n1 Presidente de Comissão de Correição dos Comandos\nOperacionais Intermediários\nGEP-DAS-011.4\n18\nChefe de Seção do Estado-Maior Geral\nGEP-DAS-011.4\n8\nAssessor de Comunicação Social\nGEP-DAS-011.4\n1\nComandante de Batalhão\nGEP-DAS-011.4\n66\nComandante do Regime de Polícia Montada\nGEP-DAS-011.4\n1 Comandante, Chefe ou Diretor de Unidade de Apoio\nGEP-DAS-011.4\n23\nChefe de Seção de Departamento e Centro de\nInteligência\nGEP-DAS-011.4\n12\nAssistente de Departamento\nGEP-DAS-011.4\n2\nAssessor Parlamentar\nGEP-DAS-012.4\n2 Membro da Divisão de Polícia Judiciária Militar\nGEP-DAS-011.4\n4\nChefe de Divisão de Corregedoria\nGEP-DAS-011.4\n3\nSubcomandante da Academia de Polícia Militar\nGEP-DAS-011.4\n1\nChefe da Seção de Controle Financeiro\nGEP-DAS-011.4\n1 Chefe da Secretaria Executiva do Comando-Geral\nGEP-DAS-011.3\n1\nAjudante de Ordens\nGEP-DAS-011.3\n5 Membro de Comissão, Divisão e Seção de Corregedoria\nGEP-DAS-011.3\n37\nChefe de Seção dos Órgãos de Direção Setorial\nGEP-DAS-011.3\n26\nChefe de Seção de Fundos Vinculados\nGEP-DAS-011.3\n8\nConsultor\nGEP-DAS-011.3\n4 Subcomandante do Batalhão de Comando e Serviços\nGEP-DAS-011.3\n1\nSubcomandante de Batalhão\nGEP-DAS-011.3\n66 Subcomandante de Regimento de Polícia Militar\nGEP-DAS-011.3\n1 Subcomandante, Subchefe ou Subdiretor de Unidade de\nApoio\nGEP-DAS-011.3\n18\nComandante da Companhia Independente\nGEP-DAS-011.3\n36\nComandante da Companhia Orgânica\nGEP-DAS-011.3\n167\nSecretário da Ajudância-Geral\nGEP-DAS-011.3\n1 Chefe de Seção, Divisão, Corpo de Alunos dos Órgãos\nde Apoio\nGEP-DAS-011.3\n23\nChefe de Subseção de Departamento e Centro de\nInteligência\nGEP-DAS-011.3\n32\nChefe de Subseção do Estado-Maior Geral\nGEP-DAS-011.3\n24\nChefe de Secretaria de Estado-Maior Geral\nGEP-DAS-011.3\n1\nChefe de Núcleo de Inteligência\nGEP-DAS-011.3\n4\nCoordenador de Operações\nGEP-DAS-011.3\n5\nChefe de Seção de Comandando Intermediário\nGEP-DAS-011.3\n60 Chefe do Museu, Arquivo-Geral e Biblioteca do Centro\nde Memória\nGEP-DAS-011.3\n3\nMembro da Controladoria Interna\nGEP-DAS-011.3\n4\nChefe do Protocolo do Comando-Geral\nGEP-DAS-011.3\n1\nSubcomandante de Companhia Independente\nGEP-DAS-011.2\n36 Comandante de Pelotão Policial Militar Destacado\nGEP-DAS-011.2\n134\nComandante e Regente da Banda de Música\nGEP-DAS-011.2\n2\nSegurança do Comandante-Geral\nGEP-DAS-011.1\n6\nSegurança do Chefe do Estado-Maior Geral\nGEP-DAS-011.1\n2\nComandante de Posto Policial Destacado\nGEP-DAS-011.1\n250 Membro da Comissão Processante de Conselho de Disciplina/Processo Administrativo de Licenciamento\nGEP-DAS-011.4\n6\nMembro da Comissão de Correição Geral\nGEP-DAS-011.4\n5 Membro da Comissão Processante de Sindicância\nGEP-DAS-011.3\n6 Comandante da Companhia de Ronda Disciplinar\nGEP-DAS-011.3\n1\nMembro da Comissão Processante de Processo\nAdministrativo Disciplinar Simplificado\nGEP-DAS-011.3\n6\nMembro da Comissão Processante de Inquérito Policial\nMilitar\nGEP-DAS-011.3\n6\nAuxiliares de Comissão Processante\nGEP-DAS-011.2\n24\nTotal\n1249\nANEXO VI\nUNIDADES TRANSFORMADAS\nUNIDADE ANTERIOR\nUNIDADE POSTERIOR Comissão Permanente de Licitação\nDiretoria de Licitação\nEscritório de Projetos\nDiretoria de Projetos\nCentro de Informática e\nTelecomunicações\nDiretoria de Telemática\n2ª Companhia Independente de Polícia\nMilitar (2ª CIPM / Benevides)\n39º Batalhão de Polícia Militar (39º BPM\n- Benevides/CPRM) 12ª Companhia Independente de Polícia\nMilitar (12ª CIPM\n/ Oriximiná)\n41º Batalhão de Polícia Militar (41º BPM\n- Oriximiná/CPR I)\n9ª Companhia Independente de Polícia Militar (9ª CIPM / São Miguel do Guamá)\n42º Batalhão de Polícia Militar (42º BPM\n- São Miguel do\nGuamá/CPR III) 1ª Companhia Independente de Polícia\nMilitar (1ª CIPM / Salinópolis)\n44º Batalhão de Polícia Militar (44º BPM\n- Salinópolis/ CPR VII) 7ª Companhia Independente de Polícia Militar (7ª CIPM / Novo Progresso)\n46º Batalhão de Polícia Militar (46º BPM\n- Novo Progresso/CPR X) 8ª Companhia Independente de Polícia\nMilitar (8ª CIPM / Moju)\n47º Batalhão de Polícia Militar (47º BPM\n- Moju/CPR IX) 14ª Companhia Independente de Polícia\nMilitar (14ª CIPM / Tomé-Açu)\n48º Batalhão de Polícia Militar (48º BPM\n- Tomé Açu/CPR III)\n13ª Companhia Independente de Polícia\nMilitar (13ª CIPM / Uruará)\n49º Batalhão de Polícia Militar (49º BPM\n- Uruará/CPR VIII) 18ª Companhia Independente de Polícia\nMilitar (18ª (CIPM / Jacundá)\n50º Batalhão de Polícia Militar (50º BPM\n- Jacundá/CPR IV) 21ª Companhia Independente de Polícia\nMilitar (CIPM / Dom Eliseu)\n51º Batalhão de Polícia Militar (51º BPM\n- Dom Eliseu/CPR VI) 1ª Companhia Independente de Missões\nEspeciais (1ª CIME / Marabá)\n1º Batalhão de Missões Especiais -\nMarabá/CPR II 2ª Companhia Independente de Missões\nEspeciais (2ª CIME / Santarém)\n2º Batalhão de Missões Especiais -\nSantarém/CPR I 3ª Companhia Independente de Missões\nEspeciais (3ª CIME / Castanhal)\n3º Batalhão de Missões Especiais -\nCastanhal/CPR III Companhia de Polícia Turística - CIPTUR (Todo território do Estado) Batalhão de\nPolícia Turística - Belém/CPE\nCompanhia de Comando e Serviços - CCS\nBatalhão de Comando e Serviços\nANEXO VII\nUNIDADES CRIADAS\nComando de Policiamento Regional XIV (CPR XIV/Parauapebas)\n37º Batalhão de Polícia Militar (37º BPM - Belém/CPC-I)\n38º Batalhão de Polícia Militar (38º BPM - Belém/CPC-ll)\n40º Batalhão de Polícia Militar (40º BPM - Canaã dos Carajás/CPR XIV)\n43º Batalhão de Polícia Militar (43º BPM - Ananindeua/CPRM)\n52° Batalhão de Polícia Militar (52° BPM - Altamira/CPR VIII)\n1ª Companhia Independente de Missões Especiais (1ª CIME - ltaituba/CPR X)\n2ª Companhia Independente de Missões Especiais (2ª CIME - Redenção/CPR V)\n3ª Companhia Independente de Missões Especiais (3ª CIME - Paragominas/CPR VI)\nCompanhia de Polícia Turística (CIPTUR - Santarém/CPR I)\n1ª Companhia Independente de Polícia Militar (1ª CIPM - Jacareacanga/CPR X)\n2ª Companhia Independente de Polícia Militar (2ª CIPM - Mocajuba/CPR IX)\n1º Batalhão de Polícia Rural/Marabá\n2º Batalhão de Polícia Rural/Castanhal\nANEXO VIII\nANEXO III (LEI COMPLEMENTAR ESTADUAL No 053, DE 2006)\nQUADRO DE ORGANIZAÇÃO BÁSICA\nÓRGÃOS DE DIREÇÃO GERAL\nComando-Geral - CG\nCOMANDANTE-GERAL\nALTO-COMANDO\nEstado-Maior Geral\nSeções\nCorregedoria Geral\nSeções\nComissão de Correição-\nGeral\nComissões de Correição\nDivisões\nDepartamento Geral de\nOperações\nSeções\nComandos Operacionais\nIntermediários\nDiretoria de Polícia\nComunitária\nDepartamento Geral de\nAdministração\nSeções\nLogístico\nDiretoria de Finanças\nDiretoria de Licitação\nDiretoria de Projetos e\nConvênios\nDiretoria de Telemática\nDepartamento Geral de\nPessoal\nSeções\nCorpo Militar de Saúde\nCentro de Veteranos e\nPensionistas\nCentro de Atenção\nPsicossocial\nCapelania\nDepartamento Geral de\nEducação e Cultura\nSeções\nAcademia de Policia\nMilitar \"Cel. Fontoura\"\nCentro de Formação e\nAperfeiçoamento de Praças\nCentro de Treinamento da\nPolícia Militar\nCentro de Memória\nColégios da Polícia Militar\nCentro de Memória\nColégios da Polícia Militar\nCentro de Inteligênca\nSeções\nNúcleos de Inteligência\nGabinete do Comandante-Geral\nComissão de Promoção de Oficiais\nComissão de Promoção de Praças\nAjudância-Geral\nConsultoria Jurídica\nControladoria Interna\nORGÃOS DE DIREÇÃO INTERMEDIÁRIA\nComando de Missões Especiais\n- CME\nEstado-Maior Geral\nBatalhão de Polícia de Choque\nRegimento de Polícia Montada\nBatalhão de Rondas Ostensivas Táticas\nMotorizadas\nBatalhão de Operações Policiais Especiais\nBatalhão de Ações com Cães\nBatalhão Especial Penitenciário/Prisional\n1º Batalhão de Missões Especiais/Marabá\n2º Batalhão de Missões\nEspeciais/Santarém\n3º Batalhão de Missões\nEspeciais/Castanhal\nCompanhia Independente de Missões\nEspeciais/Itaituba\nCompanhia Independente de Missões\nEspeciais /Redenção\nCompanhia Independente de Missões\nEspeciais/Paragominas\nCompanhia Independente de Missões\nEspeciais /Altamira\nComando de Policiamento Especializado -\nCPE\nEstado-Maior Geral\nBatalhão de Polícia de Guardas\nBatalhão de Polícia de Guardas\nBatalhão de Polícia de Eventos\nBatalhão de Polícia Turística\n1º Batalhão de Polícia Rural/Marabá\n2º Batalhão de Polícia Rural/Castanhal\nCompanhia Especial Independente de\nPolícia Assistencial\nCompanhia Independente de Polícia\nEscolar\nCompanhia Independente de Polícia\nTurística/Santarém\nComando Policiamento Ambiental - CPA\nEstado-Maior Geral\nBatalhão de Polícia Ambiental\nCompanhia Independente de Polícia\nFluvial\nCompanhia Independente de Polícia\nAmbiental/Santarém\nCompanhia Independente de Polícia\nAmbiental/Paragominas\nCompanhia Independente de Polícia\nAmbiental/Parauapebas\nCompanhia Independente de Polícia\nAmbiental/São Félix do Xingu\nComando de Policiamento da Capital\nI - CPC I\nEstado-Maior Geral\n1º Batalhão de Polícia Militar/Belém\n2º Batalhão de Polícia Militar/Belém\n20º Batalhão de Polícia Militar/Belém\n27º Batalhão de Polícia Militar/Belém\n28º Batalhão de Polícia Militar/Belém\n37º Batalhão de Polícia Militar/Belém\nComando de Policiamento da Capital\nII - CPC Il\nEstado-Maior Geral\n10º Batalhão de Polícia Militar/Belém\n(Icoaraci)\n24º Batalhão de Polícia\nMilitar/Belém/Belém\n25º Batalhão de Polícia Militar/Belém\n(Mosqueiro)\n26º Batalhão de Polícia Militar/Belém\n(Outeiro)\n38º Batalhão de Polícia Militar/Belém\nComando de Policiamento da Região\nMetropolitana - CPRM\nEstado-Maior Geral\n6º Batalhão de Polícia Militar/Ananindeua\n21º Batalhão de Polícia Militar/Marituba\n29º Batalhão de Polícia\nMilitar/Ananindeua\n30º Batalhão de Polícia\nMilitar/Ananindeua\n39º Batalhão de Polícia Militar/Benevides\n43º Batalhão de Polícia\nMilitar/Ananindeua\nComando de Policiamento/Santarém -\nCPR I\nEstado-Maior Geral\n3º Batalhão de Polícia Militar/Santarém\n18º Batalhão de Polícia Militar/Monte\nAlegre\n35º Batalhão de Polícia Militar/Santarém\n41º Batalhão de Polícia Militar/Oriximiná\n26ª Companhia Independente de Polícia\nMilitar/Alenquer\n27ª Companhia Independente de Polícia\nMilitar/Almeirim\n28ª Companhia Independente de Polícia\nMilitar/Juruti\n28ª Companhia Independente de Polícia\nMilitar/Juruti\nComando de Policiamento ll/MarabáM-\nCPR ll\nEstado-Maior Geral\n4º Batalhão de Polícia Militar/ Marabá\n34º Batalhão de Polícia Militar/Marabá\n11ª Companhia Independente de Polícia\nMilitar/Rondon do Pará\n24ª Companhia Independente de Polícia\nMilitar/Itupiranga\nComando de Policiamento III/Castanhal -\nCPR\nIII Estado-Maior Geral\n5º Batalhão de Polícia Militar/Castanhal\n12º Batalhão de Polícia Militar/Santa\nIsabel do Pará\n3ª Companhia Independente de Polícia\nMilitar/Vigia\n42º Batalhão de Polícia Militar/São\nMiguel do Guamá\n48º Batalhão de Polícia Militar/Tomé-Açu\nComando de Policiamento IV/Tucuruí -\nCPR IV\nEstado-Maior Geral\n13º Batalhão de Polícia Militar/Tucuruí\n45º Batalhão de Polícia Militar/Tailândia\n50º Batalhão de Polícia Militar/Jacundá\n23ª Companhia Independente de Polícia\nMilitar/Novo Repartimento\nComando de Policiamento V/Redenção -\nCPR V\nEstado-Maior Geral\n7º Batalhão de Polícia Militar/Redenção\n22º Batalhão de Polícia Militar/Conceição\ndo Araguaia\n30ª Companhia Independente de Polícia\nMilitar/Santana do Araguaia\nComando de Policiamento\nVI/Paragominas - CPR VIN\nEstado-Maior Geral\n19º Batalhão de Polícia\nMilitar/Paragominas\n51º Batalhão de Polícia Militar /Dom\nEliseu\nComando de Policiamento VII/Capanema\n- CPR VII\nEstado-Maior Geral\n11º Batalhão de Polícia Militar/Capanema\n33º Batalhão de Polícia Militar/Bragança\n44º Batalhão de Polícia\nMilitar/Salinópolis\n10ª Companhia Independente de Polícia\nMilitar/Capitão Poço\n15ª Companhia Independente de Polícia\nMilitar/Augusto Corrêa\n19ª Companhia Independente de Polícia\nMilitar/Viseu\nComando de Policiamento VIII/Altamira -\nCPR VIII\nEstado-Maior Geral\n16º Batalhão de Polícia Militar/Altamira\n49º Batalhão de Polícia Militar/Uruará\n52° Batalhão de Polícia Militar/Altamira\n16ª Companhia Independente de Polícia\nMilitar/Anapu\nComando de Policiamento IX/Abaetetuba\n- CPR IX\nEstado-Maior Geral\n14º Batalhão de Polícia Militar/Barcarena\n31º Batalhão de Polícia\nMilitar/Abaetetuba\n32º Batalhão de Polícia Militar/Cametá\n47º Batalhão de Polícia Militar/Moju\n2ª Companhia Independente de Polícia\nMilitar/Mocajuba\n4ª Companhia Independente de Polícia\nMilitar/Acará\n5ª Companhia Independente de Polícia\nMilitar/Baião\nComando de Policiamento X/Itaituba -\nCPR X\nEstado-Maior Geral\n15º Batalhão de Polícia Militar/Itaituba\n46º Batalhão de Polícia Militar/Novo\nProgresso\n17º Companhia Independente de Polícia\nMilitar/Rurópolis\n1ª Companhia Independente de Polícia\nMilitar/Jacareacanga\nComando de Policiamento XI/Soure -\nCPR XI\nEstado-Maior Geral\n8º Batalhão de Polícia Militar/Soure\n20ª Companhia Independente de Polícia\nMilitar/Muaná\nComando de Policiamento XII/Breves -\nCPR XII\nEstado-Maior Geral\n9º Batalhão de Polícia Militar/Breves\n22ª Companhia Independente de Polícia\nMilitar/Portel\n32ª Companhia Independente de Polícia\nMilitar/Afuá\nComando de Policiamento XIII/São Félix\ndo Xingu - CPR XIII\nEstado-Maior Geral\n17º Batalhão de Polícia Militar/Xinguara\n36º Batalhão de Polícia Militar/São Félix\ndo Xingu\n31ª Companhia Independente de Polícia\nMilitar/Ourilândia do Norte\nComando de Policiamento\nXIV/Parauapebas - CPR XIV\n23º Batalhão de Polícia\nMilitar/Parauapebas\n40º Batalhão de Polícia Militar/Canaã dos\nCarajás\n25ª Companhia Independente de Polícia\nMilitar/Eldorado dos Carajás\nÓRGÃOS DE DIREÇÃO SETORIAL\nDiretoria de Apoio Logístico\nSeções\nAlmoxarifado Central\nCentro de Compras e Contratos\nCentro de Patrimônio\nDiretoria de Finanças\nSeções\nDiretoria de Polícia Comunitária\nSeções\nCentro de Capacitação e Prevenção\nDiretoria de Telemática\nSeções\nDiretoria de Licitações\nSeções\nDiretoria de Projetos e Convênios\nSeções\nCorpo Militar de Saúde - CMS\nEstado-Maior Geral\nSeções\nAmbulatório Médico Central\nAmbulatório Médico Central\nOdontoclínica\nLaboratório de Análise e Diagnóstico\nCentro de Abastecimento Farmacêutico\nCentro de Perícias Médicas\nClínica Médico-Veterinária\nCentro de Reabilitação\nPoliclínicas Regionais\nUnidades Sanitárias de Área\nServiços de Atendimento à Saúde\nDOE Nº 35.031, DE 01/07/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-07-01; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

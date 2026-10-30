@@ -1,0 +1,836 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-197": {
+   "label": "Lei Complementar nº 197, de 2025",
+   "title": "Dispõe sobre a incorporação do Ministério Público de Contas dos Municípios do Estado do Pará pelo Tribunal de Contas dos Municípios do Estado do Pará, acrescendo, alterando e revogando dispositivos da Lei Complementar Estadual nº 109, de 27 de dezembro de 2016; revoga a Lei Complementar nº 086, de 03 de janeiro de 2013; a Lei Complementar nº 144, de 2021; a Lei Complementar nº 152, de 15 de junho de 2022 e a Lei Complementar nº 176, de 04 de julho de 2024.",
+   "kind": "law",
+   "enacted": "2025-10-17",
+   "published": "2025-10-20",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei197_2025_94541.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-198": {
+   "label": "Lei Complementar nº 198, de 2025",
+   "title": "Dispõe sobre a elevação de entrância da Promotoria de Justiça de Mocajuba e a reclassificação do respectivo cargo na carreira do Ministério Público do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-10-28",
+   "published": "2025-10-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei198_2025_96414.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-199": {
+   "label": "Lei Complementar nº 199, de 2025",
+   "title": "Dispõe sobre a carreira dos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-10-28",
+   "published": "2025-10-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei199_2025_81721.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-200": {
+   "label": "Lei Complementar nº 200, de 2025",
+   "title": "Altera a redação dos arts. 21 e 233 da Lei Complementar Estadual nº 057, de 6 de julho de 2006, que instituiu a Lei Orgânica do Ministério Público do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-11-11",
+   "published": "2025-11-12",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei200_2025_44933.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-201": {
+   "label": "Lei Complementar nº 201, de 2025",
+   "title": "Altera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2025-12-30",
+   "published": "2025-12-30",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei201_2025_42548.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-202": {
+   "label": "Lei Complementar nº 202, de 2026",
+   "title": "Altera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus Membros.",
+   "kind": "law",
+   "enacted": "2026-01-08",
+   "published": "2026-01-09",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei202_2026_78219.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-203": {
+   "label": "Lei Complementar nº 203, de 2026",
+   "title": "Altera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-01",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei203_2026_84343.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-205": {
+   "label": "Lei Complementar nº 205, de 2026",
+   "title": "Altera a Lei Complementar Estadual nº 190, de 5 de junho de 2025, que estabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.",
+   "kind": "law",
+   "enacted": "2026-04-29",
+   "published": "2026-04-30",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521130329_37e7ad81.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-206": {
+   "label": "Lei Complementar nº 206, de 2026",
+   "title": "Altera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-03",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929112926_6a3e9298.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-207": {
+   "label": "Lei Complementar nº 207, de 2026",
+   "title": "Altera a Lei Complementar nº 022, de 15 de março de 1994; cria cargos de provimento em comissão, na estrutura da Polícia Civil do Estado do Pará (PCPA); e cria a Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro).",
+   "kind": "law",
+   "enacted": "2026-06-26",
+   "published": "2026-06-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113119_cb632d63.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-197",
+   "short": "LC 197/2025",
+   "title": "Lei Complementar nº 197, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei197_2025_94541.pdf",
+   "first_law": "lc-2025-197",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-20",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei197_2025_94541.pdf",
+     "sha256": "6d331367b6b4a3501f8b52e03794cc84f42fbef4689a738e45c8e30c3a66efa0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 197, DE 17 DE OUTUBRO DE 2025.\nDispõe sobre a incorporação do Ministério Público de Contas dos Municípios do Estado do Pará pelo Tribunal de Contas dos Municípios do Estado do Pará, acrescendo, alterando e revogando dispositivos da Lei Complementar Estadual nº 109, de 27 de dezembro de 2016; revoga a Lei Complementar nº 086, de 03 de janeiro de 2013; a Lei Complementar nº 144, de 2021; a Lei Complementar nº 152, de 15 de junho de 2022 e a Lei Complementar nº 176, de 04 de julho de 2024.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DAS DISPOSIÇÕES GERAIS\nArt. 1º Esta Lei dispõe sobre a incorporação do Ministério Público de Contas dos Municípios do Estado do Pará pelo Tribunal de Contas dos Municípios do Estado do Pará destinada à revisão da Lei Complementar nº 109, de 27 de dezembro de 2016, revogando, de forma expressa, as Leis Complementares nºs 086/13, 144/21, 152/22 e 176/24.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Ministério Público de Contas dos Municípios do Estado do Pará passa a integrar a partir de 1º de janeiro de 2026, a estrutura orgânica do Tribunal de Contas dos Municípios do Estado do Pará, preservadas suas atribuições constitucionais e legais finalísticas, bem como garantida a independência funcional de seus membros e os meios necessários para o desempenho de suas funções, disponibilizados pelo Tribunal de Contas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O acervo patrimonial do Ministério Público de Contas dos Municípios do Estado do Pará passa a integrar, para todos os efeitos legais, o patrimônio do Tribunal de Contas dos Municípios do Estado do Pará.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Tribunal de Contas dos Municípios do Estado do Pará sucederá o Ministério Público de Contas dos Municípios do Estado do Pará em todos os seus direitos e obrigações, inclusive quanto às disponibilidades financeiras, dotações orçamentárias, limites fiscais vinculados à sua estrutura, contratos, convênios e demais ajustes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DAS ALTERAÇÕES NA LEI COMPLEMENTAR Nº 109/2016\nArt. 5º A Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com as seguintes alterações:\nI - ficam alterados o inciso XVII e os §§5º e 6º do art. 1º, que passam a vigorar com as seguintes redações:\n\"Art. 1 º .................................\n...............................................\nXVII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal a qualquer título, excetuadas as nomeações para cargo de provimento em comissão, na administração direta e indireta, inclusive as fundações mantidas pelo Poder Público Municipal, bem como as concessões de aposentadorias e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessivo; ..............................................\n§5º O parecer prévio previsto nos termos do inciso I, deste artigo, que fixar a imputação de débito (alcance) e/ou aplicação de multa, em desfavor do Prefeito Municipal, independentemente da decisão fixada pelo julgamento da Câmara Municipal, dada sua limitação, revestir-se-á em título executivo extrajudicial, conforme imperativo do disposto no §3º, do art. 71, da CF/88.\n§6º Observado o disposto no §5º, deste artigo, a decisão fixada pela Câmara Municipal, não elide a possibilidade de adoção de medidas judiciais e/ou administrativas, sob alçada do Ministério Público Estadual ou Federal, na persecução de fatos tipificáveis junto ao Código Penal Brasileiro e Lei de Improbidade Administrativa, praticados pelo Chefe do Executivo Municipal, a partir de comunicação emitida pelo Tribunal.\"\nII - ficam acrescidos o inciso XVII-A e o §6º-A no art. 1º, com as seguintes redações:\n\"Art. 1 º .......................... .......................................\nXVII-A - apreciar, a constitucionalidade e a legalidade dos atos de fixação de subsídios dos agentes políticos municipais, assim como os atos que estabelecerem a revisão geral anual, nos termos dos incisos V e VI do art. 29 e do inciso X do art. 37, da Constituição Federal, de remessa impositiva ao Tribunal de Contas, observadas as regras de forma e prazo desta Lei Orgânica, de seu Regimento Interno e demais atos normativos regulamentares; .............................................\n§6º-A As Câmaras Municipais deverão, no prazo de até 30 (trinta) dias a contar do julgamento das contas anuais do Chefe do Poder Executivo, comunicar formalmente o resultado ao Tribunal de Contas dos Municípios e publicá-lo em seu Portal da Transparência, observada a regulamentação do referido Tribunal.\"\nIII - ficam alterados os incisos IV, VI e VIII do art. 2º, que passam a vigorar com as seguintes redações:\n\"Art. 2º ............................. ..........................................\nIV - conceder aposentadoria, licença, férias e outros afastamentos aos Conselheiros, Conselheiros-Substitutos e Procuradores de Contas, dependente de inspeção médica, quando para tratamento de saúde, em prazo superior a 30 (trinta) dias; ..........................................\nVI - organizar seus serviços auxiliares, mediante ato próprio aprovado pelo Tribunal Pleno; ..........................................\nVIII - decidir, em última instância, sobre os casos de impedimento e suspeição dos Conselheiros, Conselheiros-Substitutos e, ainda, dos Procuradores de Contas, quando houver conflito de competência ou interesse institucional do Tribunal;\"\nIV - ficam acrescidos os incisos VI-A, VIII-A e XIII no art. 2º, com as seguintes redações:\n\"Art. 2º ................................. ..............................................\nVI-A - realizar concurso público para provimento dos cargos de Conselheiro-Substituto, Procurador de Contas e das demais carreiras de seu quadro de pessoal, homologando seus resultados, na forma legal; .............................................\nVIII-A - homologar as decisões do Ministério Público de Contas sobre impedimentos e suspeições de seus membros, quando solicitado pelo Procurador-Geral; ...........................................\nXIII - celebrar convênios, acordos, parcerias e instrumentos congêneres para o aprimoramento de suas atividades finalísticas;\"\nV - fica acrescido o art. 4ª-A, com a seguinte redação:\n\"Art. 4º-A O Colegiado do Tribunal de Contas dos Municípios é composto, ainda, por 4 (quatro) Conselheiros-Substitutos, nomeados a partir de concurso público de provas e títulos, em conformidade com a Constituição Estadual, observados os seguintes requisitos:\nI - diploma em curso superior referente aos conhecimentos mencionados no art. 119, III, da Constituição do Estado do Pará;\nII - mais de 30 (trinta) anos de idade;\nIII - idoneidade moral e reputação ilibada;\nIV - 10 (dez) anos, pelo menos, de efetiva atividade profissional;\"\nVI - ficam acrescidos o inciso XIV e o §5º, no art. 5º, com as seguintes redações:\n\"Art. 5º ......................... .....................................\nXIV - Ministério Público de Contas dos Municípios do Estado do Pará. ....................................\n§5º A estrutura organizacional do Ministério Público de Contas dos Municípios do Estado do Pará, será detalhada e regulamentada na forma desta Lei.\"\nVII - fica alterado o art. 6º, que passa a vigorar com a seguinte redação:\n\"Art. 6º Funciona, junto ao Tribunal de Contas dos Municípios do Estado do Pará, como órgão essencial ao exercício de sua função jurisdicional de controle externo, o Ministério Público de Contas dos Municípios do Estado do Pará, conforme organização, composição e atribuições dispostas por esta Lei e regulamentação em seu Regimento Interno.\nParágrafo único. O Ministério Público de Contas dos Municípios do Estado do Pará, na forma da Constituição Federal e Estadual, tem como princípios institucionais fundamentais:\nI - a unidade, definido sob a perspectiva de uma instituição, cujos membros atuam em nome do órgão como um todo, sob a chefia do Procurador Geral, exercendo de forma coesa a função de fiscal da lei, no exercício do controle externo;\nII - a indivisibilidade, entendido sob a perspectiva de garantir aos seus membros a não vinculação processual em que oficiem, podendo ser substituídos, uns pelos outros, na forma da lei, sem prejuízo da continuidade e validade dos atos praticados; e\nIII - a independência funcional, entendido sob a perspectiva de garantir a atuação de seus membros, exercida com plena autonomia de convicção técnica, livre de qualquer subordinação hierárquica ou ingerência externa no exercício de suas atribuições constitucionais, legais e regimentais.\"\nVIII - ficam alterados o caput e parágrafo único do art. 8º, que passam a vigorar com as seguintes redações:\n\"Art. 8º É vedado aos Conselheiros, aos Conselheiros-Substitutos e aos Procuradores de Contas:\nParágrafo único. Os Conselheiros, Conselheiros-Substitutos e Procuradores de Contas não tratarão de questões relacionadas ao seu âmbito de competência funcional, com quem possa ter interesse afetado por sua decisão, salvo em reunião oficial, da qual se manterá registro sumário.\"\nIX - ficam acrescidos os arts. 10-A, 10-B e 10-C, com as seguintes redações:\n\"Art. 10-A. Os Conselheiros-Substitutos terão os mesmos direitos, garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Juízes de 3ª Entrância do Tribunal de Justiça do Estado do Pará.\n"
+      },
+      "art-0010-b": {
+       "label": "Art. 10-B",
+       "kind": "article",
+       "text": "Art. 10-B. Aos Procuradores de Contas são aplicados os direitos, garantias, prerrogativas, vedações e deveres estabelecidos em lei específica que discipline sua carreira, observada a independência funcional e a integração administrativa prevista nesta Lei.\n"
+      },
+      "art-0010-c": {
+       "label": "Art. 10-C",
+       "kind": "article",
+       "text": "Art. 10-C. A efetividade e alcance do disposto nos arts. 10, 10-A e 10-B, impõem a competente regulamentação em lei própria, de iniciativa do Tribunal de Contas dos Municípios do Estado do Pará.\"\nX - fica acrescido o Capítulo XI - DO MINISTÉRIO PÚBLICO DE CONTAS DOS MUNICÍPIOS DO ESTADO DO PARÁ, ao Título II - DA ORGANIZAÇÃO DO TRIBUNAL, com a seguinte redação:\n\"CAPÍTULO XI DO MINISTÉRIO PÚBLICO DE CONTAS DOS MUNICÍPIOS DO ESTADO DO PARÁ\n"
+      },
+      "art-0026-a": {
+       "label": "Art. 26-A",
+       "kind": "article",
+       "text": "## Seção I Das Disposições e Competências Gerais\nArt. 26-A. Ao Ministério Público de Contas dos Municípios do Estado do Pará compete promover e fiscalizar o cumprimento e a guarda da Constituição e das Leis, no que se referir à fiscalização contábil, financeira, orçamentária, operacional e patrimonial, da competência do Tribunal de Contas dos Municípios do Estado do Pará, que lhe garantirá os meios necessários para o pleno exercício de suas atribuições.\nParágrafo único. O Ministério Público de Contas é composto por 07 (sete) Procuradores, nomeados na forma da Constituição Federal, Estadual e desta Lei, com carreira disciplinada em lei específica.\n"
+      },
+      "art-0026-b": {
+       "label": "Art. 26-B",
+       "kind": "article",
+       "text": "Art. 26-B. Ao Ministério Público de Contas dos Municípios do Estado do Pará, compete:\nI - promover a defesa da ordem jurídica, guardando a Constituição e as Leis, fiscalizando sua execução, requerendo perante o Tribunal de Contas dos Municípios do Estado do Pará as medidas e providências do interesse da Justiça, da Administração e do Erário Público, bem como outras definidas em lei ou que decorram de suas funções;\nII - fazer-se representar nas sessões do Tribunal de Contas dos Municípios do Estado do Pará e dizer do direito, oralmente ou por escrito, sobre todos os assuntos sujeitos à apreciação do Tribunal, sendo obrigatória a sua audiência nos atos de admissão de pessoal, concessão inicial de aposentadoria, pensão, prestação ou tomada de contas, e outros que a lei e/ou o Regimento Interno do Tribunal de contas indicar;\nIII - interpor representação, bem como os recursos permitidos e o pedido de revisão, na forma desta Lei e do Regimento Interno do Tribunal de Contas dos Municípios do Estado do Pará;\nIV - emitir parecer prévio, de caráter opinativo, assim como se manifestar oralmente nas sessões deliberativas do Tribunal de Contas dos Municípios do Estado do Pará quando da apreciação de proposições legislativas e demais atos normativos que versem sobre suas atribuições e organização, bem como sobre direitos, garantias, prerrogativas e vedações de seus membros;\nV - propor de ofício e atuar na celebração de Termo de Ajustamento de Gestão, observada a regulamentação estabelecida nesta Lei e no Regimento Interno do Tribunal de Contas dos Municípios do Estado do Pará;\nVI - propor à Presidência do Tribunal de Contas a criação e a extinção de cargos, bem como a fixação dos subsídios de seus membros, para posterior encaminhamento ao Poder Legislativo Estadual;\nVII - firmar convênios, termos de cooperação técnica e outros instrumentos de interesse do Ministério Público de Contas, observada a exigência de prévia anuência do Tribunal de Contas quando impliquem em obrigações financeiras ou orçamentárias;\nVIII - elaborar normas regulamentares internas, vinculadas às atividades finalísticas dos Procuradores de Contas e de seus órgãos, bem como dos fluxos processuais internos;\nParágrafo único. Sem prejuízo do disposto no inciso VIII deste artigo, o Procurador- Geral de Contas, cientificará a Presidência do Tribunal, no prazo de até 05 (cinco) dias úteis, da celebração do instrumento, encaminhando-lhe cópia de seu inteiro teor.\n"
+      },
+      "art-0026-c": {
+       "label": "Art. 26-C",
+       "kind": "article",
+       "text": "Art. 26-C. A competência regulamentar assegurada ao Ministério Público de Contas, na forma desta Lei, está adstrita ao balizamento de suas atribuições finalísticas, preconizada a independência funcional, estando vedada a ampliação de competências de natureza administrativa, orçamentária e financeira.\n§1º Sem prejuízo do disposto no caput, é nulo de pleno direito ato regulamentar expedido pelo Ministério Público de Contas, que estabeleça acréscimos de despesas ou que interfira na gestão administrativa, orçamentária e financeira do Tribunal de Contas dos Municípios do Estado do Pará.\n§2º Excetua-se da vedação prevista no §1º, os benefícios, as vantagens e os direitos expressamente estabelecidos em lei específica da carreira dos Procuradores de Contas, bem como sua regulamentação operacional necessária à implementação.\n"
+      },
+      "art-0026-d": {
+       "label": "Art. 26-D",
+       "kind": "article",
+       "text": "## Seção II Da Organização e Das Competências Setoriais\nArt. 26-D. O Ministério Público junto ao Tribunal de Contas dos Municípios do Estado do Pará, observado o disposto no art. 6º desta Lei, compreende:\nI - Órgãos de Deliberação Superior:\na) o Colégio de Procuradores;\nb) a Procuradoria-Geral;\nc) a Subprocuradoria-Geral;\nd) o Conselho Superior de Procuradores;\ne) a Corregedoria Ministerial;\nf) a Ouvidoria Ministerial.\nII - Órgãos de Execução:\na) 1ª Procuradoria de Contas dos Municípios;\nb) 2ª Procuradoria de Contas dos Municípios;\nc) 3ª Procuradoria de Contas dos Municípios;\nd) 4ª Procuradoria de Contas dos Municípios;\ne) 5ª Procuradoria de Contas dos Municípios;\nf) 6ª Procuradoria de Contas dos Municípios;\ng) 7ª Procuradoria de Contas dos Municípios.\nIII - Órgãos Auxiliares:\na) a Secretaria Ministerial; e\nb) os Centros de Apoio Especializado.\nParágrafo único. A estrutura organizacional do Ministério Público de Contas, para fins administrativos, orçamentários e financeiros é integrada à estrutura do Tribunal de Contas, garantida a independência funcional de seus membros.\n"
+      },
+      "art-0026-e": {
+       "label": "Art. 26-E",
+       "kind": "article",
+       "text": "## Subseção I Do Colégio de Procuradores\nArt. 26-E. O Colégio de Procuradores de Contas dos Municípios é o órgão máximo de deliberação superior do Ministério Público de Contas dos Municípios do Estado do Pará, integrado por todos os membros da carreira, presidido pelo Procurador-Geral de Contas dos Municípios e organizado na forma de regimento aprovado por maioria absoluta de seus membros.\n"
+      },
+      "art-0026-f": {
+       "label": "Art. 26-F",
+       "kind": "article",
+       "text": "Art. 26-F. Compete ao Colégio de Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará:\nI - regulamentar, por ato próprio, o seu funcionamento;\nII - deliberar sobre a destituição do Procurador-Geral de Contas, do Corregedor e do Ouvidor em caso de abuso de poder, conduta incompatível ou omissão grave, assegurada a ampla defesa, o contraditório e o devido processo legal;\nIII - eleger o Corregedor e o Ouvidor Ministeriais;\nIV - elaborar e aprovar resoluções e outros atos de caráter normativo, acerca de matérias afetas às atribuições do Ministério Público de Contas;\nV - elaborar o Regimento Interno do Ministério Público de Contas, bem como suas alterações posteriores;\nVI - elaborar anteprojeto de lei complementar estabelecendo a organização da carreira e as atribuições dos Procuradores de Contas, observadas as especificidades de suas competências;\nVII - deliberar sobre a distribuição dos encargos, atribuições e competências dos Procuradores de Contas e dos servidores;\nVIII - definir o Plano Estratégico Institucional e os Planos Gerais de Atuação;\nIX - decidir, em grau de recurso, sobre questões institucionais;\nX - elaborar e aprovar proposta de regulamento de concurso público para ingresso de membro do Ministério Público de Contas dos Municípios do Estado do Pará;\nXI - solicitar, ao Procurador-Geral de Justiça, o ajuizamento de ação civil de decretação de perda do cargo ou de cassação de aposentadoria ou de disponibilidade de membro vitalício do Ministério Público de Contas;\nXII - exercer outras atribuições compatíveis com a função e a natureza do órgão.\n"
+      },
+      "art-0026-g": {
+       "label": "Art. 26-G",
+       "kind": "article",
+       "text": "## Subseção II Da Procuradoria-Geral e da Subprocuradoria-Geral\nArt. 26-G. A Procuradoria-Geral do Ministério Público de Contas dos Municípios será exercida pelo Procurador-Geral de Contas dos Municípios, a quem compete as seguintes atribuições:\nI - exercer a chefia do Ministério Público de Contas, supervisionando e dirigindo seus serviços e o representando para todos os fins de direito;\nII - comparecer à Assembleia Legislativa ou suas comissões, espontaneamente ou quando regularmente convocado, para prestar esclarecimentos sobre assunto relacionado ao Ministério Público de Contas dos Municípios do Estado do Pará, previamente determinado;\nIII - integrar e presidir o Colégio de Procuradores e o Conselho Superior de Procuradores do Ministério Público de Contas e os demais órgãos conforme o previsto nesta Lei Complementar;\nIV - conhecer e dirimir suspeições, impedimentos e conflitos de atribuições dos membros do Ministério Público de Contas, cabendo recurso de sua decisão ao Colégio de Procuradores;\nV - expedir, no âmbito da sua competência, os atos próprios necessários ao desempenho da atividade finalística do Ministério Público de Contas, que não comportem a realização de despesas;\nVI - encaminhar à Presidência do Tribunal de Contas, proposta de anteprojeto de lei, de interesse da atuação finalística do Ministério Público de Contas, para apreciação e encaminhamento ao Poder Legislativo Estadual;\nVII - dar posse aos Procuradores de Contas dos Municípios após a nomeação sob encargo do Presidente do Tribunal de Contas, observadas as competências e formalidades legais;\nVIII - designar membros do Ministério Público de Contas para:\na) exercerem as atribuições de dirigente das Procuradorias;\nb) exercer as atribuições da Subprocuradoria-Geral;\nc) exercerem as atribuições das Coordenadorias;\nd) integrar organismos estatais afetos à área de atuação do Ministério Público de Contas dos Municípios do Estado do Pará;\ne) atuarem como membros da Comissão de concurso público destinada ao provimento do cargo de Procurador de Contas, no âmbito de certame realizado pelo Tribunal de Contas, e indicar, dentre os Procuradores de Contas, o seu presidente.\nIX - organizar a lotação interna dos servidores à disposição do Ministério Público de Contas, a qual será remetida à Presidência do Tribunal, para as providências administrativas cabíveis;\nX - organizar, homologar e remeter ao Presidente do Tribunal a escala de férias anual dos Procuradores de Contas e servidores lotados no Ministério Público de Contas, para fins de providências administrativas de alçada, assim como as de eventuais suspensões ou interrupções;\nXI - remeter ao Presidente do Tribunal os pedidos de concessão e gozo de licença- prêmio dos Procuradores de Contas, para fins de providências administrativas de alçada, assim como as de eventuais suspensões ou interrupções;\nXII - remeter ao Presidente do Tribunal de Contas os pedidos de conversão de férias e licenças-prêmio em pecúnia formulados pelos Procuradores de Contas dos Municípios;\nXIII - analisar e decidir sobre os pedidos de afastamento legal dos Procuradores de Contas, remetendo-os, em caso de deferimento, à Presidência do Tribunal de Contas, para adoção das demais medidas administrativas de alçada, assim como as de eventuais suspensões ou interrupções;\nXIV - solicitar à Presidência do Tribunal o apoio administrativo e de pessoal necessários ao desempenho das atribuições do Ministério Público de Contas;\nXV - submeter ao Colégio de Procuradores as propostas de criação e extinção de cargos e serviços auxiliares de apoio funcional do Ministério Público de Contas, para posterior encaminhamento à Presidência do Tribunal de Contas;\nXVI - solicitar ao Presidente do Tribunal a abertura de concurso público para o provimento dos cargos de Procurador de Contas e de Analista Ministerial, observadas as disposições legais de regência e as disponibilidades orçamentárias e financeiras do Tribunal;\nXVII - requisitar à Presidência do Tribunal, a nomeação e exoneração dos ocupantes de cargos efetivos e em comissão, bem como a designação e a dispensa de funções de confiança fixadas em lei para atuação no Ministério Público de Contas;\nXVIII - subscrever e encaminhar, ao Presidente do Tribunal, os pedidos de concessão de diárias, emissão de passagens e de inscrição em cursos e eventos técnicos análogos, de Procuradores de Contas e dos servidores lotados no Ministério Público de Contas, para fins de análise, autorização e demais providências administrativas de alçada, observada a regulamentação interna fixada para Conselheiros e demais servidores da Corte de Contas;\nXIX - opinar sobre a situação funcional dos serviços auxiliares, bem como se manifestar previamente sobre o processo de promoção ou progressão dos servidores efetivos do cargo de Analista Ministerial, previstos em lei, antes da apreciação pela Presidência do Tribunal de Contas.\n§1º O Procurador-Geral será substituído nos seus impedimentos, ausências, férias ou licenças, pelo Subprocurador-Geral de Contas, e, na ausência de ambos, pelo Corregedor.\n§2º Vagando o cargo de Procurador-Geral de Contas antes do término do mandato, exercerá interinamente o Procurador de Contas mais antigo na carreira do Ministério Público de Contas dos Municípios do Estado do Pará, até a posse do Procurador-Geral eleito para novo mandato, que ocorrerá no prazo máximo de 15 (quinze) dias a contar da vacância, observado, no que couber, o disposto nesta Lei.\n"
+      },
+      "art-0026-h": {
+       "label": "Art. 26-H",
+       "kind": "article",
+       "text": "Art. 26-H. O Procurador-Geral do Ministério Público de Contas dos Municípios do Estado do Pará é nomeado pelo Chefe do Poder Executivo, dentre os integrantes do Colégio de Procuradores com mais de 35 (trinta e cinco) anos de idade, mediante lista tríplice elaborada na forma desta Lei Complementar, para mandato de 02 (dois) anos, vedada a recondução.\n§1º A lista tríplice a que se refere este artigo será formada pelos membros mais votados em eleição realizada para esse fim, mediante voto secreto da totalidade de seus membros, por até 03 (três) candidatos e enviada para escolha ao Chefe do Poder Executivo pelo Procurador-Geral, até 30 (trinta) dias do encerramento do mandato.\n§2º Se decorridos 15 (quinze) dias do recebimento da lista tríplice, não tiver o Chefe do Poder Executivo feito a escolha, será investido automaticamente o membro mais votado dentre os integrantes da lista e havendo empate, o mais idoso.\n"
+      },
+      "art-0026-i": {
+       "label": "Art. 26-I",
+       "kind": "article",
+       "text": "Art. 26-I. A Subprocuradoria-Geral de Contas exercerá as funções e atribuições que lhe forem delegadas pelo Procurador-Geral.\nParágrafo único. Exercer as competências previstas nos incisos IV, X, XI, XII, XIII e XVIII, do art. 26-G desta Lei, em relação ao Procurador-Geral de Contas.\n"
+      },
+      "art-0026-j": {
+       "label": "Art. 26-J",
+       "kind": "article",
+       "text": "## Subseção III Do Conselho Superior\nArt. 26-J. O Conselho Superior é o órgão consultivo, presidido pelo Procurador-Geral e integrado pelo Corregedor Ministerial, como membros natos e por outro Procurador de Contas, como membro efetivo, e terá suas atribuições definidas nesta Lei e regulamentadas em ato do Colégio de Procuradores.\n"
+      },
+      "art-0026-k": {
+       "label": "Art. 26-K",
+       "kind": "article",
+       "text": "Art. 26-K. Competem ao Conselho Superior do Ministério Público de Contas:\nI - elaborar a lista tríplice, de que trata o §1º, do art. 26-H desta Lei, para o encaminhamento ao Chefe do Poder Executivo, para a escolha do Procurador-Geral do Ministério Público de Contas dos Municípios;\nII - decidir sobre o vitaliciamento de membros do Ministério Público de Contas, após a conclusão do estágio probatório, aplicando os critérios objetivos estabelecidos em lei específica da carreira;\nIII - autorizar o afastamento de membro do Ministério Público de Contas dos Municípios do Estado do Pará para frequentar curso de especialização, mestrado ou doutorado, no país ou no exterior;\nIV - julgar o processo administrativo disciplinar (PAD) contra membros do Ministério Público de Contas dos Municípios do Estado do Pará e aplicar as penalidades cabíveis;\nV - conhecer a correição realizada pela Corregedoria Ministerial, recomendando, quando for o caso, as providências que devam ser tomadas.\n§1º Os critérios para vitaliciamento dos membros do Ministério Público de Contas dos Municípios são os estabelecidos em lei específica da carreira, competindo ao Conselho Superior a aplicação de tais critérios e a regulamentação dos procedimentos operacionais necessários.\n§2º As decisões do Conselho Superior do Ministério Público de Contas relativas ao vitaliciamento, aos afastamentos e aos procedimentos disciplinares de seus membros são definitivas, não se sujeitando à revisão ou homologação pelo Tribunal de Contas dos Municípios do Estado do Pará, preservada, em tais matérias, a plena autonomia funcional assegurada constitucionalmente ao Ministério Público de Contas.\n"
+      },
+      "art-0026-l": {
+       "label": "Art. 26-L",
+       "kind": "article",
+       "text": "## Subseção IV Da Corregedoria Ministerial\nArt. 26-L. A Corregedoria Ministerial é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas dos Municípios, conforme ato normativo do Colégio de Procuradores de Contas dos Municípios.\n§1º O Corregedor Ministerial será eleito pelo Colégio de Procuradores, para mandato de 02 (dois) anos, vedada recondução, correspondendo ao mesmo período de mandato do Procurador-Geral.\n§2º O Corregedor Ministerial será substituído, no caso de ausência ou em seus impedimentos, férias ou licenças, por um Procurador designado pelo Procurador-Geral.\n§3º Ocorrendo a vacância do cargo, o Colégio de Procuradores, elegerá novo Corregedor Ministerial, para conclusão do período de mandato.\n§4º A eleição, na hipótese do §3º, não comporta impedimento para a eleição de mandato subsequente, dada a vedação de reeleição, previsto no §1º, deste artigo.\n"
+      },
+      "art-0026-m": {
+       "label": "Art. 26-M",
+       "kind": "article",
+       "text": "Art. 26-M. São atribuições da Corregedoria Ministerial:\nI - realizar correição, remetendo relatório reservado ao Colégio de Procuradores;\nII - instaurar e presidir, de ofício ou por provocação dos demais órgãos da Administração Superior do Ministério Público de Contas ou de qualquer interessado, processo administrativo disciplinar (PAD) contra membro da Instituição;\nIII - avaliar o desempenho de membros em estágio probatório, remetendo relatório detalhado e reservado ao Conselho Superior do Ministério Público de Contas;\nIV - desempenhar as atribuições do Subprocurador-Geral de Contas, previstas em lei ou regulamento, nas hipóteses de ausência ou impedimento do titular.\n"
+      },
+      "art-0026-n": {
+       "label": "Art. 26-N",
+       "kind": "article",
+       "text": "## Subseção V Da Ouvidoria Ministerial\nArt. 26-N. A Ouvidoria Ministerial tem por finalidade contribuir para elevar os padrões de qualidade, transparência, presteza e segurança das atividades finalísticas do Ministério Público de Contas dos Municípios.\n§1º O Ouvidor Ministerial será eleito pelo Colégio de Procuradores, para mandato de 02 (dois) anos, vedada recondução, correspondendo ao mesmo período de mandato do Procurador-Geral.\n§2º O Ouvidor Ministerial será substituído, no caso de ausência ou em seus impedimentos, férias ou licenças, por um Procurador designado pelo Procurador-Geral.\n§3º Ocorrendo a vacância do cargo, o Colégio de Procuradores, elegerá novo Ouvidor Ministerial, para conclusão do período de mandato.\n§4º A eleição, na hipótese do §3º, não comporta impedimento para a eleição de mandato subsequente, dada a vedação de reeleição, previsto no §1º, deste artigo.\n"
+      },
+      "art-0026-o": {
+       "label": "Art. 26-O",
+       "kind": "article",
+       "text": "Art. 26-O. As competências e funcionamento da Ouvidoria Ministerial, observadas as disposições desta Lei, serão regulamentados em ato próprio do Ministério Público de Contas dos Municípios do Estado do Pará.\n"
+      },
+      "art-0026-p": {
+       "label": "Art. 26-P",
+       "kind": "article",
+       "text": "## Subseção VI Dos Órgãos de Execução\nArt. 26-P. São órgãos de execução do Ministério Público de Contas dos Municípios do Estado do Pará, as Procuradorias de Contas, em número de 07 (sete), que terão sua organização, funcionamento e atribuições definidas em ato próprio do Colégio de Procuradores.\n"
+      },
+      "art-0026-q": {
+       "label": "Art. 26-Q",
+       "kind": "article",
+       "text": "Art. 26-Q. A titularidade e atribuições das Procuradorias de Contas serão exercidas, pelos Procuradores de Contas, respeitadas as competências privativas do Procurador- Geral, e observados os atos normativos sobre a distribuição interna dos serviços, que desenvolvem as atribuições do Ministério Público de Contas dos Municípios perante o plenário e os órgãos fracionários do Tribunal de Contas dos Municípios, cabendo-lhes, especialmente:\nI - oficiar nos feitos de competência no Pleno e nas Câmaras do Tribunal de Contas dos Municípios;\nII - interpor e contra-arrazoar recurso ou pedido de revisão, na forma prescrita por esta Lei e pelo Regimento Interno do Tribunal de Contas dos Municípios, além dos previstos na legislação processual e administrativa vigente, nos feitos em que oficiar.\n"
+      },
+      "art-0026-r": {
+       "label": "Art. 26-R",
+       "kind": "article",
+       "text": "Art. 26-R. No exercício de suas funções, os Procuradores de Contas gozam das seguintes prerrogativas protocolares:\nI - tratamento compatível com a dignidade de suas funções;\nII - uso de vestes talares e insígnias privativas;\nIII - assento em local adequado durante as sessões do Tribunal;\nIV - precedência protocolar compatível com suas atribuições constitucionais;\nV - inviolabilidade pelas opiniões que externar no exercício de suas funções.\n"
+      },
+      "art-0026-s": {
+       "label": "Art. 26-S",
+       "kind": "article",
+       "text": "## Subseção VII Dos Órgãos Auxiliares\nArt. 26-S. São órgãos auxiliares do Ministério Público de Contas dos Municípios do Estado do Pará, que terão sua organização, funcionamento e atribuições definidas em ato próprio do Colégio de Procuradores:\nI - a Secretaria Ministerial; e\nII - os Centros de Apoio Especializado.\n§1º Os Centros de Apoio Especializado serão coordenados por Procuradores de Contas, designados pelo Procurador-Geral.\n§2º Os órgãos auxiliares, vinculados exclusivamente às atividades finalísticas do Ministério Público de Contas dos Municípios do Estado do Pará, terão suas normas de funcionamento regulamentadas em ato próprio, aprovado pelo Colégio de Procuradores, quando não importarem em aumento de despesa.\n"
+      },
+      "art-0026-t": {
+       "label": "Art. 26-T",
+       "kind": "article",
+       "text": "Art. 26-T. O Ministério Público de Contas dos Municípios contará com o apoio administrativo e de pessoal do Tribunal de Contas dos Municípios do Estado do Pará, observada a estruturação prevista na Lei nº 9.493/2021 e regulamentação normativa a ser expedida pelo Tribunal Pleno.\"\nXI - ficam alteradas as nomenclaturas do Título III - DA FISCALIZAÇÃO, DA PRESTAÇÃO E TOMADA DE CONTAS ESPECIAL e o Capítulo I - DA FISCALIZAÇÃO A CARGO DO TRIBUNAL, que passam a vigorar com as seguintes redações:\n\"TÍTULO III DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA, ORÇAMENTÁRIA, OPERACIONAL E PATRIMONIAL\n"
+      },
+      "art-0082-b": {
+       "label": "Art. 82-B",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS PRESTAÇÕES DE CONTAS, ATOS DE PESSOAL E FISCALIZAÇÕES\"\n## XII - fica alterado o inciso I do art. 29, que passa a vigorar com a seguinte redação:\n## \"Art. 29. .......................\n## I - admissão de pessoal, a qualquer título, por órgão ou entidade das administrações direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público Municipal, excetuadas as nomeações para cargo de provimento em comissão;\"\n## XIII - fica revogado o parágrafo único do art. 29; XIV - fica alterada nomenclatura da Seção II - Dos Atos Sujeitos à Fiscalização, inserida no Capítulo I do Título III, que passa a vigorar com a seguinte redação:\n## \"Seção II - Dos Atos e Contratos Sujeitos à Fiscalização\"\n## XV - fica revogado o inciso II do art. 32;\n## XVI - ficam acrescidas as alíneas \"e\" e \"f\" no inciso III do art. 32, com as seguintes redações:\n## \"Art. 32. ................. ...............................\n## III - requisição de informações e documentos relativos a(s): ....................................\n## e) prestações de contas, nos termos desta Lei Orgânica, Regimento Interno ou outro Ato Próprio;\n## f) portais da transparência.\"\n## XVII - fica alterado o §1º do art. 40, que passa a vigorar com a seguinte redação:\n## \"Art. 40. ..........................\n## §1º O resultado da apuração será encaminhado ao Tribunal para julgamento, de acordo com o prazo e a forma disciplinados em Ato Próprio. .......................................\"\n## XVIII - fica acrescido o inciso V no art. 45, com a seguinte redação:\n## \"Art. 45. ...................... .....................................\n## V - prescritas, quando incidentes quaisquer das hipóteses previstas nesta Lei e no Regimento Interno do Tribunal;\"\n## XIX - fica acrescido o art. 48-A, com a seguinte redação:\n## \"Art. 48-A. Expirado o prazo a que se refere o caput do art. 48 desta Lei, sem manifestação do responsável, o Tribunal poderá:\n## I - determinar o desconto integral ou parcelado da dívida nos vencimentos, salários ou proventos do responsável, observados os limites previstos na legislação pertinente;\n## II - adotar as providências para protesto do título executivo, observados os limites previstos na legislação pertinente;\n## III - solicitar a cobrança judicial da dívida por intermédio da Procuradoria Geral do Estado do Pará.\"\n## XX - fica alterado o §1º do art. 72, que passa a vigorar com a seguinte redação:\n## \"Art. 72. .................................\n## §1º O valor da multa, de que trata o caput deste artigo, será calculado com base no valor da unidade fiscal, apurado na data de efetivo pagamento pelo responsável. ..........................................\"\n## XXI - fica alterado o caput do art. 76, que passa a vigorar com a seguinte redação:\n## \"Art. 76. Comprovada a ocorrência de fraude em Processo Licitatório, garantido o direito à ampla defesa e ao contraditório, o Tribunal declarará a inidoneidade do licitante para contratar com o Poder Público Municipal, pelo prazo previsto na legislação aplicável ao certame ou contrato, observado, conforme o caso:\"\n## XXII - ficam acrescidos os incisos I e II, bem como o parágrafo único, no art. 76, com as seguintes redações:\n## \"Art. 76. .................................\n## I - o disposto no art. 156, §5°, da Lei Federal nº 14.133, de 1º de abril de 2021, com prazo mínimo de 3 (três) e máximo de 6 (seis) anos;\n## II - o disposto no art. 83, inciso IV, da Lei Federal nº 13.303, de 30 de junho de 2016, quando se tratar de licitações ou contratos regidos por esta Lei.\n## Parágrafo único. A aplicação da penalidade poderá ser acompanhada da determinação de bloqueio de bens ou valores, quando apurada a ocorrência de dano ao erário, na forma desta Lei.\"\n## XXIII - fica alterado o §4º, do art. 78-A, que passa a vigorar com a seguinte redação:\n## \"Art. 78-A. ......................... ...........................................\n## §4º O reconhecimento da incidência da prescrição ressarcitória e sancionatória, não afasta a obrigatoriedade de apreciação das contas anuais do Chefe do Poder Executivo Municipal e emissão de parecer prévio, por este Tribunal e, consequentemente, o julgamento político sob encargo do Poder Legislativo Municipal, nos termos do art. 71,\n## § 2º da Constituição do Estado do Pará, no prazo de 90 (noventa) dias, após o seu encaminhamento.\"\n## XXIV - fica alterado o inciso II, do art. 78-B, que passa a vigorar com a seguinte redação:\n## \"Art. 78-B. .................... ......................................\n## II - quando do julgamento de processos que se enquadrem nas hipóteses de prescrição, a decisão do órgão colegiado reconhecerá a prescrição, afastando-se, por conseguinte, a determinação de restituição ao erário e a imposição das sanções previstas nesta Lei e Regimento Interno do Tribunal.\"\n## XXV - fica alterado o §2º, do art. 78-C, que passa a vigorar com a seguinte redação:\n## \"Art. 78-C. .............. .............................\n## §2º Constatada a prescrição das pretensões punitivas e ressarcitórias, pode o Tribunal deixar de prosseguir na análise das contas, como medida de racionalização administrativa e economia processual, extinguindo o feito, com resolução de mérito.\"\n## XXVI - fica alterado o inciso VI, do art. 78-F, que passa a vigorar com a seguinte redação:\n## \"Art. 78-F. ............... ................................\n## VI - sempre que delongado o processo por razão imputável unicamente ao responsável, a exemplo da submissão extemporânea de elementos adicionais, pedidos de dilação de prazos, pedidos de reabertura de instrução processual ou realização de diligências necessárias causadas por conta de algum fato novo trazido pelo jurisdicionado não suficientemente documentado nas manifestações processuais.\"\n## XXVII - fica alterado o §1º, do art. 78-G, que passa a vigorar com a seguinte redação:\n## \"Art. 78-G. ...................\n## §1º A prescrição pode se interromper uma única vez por causa que, por sua natureza, seja evidenciada no curso do processo. .................................\"\n## XXVIII - fica alterado o art. 78-O, que passa a vigorar com a seguinte redação:\n## \"Art. 78-O. Preservada a autonomia e competência do Tribunal de Contas, na fixação de critérios de seletividade e autuação processual, baseados em critérios de risco, relevância e materialidade, estabelece-se o tratamento prioritário, pelas unidades técnicas, pelo Ministério Público de Contas e pelos respectivos Conselheiros-Relatores, dos processos com maior risco de prescrição das pretensões punitivas, ressarcitórias e executórias.\"\n## XXIX - fica alterado o caput do art. 78-R, que passa a vigorar com a seguinte redação:\n## \"Art. 78-R. As regras de prescrição das pretensões sancionatórias e ressarcitórias observarão o seguinte regime de transição:\"\n## XXX - ficam acrescidos os incisos I e II, no art. 78-R, com as seguintes redações:\n## \"Art. 78-R. ....................\n## I - até 22 de novembro de 2022, aplicam-se as disposições da Lei nº 9.873, de 23 de novembro de 1999, relativas à prescrição ordinária e intercorrente;\n## II - a partir de 22 de novembro de 2022, incidem os prazos, marcos temporais e o termo inicial da contagem previstos nesta Lei Complementar, sobre todos os processos em curso, ressalvadas as decisões já transitadas em julgado até essa data.\"\n## XXXI - fica alterado o caput do art. 82, que passa a vigorar com a seguinte redação:\n## \"Art. 82. Cabem embargos de declaração contra qualquer decisão proferida no âmbito do Tribunal de Contas para: .................................\"\n## XXXII - ficam revogados os §§1º e 2º do art. 82;\n## XXXIII - ficam acrescidos os incisos I, II e III, bem como o parágrafo único, no art. 82, com as seguintes redações:\n## \"Art. 82. ..........................\n## I - esclarecer obscuridade ou eliminar contradição;\n## II - suprir omissão de ponto ou questão sobre o qual o Tribunal, o Relator ou o Presidente devia se pronunciar de ofício ou a requerimento;\n## III - corrigir erro material.\n## Parágrafo único. Considera-se omissa a decisão que incorra em quaisquer das hipóteses previstas no Código de Processo Civil e na forma detalhada pelo Regimento Interno.\"\n## XXXIV - ficam acrescidos os arts. 82-A, 82-B e 82-C, com as seguintes redações:\n## \"Art. 82-A. Os embargos de declaração serão opostos no prazo de 10 (dez) dias, em petição dirigida ao prolator da decisão embargada, com a indicação do vício.\n## §1º Na hipótese de alcançar direito de terceiro, o Relator ou o Presidente procederá com sua intimação para, querendo, manifestar-se, também no prazo de 15 (quinze) dias, caso o eventual acolhimento dos embargos implique modificação da decisão embargada.\n## §2º O Relator e, por conseguinte, o órgão colegiado conhecerá dos embargos de declaração como agravo interno se entender ser este o recurso cabível, oportunizando ao recorrente a complementação das razões, na forma do Regimento Interno.\nArt. 82-B. Os embargos de declaração não possuem efeito suspensivo, mas interrompem o prazo para a interposição de outros recursos por quaisquer das partes.\n§1º A eficácia da decisão embargada poderá ser suspensa pelo Relator ou pelo Presidente se demonstrada a probabilidade de provimento do recurso ou, sendo relevante a fundamentação, se houver risco de dano grave ou de difícil reparação.\n§2º Caso o acolhimento dos embargos implique modificação da decisão, a parte que já houver interposto outro recurso terá o direito de complementar ou alterar suas razões, nos exatos limites da modificação, no prazo de 15 (quinze) dias, contado da intimação da decisão dos embargos.\n"
+      },
+      "art-0082-c": {
+       "label": "Art. 82-C",
+       "kind": "article",
+       "text": "Art. 82-C. Quando manifestamente protelatórios, o Tribunal, em decisão fundamentada, condenará o embargante a pagar multa de até 2% (dois por cento) sobre o valor atualizado da multa aplicada ou do débito imputado, conforme o caso.\n§1º Na reiteração de embargos protelatórios, a multa será elevada a até 10% (dez por cento) sobre a mesma base de cálculo, e a interposição de qualquer recurso ficará condicionada ao depósito prévio do valor da multa prevista no caput.\n§2º Não serão admitidos novos embargos de declaração se os 02 (dois) anteriores tiverem sido considerados protelatórios.\"\nXXXV - fica acrescido o §1º-A no art. 84, com a seguinte redação:\n\"Art. 84. .................... ....................................\n§1º-A Os autos de Pedido de Revisão vinculados à rescisão de parecer prévio exarado em contas de governo ou em contas anuais do Chefe do Poder Executivo Municipal, até o exercício financeiro de 2016, terão sua apreciação assegurada, nos termos do regramento fixado pela Lei Complementar nº 084/2012.\nXXXVI - fica acrescido o inciso V no art. 85, com a seguinte redação:\n\"Art. 85. ................. .................................\nV - assinatura de quem tenha legitimidade para fazê-lo.\"\nCAPÍTULO III DAS DISPOSIÇÕES FINAIS\nArt. 6º Ficam a contar de 1º de janeiro de 2026, integralmente revogadas as Leis Complementares nºs 086, de 03 de janeiro de 2013; 144, de 2021; 152, de 15 de junho de 2022 e 176, de 04 de julho de 2024.\nArt. 7º Os processos administrativos e/ou judiciais em curso no âmbito do Ministério Público de Contas dos Municípios do Estado do Pará prosseguirão normalmente após a incorporação, mantidas as competências e atribuições dos membros responsáveis.\nArt. 8º Os contratos, convênios e demais instrumentos jurídicos firmados pelo Ministério Público de Contas dos Municípios do Estado do Pará permanecerão válidos e eficazes, sendo o Tribunal de Contas dos Municípios do Estado do Pará o sucessor em todos os direitos e obrigações.\nArt. 9º Os servidores do quadro do Ministério Público de Contas dos Municípios do Estado do Pará passarão a integrar o quadro de pessoal do Tribunal de Contas dos Municípios do Estado do Pará, conforme disciplinado em lei.\nArt. 10. O Tribunal de Contas dos Municípios do Estado do Pará editará, no prazo de 180 (cento e oitenta) dias a contar da vigência desta Lei, os atos normativos necessários à implementação das disposições desta Lei, incluindo alterações no Regimento Interno.\nArt. 11. As dotações orçamentárias do Ministério Público de Contas dos Municípios do Estado do Pará para o exercício de 2026 serão incorporadas ao orçamento do Tribunal de Contas dos Municípios do Estado do Pará, mediante os ajustes necessários na Lei Orçamentária Anual.\nArt. 12. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos:\nI - imediatamente, em relação ao art. 1º e aos incisos I, II, V, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI, XXII, XXIII, XXIV, XXV, XXVI, XXVII, XVIII, XIX, XXX, XXXI, XXXII, XXXIII, XXXIV, XXXV e XXXVI do art. 5º;\nII - a partir de 1º de janeiro de 2026, em relação aos arts. 2º, 3º e 4º; aos incisos III, IV , VI, VII, VIII, IX, X, do art. 5º e aos arts. 6º, 7º, 8º, 9º, 10 e 11.\nPALÁCIO DO GOVERNO, 17 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.404, DE 20/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-20; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-198",
+   "short": "LC 198/2025",
+   "title": "Lei Complementar nº 198, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei198_2025_96414.pdf",
+   "first_law": "lc-2025-198",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei198_2025_96414.pdf",
+     "sha256": "529c1b7e511c9536c5ab7be4642ca500ca7d06b24a562881bfedf6ae227bcebd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 198, DE 28 DE OUTUBRO DE 2025.\nDispõe sobre a elevação de entrância da Promotoria de Justiça de Mocajuba e a reclassificação do respectivo cargo na carreira do Ministério Público do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica elevada da Primeira para a Segunda Entrância a Promotoria de Justiça e o respectivo cargo de Promotor de Justiça de Mocajuba.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ao atual ocupante do cargo de Promotor de Justiça lotado na Promotoria de Justiça de Mocajuba, elevada na forma do art. 1º desta Lei Complementar, é garantido o direito de opção previsto no art. 107, §§ 1º, 2º e 3º, da Lei Complementar nº 057, de 6 de julho de 2006.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará, respeitado o limite total da despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o disposto no art. 169 da Constituição Federal, observado a disponibilidade orçamentário-financeira.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.415, DE 29/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-199",
+   "short": "LC 199/2025",
+   "title": "Lei Complementar nº 199, de 2025 (Dispõe sobre a carreira dos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei199_2025_81721.pdf",
+   "first_law": "lc-2025-199",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei199_2025_81721.pdf",
+     "sha256": "80bb5e126c78f0c2961ceb1f01030736d001738e75f33290df175c7e63e1f579",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 199, DE 28 DE OUTUBRO DE 2025.\nDispõe sobre a carreira dos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica estabelecido o regime jurídico da carreira dos Procuradores do Ministério Público de Contas junto ao Tribunal de Contas dos Municípios do Estado do Pará, definindo suas garantias, prerrogativas, direitos, vedações e deveres, em conformidade com a Constituição Federal e a Constituição do Estado do Pará, nos termos desta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O quadro permanente de Procuradores do Ministério Público de Contas junto ao Tribunal de Contas dos Municípios do Estado do Pará é composto por 07 (sete) Membros.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DO CARGO DE PROCURADOR DO MINISTÉRIO PÚBLICO DE CONTAS\n## DOS MUNICÍPIOS\nArt. 3º O cargo de Procurador do Ministério Público de Contas dos Municípios do Estado do Pará, de matriz constitucional e natureza permanente, constitui função essencial ao exercício do controle externo da Administração e Poderes Públicos Municipais paraenses, sendo seus membros indispensáveis à guarda da ordem jurídica, do regime democrático e dos interesses da sociedade perante a jurisdição de contas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## Seção I\n## Do Ingresso no Cargo de Procurador do Ministério Público de Contas dos Municípios\n## do Estado do Pará\nArt. 4º O ingresso no cargo de Procurador de Contas dar-se-á por concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, Seção do Pará, organizado por Comissão de Concurso Público designada pela Presidência do Tribunal de Contas dos Municípios do Estado do Pará, a quem compete a homologação de seu resultado.\nParágrafo único. Na designação fixada no caput, a nomeação para atuar como Presidente da Comissão do Concurso, recairá, impositivamente, a um Procurador de Contas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São requisitos para o ingresso na carreira do Ministério Público de Contas dos Municípios do Estado do Pará:\nI - ser brasileiro;\nII - ser bacharel em Direito, com, no mínimo, 03 (três) anos de atividade jurídica;\nIII - estar quite com as obrigações eleitorais e em pleno gozo dos direitos políticos;\nIV - estar quite com o serviço militar obrigatório, para candidatos do sexo masculino;\nV - ter boa saúde física e mental ou, se o(a) pretendente ao cargo for pessoa com deficiência, ter atestada a compatibilidade de suas restrições de natureza física, mental, intelectual ou sensorial, com o exercício das funções;\nVI - ter boa conduta social e idoneidade moral, atestadas por, pelo menos, 02 (dois) membros vitalícios de Ministério Público, de Tribunal de Contas de Contas ou do Poder Judiciário, sem prejuízo das informações circunstanciadas colhidas pela Comissão de Concurso sobre a conduta pessoal, social, familiar e profissional do candidato;\nVII - não registrar antecedentes criminais, comprovando tal requisito por certidão negativa ou folha corrida expedida pelo Poder Judiciário dos Estados, da Justiça Federal, da Justiça Militar e da Justiça Eleitoral do local ou dos locais em que o candidato tenha residido nos últimos 05 (cinco) anos; e\nVIII - não haver sofrido penalidade no exercício de cargo, emprego ou função pública que, consoante juízo valorativo da Comissão de Concurso, mostre-se incompatível com o ingresso na carreira do Ministério Público.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA POSSE E DO EXERCÍCIO\nArt. 6º A posse no cargo de Procurador de Contas do Ministério Público de Contas Municipais será dada pelo Presidente do Tribunal de Contas dos Municípios do Estado do Pará e pelo Procurador-Geral, em Sessão Solene, na forma regimental, dentro dos 30 (trinta) dias seguintes à nomeação.\nParágrafo único. O prazo previsto no caput deste artigo poderá ser prorrogado, a requerimento do interessado, por até 30 (trinta) dias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Não será empossado o nomeado que, antes da posse, não apresentar cópia autêntica da declaração de bens constante da sua declaração anual para o imposto de renda.\nParágrafo único. Se isento de prestar declaração anual para o imposto de renda, o interessado apresentará declaração de bens por escrito ou, se for o caso, declaração escrita de que não possui bens.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os empossados deverão entrar em exercício do respectivo cargo no prazo máximo e improrrogável de 30 (trinta) dias, a contar da data da posse, fazendo a devida comunicação ao Procurador-Geral de Contas dos Municípios.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DO VITALICIAMENTO OU CONFIRMAÇÃO NA CARREIRA\nArt. 9º No prazo previsto na Constituição Federal para o estágio probatório, o membro do Ministério Público de Contas dos Municípios do Estado do Pará terá suas atividades funcionais e sua conduta avaliadas pela Corregedoria do Ministério Público de Contas, para efeito de vitaliciamento ou confirmação na carreira pelo Conselho Superior.\n§1º A avaliação a que se refere este artigo levará em conta os critérios objetivos de produtividade, qualidade e conduta, estabelecidos em ato normativo do Conselho Superior.\n§2º A avaliação dos critérios de produtividade será feita com base em dados estatísticos objetivos, extraídos dos sistemas informatizados do Ministério Público de Contas e/ou do Tribunal de Contas.\n§3º A avaliação dos critérios de qualidade será feita mediante análise de amostragem representativa de manifestações, conforme metodologia estabelecida pela Corregedoria, à semelhança dos critérios utilizados pelo Conselho Nacional do Ministério Público.\n§4º Os critérios de conduta serão avaliados com base nos assentamentos funcionais e relatórios de supervisão.\n§5º O não atendimento de qualquer dos critérios estabelecidos neste artigo implicará a não confirmação na carreira, salvo se justificado por motivo de força maior devidamente comprovado.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Corregedor do Ministério Público de Contas dos Municípios, antes do término do estágio probatório, remeterá ao Conselho Superior, relatório circunstanciado e individualizado sobre a atividade funcional e a conduta do vitaliciando, propondo, motivadamente, o seu vitaliciamento ou o seu não vitaliciamento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Conselho Superior do Ministério Público de Contas dos Municípios do Estado do Pará editará ato normativo, disciplinando o processo de vitaliciamento ou confirmação na carreira do membro do Ministério Público em estágio probatório.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DA EXONERAÇÃO E DA APOSENTADORIA\nArt. 12. A exoneração do membro do Ministério Público de Contas dos Municípios do Estado do Pará dar-se-á:\nI - a pedido do interessado;\nII - ex officio, no caso de não vitaliciamento ou não confirmação na carreira.\nParágrafo único. A exoneração do membro do Ministério Público de Contas dos Municípios do Estado do Pará não o isenta da responsabilidade civil ou criminal por atos praticados no exercício do cargo ou função antes da exoneração.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O membro do Ministério Público de Contas dos Municípios do Estado do Pará será aposentado, com proventos integrais ou proporcionais, nos termos do disposto nas Constituições Federal e Estadual e nas leis em vigor.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## DOS DEVERES, DOS IMPEDIMENTOS, DA SUSPEIÇÃO E DAS\n## SUBSTITUIÇÕES\nArt. 14. São deveres dos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará, dentre outros previstos em lei ou em ato normativo da Instituição:\nI - manter ilibada conduta pública e particular;\nII - zelar pelo prestígio do controle externo, por suas prerrogativas e pela dignidade de suas funções;\nIII - indicar os fundamentos fáticos e jurídicos de todas as suas manifestações em processos ou procedimentos administrativos, observando, no que couber, os mesmos requisitos formais dos atos dos Conselheiros e Conselheiros-Substitutos do Tribunal de Contas;\nIV - obedecer aos prazos processuais ou procedimentais, consignando, na própria manifestação processual ou procedimental, se tais prazos não puderam ser rigorosamente cumpridos por motivo de força maior devidamente especificado, justificável e comprovável;\nV - assistir aos atos processuais ou procedimentais, quando obrigatória ou conveniente a sua presença;\nVI - desempenhar, com zelo, presteza e probidade as suas funções institucionais;\nVII - atender ao público na sede do Ministério Público de Contas dos Municípios, no horário normal de expediente, e atender aos interessados, nos casos urgentes, a qualquer momento;\nVIII - declarar-se suspeito ou impedido, nos termos da lei, nos feitos em que oficiar, e comunicar, por escrito, ao Procurador-Geral de Contas dos Municípios e ao Corregedor, o motivo do impedimento ou da suspeição, inclusive quando fundado em razões de foro íntimo;\nIX - adotar, nos limites de suas atribuições, as providências cabíveis em face da irregularidade de que tenha conhecimento ou que ocorra nos serviços a seu cargo;\nX - efetuar prestação de contas de diárias e viagens, nos prazos e forma fixados em ato normativo do Tribunal de Contas;\nXI - zelar pela boa conservação e utilização do patrimônio público ou de outros bens confiados à sua guarda, comunicando, de pronto, quando for o caso, à Presidência do Tribunal de Contas, o eventual extravio e danos acidentais ou desgastes decorrentes do uso normal do bem;\nXII - não se manifestar publicamente sobre a atividade funcional ou a conduta de membro do Tribunal de Contas e do Ministério Público de Contas dos Municípios do Estado do Pará; e\nXIII - informar ao Corregedor do Ministério Público de Contas dos Municípios do Estado do Pará o estabelecimento de ensino em que exercer função de magistério, bem como as disciplinas e o respectivo horário das aulas que ministrar, demonstrando a compatibilidade de horário com o do exercício das funções ministeriais.\nParágrafo único. Aplicam-se, no que couber, aos Procuradores de Contas, o regime disciplinar sancionatório fixado aos membros do Ministério Público do Estado do Pará.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Aos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará aplicam-se, no que couber, os motivos de impedimento e suspeição previstos na legislação processual civil e penal ou nesta Lei.\n§1º O Procurador deverá declarar impedimento ou suspeição que possam afetar, ou parecer afetar, o desempenho de suas funções com independência e imparcialidade, especialmente nas seguintes hipóteses:\nI - participar de julgamento quando estiver presente conflito de interesses;\nII - participar de julgamento de processos de interesse próprio ou de terceiros, em relação a quem tenha:\na) vínculo conjugal ou de parentesco consanguíneo em linha reta, sem limites de grau, em linha colateral até o quarto grau e por afinidade até o terceiro grau, com administradores, gestores, membros de conselhos, assessores, consultores, procuradores, acionistas, diretores, sócios ou com empregados que tenham ingerência na administração ou sejam responsáveis pela contabilidade, finanças ou demais áreas de decisão;\nb) tenha mantido com jurisdicionado relação de trabalho como superior hierárquico ou subordinado; vínculo como membro de conselho, consultor ou colaborador ou, ainda, como advogado, perito ou servidor do sistema de controle interno;\nc) participação direta ou indireta como acionista ou sócio, inclusive como investidor em fundos cujo ente público seja majoritário na composição da respectiva carteira;\nd) interesse financeiro ou operacional direto, imediato ou mediato, ou substancial interesse financeiro ou operacional indireto, compreendidas a intermediação de negócios de qualquer tipo e a realização de empreendimentos conjuntos, inclusive de gestão da coisa pública.\n§2º O Procurador de Contas deverá declarar seu impedimento, tanto para fins de audiência processual, quanto para participação nos debates de julgamento das sessões colegiadas do Tribunal de Contas, em que:\nI - deter, ou tiver detido a posição de parte;\nII - interveio como mandatário ou prestou depoimento como testemunha;\nIII - for cônjuge, companheiro(a), parente consanguíneo ou afim de alguma das partes em linha reta, ou na colateral, até o terceiro grau; e\nIV - for órgão de direção ou de administração de pessoa jurídica, parte ou interessada na causa.\n§3º O Procurador de Contas deverá declarar sua suspeição, por motivo de foro íntimo, tanto para fins de audiência processual, quanto para participação nos debates de julgamento das sessões colegiadas do Tribunal de Contas, em que:\nI - for amigo íntimo ou inimigo de qualquer das partes;\nII - for herdeiro presuntivo, donatário, doador ou empregador de parte ou interessado;\nIII - a parte, o interessado ou ente jurisdicionado for credor ou devedor do julgador, de seu cônjuge ou companheiro(a), ou de parentes destes, em linha reta ou colateral até o terceiro grau;\nIV - receber dádivas antes ou depois de iniciar o processo ou aconselhar partes, interessados ou jurisdicionados acerca do processo.\n§4º Em quaisquer das hipóteses de incidência de impedimento ou suspeição, caberá ao Procurador de Contas fazer constar, expressamente, as razões de fato e de direito que lhe impedem de atuar nos autos.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. As substituições no âmbito do Ministério Público de Contas dos Municípios do Estado do Pará, em razão de impedimento, suspeição, faltas, ausências, férias, licenças ou afastamentos, far-se-ão de acordo com o estipulado em ato normativo do Conselho Superior, por proposta do Procurador-Geral.\nParágrafo único. Na falta de ato normativo ou se este for omisso, caberá ao Procurador- Geral decidir sobre a substituição e designar o substituto.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO VII\n## DOS DIREITOS, DAS GARANTIAS E DAS PRERROGATIVAS\n## Seção I\n## Dos Direitos\nArt. 17. Os membros do Ministério Público de Contas dos Municípios do Estado do Pará são remunerados exclusivamente por subsídio mensal, fixado em parcela única, mediante lei, em sentido estrito, que observará o limite remuneratório fixado na Constituição Federal.\nParágrafo único. Na fixação e revisão dos subsídios dos Procuradores, atendida a isonomia de vencimentos e vantagens previstas nas Constituições Federal e Estadual, observar-se-ão, no que couber, os critérios, prazos e formas de composição atribuídos ao Conselheiro do Tribunal de Contas dos Municípios do Estado.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Ficam excluídas da incidência do teto remuneratório constitucional as seguintes verbas:\nI - diária para viagem;\nII - auxílio-saúde;\nIII - auxílio-alimentação;\nIV - pagamento de hora-aula ministrada em curso ou produção de conteúdo, destinado ao aperfeiçoamento cultural, profissional e funcional ou similares realizados ou patrocinados pelo Tribunal de Contas dos Municípios do Estado do Pará, previsto na Lei Estadual n.º 9.493/2021;\nV - o abono de permanência, a que se referem o §19 do art. 40 da Constituição Federal e o art. 2º, §5º c/c art. 3º, §1º, da Emenda Constitucional nº 41, de 19 de dezembro de 2003;\nVI - indenização de férias não gozadas;\nVII - licença-prêmio convertida em pecúnia.\n§1º O auxílio-saúde, previsto no inciso II deste artigo, será concedido em pecúnia, objetivando o ressarcimento total ou parcial com planos ou seguros e demais despesas de saúde, respeitado o teto mensal de 10% (dez por cento) do subsídio do cargo, não tendo natureza salarial e não se incorporando à remuneração sob qualquer hipótese e para quaisquer efeitos, inclusive previdenciários.\n§2º A regulamentação do auxílio-saúde, incluindo os procedimentos para requerimento, comprovação de despesas e ressarcimento, será estabelecida em ato próprio do Tribunal de Contas dos Municípios, observada a simetria com o tratamento dispensado aos Conselheiros e Conselheiros Substitutos.\n§3º A percepção do auxílio-alimentação, previsto no inciso III, observará as disposições e limites fixados aos membros e servidores do quadro de pessoal do Tribunal de Contas dos Municípios do Estado do Pará.\n§4º A parcela prevista no inciso IV, pela atividade de docência, possui caráter eventual e natureza remuneratória, não se incorporando para fins de aposentadoria e, tampouco, estabelece composição da base de cálculo previdenciário e de limite de teto remuneratório constitucional.\n§5º A indenização e a conversão, previstas nos incisos VI e VII deste artigo, serão calculadas com base na remuneração do Procurador de Contas, apurado no mês imediatamente anterior ao de efetivação de seu pagamento e limitado ao valor do teto remuneratório vigente, por período indenizado.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Aos membros do Ministério Público de Contas dos Municípios são devidas, cumulativamente com os subsídios, as seguintes verbas e vantagens:\nI - após cada triênio ininterrupto de exercício, o Procurador de Contas fará jus à licença- prêmio de 60 (sessenta) dias, para a qual, observar-se-á:\na) as licenças-prêmio não usufruídas, em regra, serão indenizadas por ocasião da exoneração, aposentadoria ou morte do Procurador de Contas;\nb) fica permitida a conversão em pecúnia das licenças-prêmio adquiridas e não gozadas pelos Procuradores em atividade, respeitada a disponibilidade orçamentário-financeira da Instituição, observada a ordem cronológica dos pedidos para fins de pagamento.\nII - após cada 12 (doze) meses de exercício, o Procurador de Contas adquire direito a férias anuais de 60 (sessenta) dias, para as quais, observar-se-á:\na) é facultada a conversão de um terço de cada período de férias em pecúnia, nele considerado o terço constitucional, mediante requerimento à Presidência do Tribunal, com antecedência mínima de 60 (sessenta) dias do efetivo gozo;\nb) as férias não usufruídas pelo Procurador de Contas por absoluta necessidade de permanência no serviço poderão ser convertidas em indenização equivalente ao valor integral da remuneração, observado o teto constitucional, sem prejuízo do recebimento do terço constitucional, por cada mês de férias não usufruídas;\nc) ao Procurador-Geral de Contas cabe a organização e homologação da escala de férias dos Procuradores de Contas, que será remetida à Presidência do Tribunal de Contas dos Municípios para providências administrativas, obedecidas as regras estabelecidas no âmbito do Tribunal.\nIII - pelo desempenho das funções de Procurador-Geral de Contas, Subprocurador-Geral de Contas, Corregedor Ministerial, Ouvidor Ministerial, Coordenadores dos Centros de Apoio Especializado, serão pagas gratificações mensais, no valor equivalente a 15% (quinze por cento) dos subsídios, sem direito a incorporação e vinculada ao tempo de exercício, na forma estabelecida nesta Lei e respeitado o teto constitucional;\nIV - fica instituída a licença compensatória por acúmulo de acervo processual, passível de fruição indenizada do direito, para a qual, observar-se-á:\na) acervo processual corresponde ao total de processos distribuídos e vinculados ao Procurador de Contas;\nb) acervo processual excedente corresponde ao volume de processos distribuídos e vinculados ao Procurador de Contas, em quantitativo superior ao limite anual estabelecido;\nc) acumulação de acervo processual, corresponde à assunção de acervo processual excedente.\n§1º Observada a disponibilidade orçamentária e financeira, a licença compensatória prevista no inciso IV, deste artigo, será indenizada de ofício, no mês subsequente ao de sua aquisição.\n§2º A licença compensatória por acúmulo de acervo processual e a fruição indenizada do direito serão regulamentadas por ato próprio do Tribunal de Contas dos Municípios, observada a simetria com o tratamento dispensado aos Conselheiros e Conselheiros- Substitutos.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Ao membro do Ministério Público de Contas dos Municípios do Estado do Pará poderão ser concedidas diárias para viagem e passagem ou indenização de transporte, para participar de congresso, seminário ou evento similar de caráter estadual, nacional ou internacional, no interesse da Instituição.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Conceder-se-á, ainda, ao membro do Ministério Público de Contas dos Municípios do Estado do Pará:\nI - licença para tratamento de saúde;\nII - licença por motivo de doença em pessoa da família;\nIII - licenças-maternidade, paternidade e adoção;\nIV - licença para contrair casamento;\nV - licença por luto;\nVI - licença para exercer cargo de presidente em entidade de representação de classe do Ministério Público de Contas de âmbito nacional;\nVII - licença não remunerada, pelo prazo de até 02 (dois) anos, para tratar de interesses particulares;\nVIII - licença-acervo;\nIX - outras licenças previstas em lei.\n§1º As licenças mencionadas neste artigo serão autorizadas pelo Procurador-Geral de Contas e concedidas por ato do Presidente do Tribunal.\n§2º As licenças previstas nos incisos I a V observarão as diretrizes estabelecidas na Lei Estadual n.º 5.810/1994 e demais atos regulamentares do Estado do Pará.\n§3º A licença prevista no inciso VI observará:\nI - duração igual à do mandato, prorrogando-se em caso de reeleição; e\nII - garantia dos subsídios, vantagens e direito inerentes ao cargo.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Ao membro do Ministério Público de Contas dos Municípios do Estado do Pará que o requerer, será deferido o afastamento da carreira para:\nI - frequentar curso de especialização, mestrado ou doutorado, no País ou no exterior, pelo prazo máximo de 02 (dois) anos;\nII - frequentar cursos, seminários, simpósios e eventos similares de aperfeiçoamento profissional e funcional.\n§1º No caso do inciso I do caput deste artigo, o afastamento dar-se-á sem prejuízo do subsídio e dependerá de prévia aprovação do Conselho Superior do Ministério Público de Contas dos Municípios do Estado do Pará, que disporá, em ato normativo, sobre os critérios e mecanismos de controle da frequência e aproveitamento do curso, podendo o afastamento ser cassado, pelo voto de 2/3 (dois terços) dos membros desse colegiado, no caso de não comprovação da frequência ou de insuficiente aproveitamento.\n§2º No caso do inciso I do caput deste artigo, se o curso se estender por período superior a 02 (dois) anos consecutivos, ao membro do Ministério Público de Contas dos Municípios do Estado do Pará afastado será assegurada a licença, sem direito ao subsídio, por até mais 02 (dois) anos, a título de tratamento de interesses particulares.\n§3º Findo o prazo do inciso I do caput deste artigo ou o prazo da licença mencionada no parágrafo anterior, ou no caso de cassação do afastamento, o membro do Ministério Público de Contas dos Municípios do Estado do Pará deverá reassumir, em até 15 (quinze) dias, o seu cargo de origem.\n§4º O membro do Ministério Público de Contas dos Municípios do Estado do Pará beneficiado com o afastamento previsto no inciso I deste artigo não poderá ser exonerado a pedido antes de decorrido o dobro do prazo do afastamento, contado do término do prazo deste, salvo se restituir o valor do subsídio que lhe foi pago durante o período em que permaneceu afastado.\n§5º No caso do inciso II do caput deste artigo, o afastamento dar-se-á sem prejuízo do subsídio e será autorizado por ato do Presidente do Tribunal de Contas dos Municípios, quando comportar assunção de despesas com inscrição, diárias e deslocamento.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## Seção II\n## Das Garantias\nArt. 23. Os membros do Ministério Público de Contas dos Municípios do Estado do Pará sujeitam-se a regime jurídico especial, gozam de independência no exercício de suas funções e têm as seguintes garantias:\nI - vitaliciedade, após o tempo de exercício fixado na Constituição Federal, não podendo perder o cargo senão por decisão judicial transitada em julgado;\nII - independência funcional; e\nIII - irredutibilidade de subsídio.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "## Seção III\n## Das Prerrogativas\nArt. 24. Os membros do Ministério Público de Contas dos Municípios do Estado do Pará, ainda que afastados das funções ou em disponibilidade, nas infrações penais comuns e de responsabilidade, serão processados e julgados originariamente pelo Tribunal de Justiça do Estado, ressalvadas as exceções de ordem constitucional.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Os membros do Ministério Público de Contas dos Municípios do Estado do Pará, na ativa ou aposentado, terão carteira funcional que valerá em todo o território nacional como cédula de identidade, e porte permanente de arma, observada a legislação em vigor.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Constituem prerrogativas específicas do membro do Ministério Público de Contas dos Municípios do Estado do Pará, ainda que afastado das funções ou da carreira ou em disponibilidade nos termos desta Lei Complementar, além de outras previstas nas Constituições Federal e Estadual e em outras leis:\nI - ser ouvido, como testemunha ou ofendido, em qualquer processo ou inquérito, em dia, hora e local, previamente ajustados com o juiz ou a autoridade competente;\nII - estar sujeito à intimação ou convocação para comparecimento, somente se expedida pela autoridade judiciária ou por órgão da Administração Superior do Ministério Público de Contas dos Municípios do Estado do Pará competentes, ressalvadas as hipóteses constitucionais;\nIII - ser preso somente por ordem judicial escrita, salvo em flagrante de crime inafiançável, caso em que a autoridade, sob pena de responsabilidade, fará de imediato, a comunicação e a apresentação do membro do Ministério Público de Contas dos Municípios do Estado do Pará ao Procurador-Geral;\nIV - ser custodiado ou recolhido à prisão domiciliar ou à sala especial de Estado Maior, por ordem e à disposição do Tribunal competente, quando sujeito à prisão antes do julgamento final e à dependência separada no estabelecimento em que houver de ser cumprida a pena; e\nV - ingressar e transitar livremente:\na) nas salas de Sessões do Tribunal de Contas dos Municípios, mesmo além dos limites que separam a parte reservada aos Conselheiros; e\nb) em qualquer recinto, destacadamente nos órgãos públicos municipais, ressalvada a garantia constitucional da inviolabilidade de domicílio.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. São prerrogativas específicas dos membros do Ministério Público de Contas dos Municípios do Estado do Pará, no exercício de suas funções:\nI - receber o mesmo tratamento jurídico protocolar dispensado aos membros do Tribunal de Contas dos Municípios;\nII - manifestar-se nos processos de controle externo e intervir nas sessões de julgamento, para sustentação oral ou para esclarecer matéria de fato, na forma disciplinada pela Lei Orgânica e Regimento Interno do Tribunal de Contas dos Municípios do Estado do Pará;\nIII - gozar de inviolabilidade pelas opiniões que externar ou pelo teor de suas manifestações processuais ou procedimentos, nos limites de sua independência funcional;\nIV - examinar, no Tribunal de Contas dos Municípios, autos de processos findos ou em andamento, ainda que conclusos a Conselheiro, podendo copiar peças e tomar apontamentos;\nV - usar as vestes talares e as insígnias privativas do Ministério Público de Contas dos Municípios do Estado do Pará; e\nVI - tomar assento à direita e no mesmo plano dos Conselheiros ou do Presidente do Tribunal de Contas dos Municípios ou de suas Câmaras.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII\n## DO REGIME DISCIPLINAR\nArt. 28. O regime disciplinar dos membros do Ministério Público de Contas dos Municípios do Estado do Pará será regido por Resolução do Conselho Superior do Ministério Público de Contas dos Municípios do Estado do Pará, observado, no que couber, a simetria com as disposições estabelecidas aos Procuradores de Justiça do Ministério Público do Estado do Pará, por força do disposto no art. 186, da Constituição do Estado do Pará.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO IX\n## DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 29. O quadro geral dos cargos da carreira do Ministério Público de Contas dos Municípios do Estado do Pará, à data da publicação desta Lei Complementar, é o constante do Anexo Único.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Sem prejuízo da observância de outras disposições desta Lei Complementar, o membro do Ministério Público de Contas dos Municípios do Estado do Pará apresentará, obrigatoriamente, à Procuradoria-Geral, até 31 de maio de cada ano, cópia da declaração de bens constante de sua declaração anual para o imposto de renda.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. O candidato que integrar a lista tríplice para a indicação à vaga de Conselheiro pelo quinto constitucional devido ao Ministério Público de Contas dos Municípios do Estado do Pará no Tribunal de Contas dos Municípios do Estado do Pará deverá atender os requisitos previstos no art. 119, da Constituição do Estado do Pará.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. No que esta Lei Complementar for omissa, aplicam-se, subsidiariamente, aos Procuradores do Ministério Público de Contas dos Municípios do Estado do Pará, as normas da Lei Orgânica do Ministério Público do Estado do Pará, Lei Orgânica Nacional do Ministério Público dos Estados, da Lei Orgânica do Ministério Público da União e do Regime Jurídico dos Servidores Públicos Civis do Estado do Pará, nesta ordem.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Tribunal de Contas dos Municípios do Estado do Pará.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2026.\nPALÁCIO DO GOVERNO, 28 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nANEXO ÚNICO\nESTRUTURA NOMINAL E QUANTITATIVA DE CARGOS\nGRUPO\nCÓDIGO\nDENOMINAÇÃO\nQUANTITATIVO EFETIVO\nTCM.PROC.\nPROCURADOR DE CONTAS\n07\nDOE Nº 36.415, DE 29/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-200",
+   "short": "LC 200/2025",
+   "title": "Lei Complementar nº 200, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei200_2025_44933.pdf",
+   "first_law": "lc-2025-200",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-12",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei200_2025_44933.pdf",
+     "sha256": "7f4d952d157d9df1bcda60280fcd4bbad34d1ee0df30a174782273bbf59c2ae9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 200, DE 11 DE NOVEMBRO DE 2025.\nAltera a redação dos arts. 21 e 233 da Lei Complementar Estadual nº 057, de 6 de julho de 2006, que instituiu a Lei Orgânica do Ministério Público do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso XXXI do art. 21 e o art. 233 da Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará), passam a vigorar com as seguintes redações:\n\"Art. 21. ................................ ...............................................\nXXXI - aprovar a outorga do \"Colar Mérito Institucional do Ministério Público do Estado do Pará\", da \"Medalha da Ordem do Mérito Institucional do Ministério Público do Estado do Pará\" e da \"Medalha de Alta Distinção Ministerial\", observado o disposto nesta Lei Complementar. ...............................................\n"
+      },
+      "art-0233": {
+       "label": "Art. 233",
+       "kind": "article",
+       "text": "Art. 233. .................................\nI - o \"Colar Mérito Institucional do Ministério Público do Estado do Pará\", que poderá ser outorgado, em caráter permanente, a membro do Ministério Público da ativa ou aposentado(a), ou à pessoa ou instituição, nacional ou estrangeira, estranha à carreira do Ministério Público, que tenha contribuído para o engrandecimento ou aperfeiçoamento institucional;\nII - a \"Medalha da Ordem do Mérito Institucional do Ministério Público do Estado do Pará\", que poderá ser outorgada, em caráter permanente, a membro ou servidor(a), da ativa ou aposentado(a) do Ministério Público do Estado do Pará ou a instituições e personalidades civis e militares, brasileiras ou estrangeiras, que tenha se destacado no exercício de suas funções ou para o engrandecimento institucional, sendo composta por cinco graus:\na) Grã-Cruz;\nb) Grande Oficial(a);\nc) Comendador(a);\nd) Oficial(a);\ne) Cavaleiro(a).\nIII - a \"Medalha de Alta Distinção Ministerial\", que poderá ser outorgada, anual e preferencialmente, no dia 22 de junho, por ocasião do Dia do Ministério Público do Estado do Pará, com o fim de galardoar, pessoas físicas ou jurídicas, brasileiros(as) ou estrangeiros(as) que, por motivos relevantes e de forma excepcional, tenham contribuído para o reconhecimento, engrandecimento e prestígio do Ministério Público do Estado do Pará e Nacional;\nIV - o \"Diploma de Honra ao Mérito\", que será concedido, anualmente, pela Corregedoria-Geral do Ministério Público, ao(à) autor(a) do melhor trabalho forense em cada categoria ou entrância, efetivamente apresentado de 1º de janeiro a 31 de outubro, de cada exercício, pelos membros do Ministério Público, em processo judicial ou procedimento administrativo em que tiver oficiado.\n§ 1º A condecoração de que trata o inciso I do caput deste artigo é assim constituída: uma peça de sete centímetros de altura, contendo, no verso, resplendor de ouro, carregada de um oval esmaltado em vermelho, com a espada, a balança e as tábuas de lei douradas, e, no reverso, o brasão d'armas do Estado do Pará circundado com os dizeres \"Colar do Mérito Institucional do Ministério Público do Estado do Pará\", presa por uma fita de quatro centímetros de largura, em forma de colar, nas cores da bandeira paraense, acompanhada de miniatura, roseta e diploma, sendo este assinado pelo Procurador-Geral de Justiça.\n§ 2º A condecoração de que trata o inciso II do caput deste artigo obedecerá ao disposto em regulamento do Colégio de Procuradores de Justiça, no que se refere à descrição das medalhas, e autoridades a quem está direcionada.\n§ 3º A condecoração de que trata o inciso III do caput deste artigo consistirá em uma peça de sete centímetros de altura, que passa por um argolão horizontal, articulado, e anverso com centro esmaltado branco contendo o símbolo do Ministério Público do Estado do Pará, circundando o elemento esmaltado, em relevo dourado, com os dizeres \"Medalha da Alta Distinção Ministerial.\n§ 4º A outorga das condecorações previstas nos incisos I, II, e III será aprovada por maioria absoluta do Colégio de Procuradores de Justiça, por proposta de Procurador- Geral de Justiça ou de qualquer de seus membros, na forma que dispuser o seu Regimento Interno, observado o seguinte:\nI - o Colar e a Medalha da Ordem do Mérito Institucional serão concedidos, cada um, respectivamente, em número máximo de 5 (cinco) e 10 (dez) por ano, e a Medalha de Alta Distinção até 2 (duas) por cada data comemorativa;\nII - o(a) Procurador(a)-Geral de Justiça é o(a) Grão(Grã)-Mestre da Ordem do Mérito Institucional do Ministério Público do Estado do Pará, fazendo jus, desde o dia de sua posse, ao Grão-Colar, cujo uso será obrigatório em todas as reuniões solenes do Colégio de Procuradores de Justiça e de solenidade de outorga;\nIII - os(as) Procuradores(as)-Gerais do Ministério Público terão direito, ao fim do mandato legal, a receber, como recordação e reconhecimento pelos relevantes serviços prestados, uma réplica do Grão-Colar;\nIV - os(as) Procuradores(as) de Justiça do Ministério Público do Estado do Pará em atividade são membros natos da Ordem do Mérito Institucional do Ministério Público do Estado do Pará, no grau de Grã-Cruz, cuja outorga ocorrerá no momento da posse ao cargo;\nV - fica instituído o Conselho da Ordem do Mérito Institucional do Ministério Público, que será presidido pelo(a) Procurador(a)-Geral de Justiça e secretariado pelo(a) Chefe do Cerimonial da Instituição, sendo assim composto:\na) por um(a) dos(as) Subprocuradores(as)-Gerais de Justiça, obedecida a indicação prevista no §1º do art. 9º, desta Lei Complementar;\nb) pelo(a) Presidente da Comissão Permanente de Assuntos Institucionais e Outorga de Comendas de Mérito Institucional do Colégio de Procuradores de Justiça;\nc) pelo(a) Procurador(a) de Justiça, pela ordem, mais antigo a integrar o Colégio de Procuradores de Justiça - Decano(a);\nd) por um membro representante do Conselho Superior do Ministério Público do Estado do Pará; e\ne) pelo Corregedor-Geral do Ministério Público do Estado do Pará.\nVI - o funcionamento do Conselho da Ordem do Mérito Institucional do Ministério Público será regulado pelo Regimento Interno do Colégio de Procuradores de Justiça;\nVII - proposta para a concessão do colar ou da medalha deverá ser apresentada, em petição escrita e fundamentada, até 30 de outubro de cada exercício;\nVIII - não serão apreciadas as propostas que excederem, no mesmo ano, o limite ou o prazo previsto nos incisos anteriores;\nIX - aprovada a proposta de concessão do colar ou da medalha, o Colégio de Procuradores de Justiça editará resolução que será publicada no Diário Oficial do Estado;\nX - a entrega do colar e da medalha da Ordem do Mérito Institucional será feita em sessão solene do Colégio de Procuradores de Justiça realizada obrigatoriamente a cada ano em comemoração ao Dia Nacional do Ministério Público;\nXI - ao(à) agraciado(a) que não puder comparecer à sessão referida no inciso anterior, será facultado se fazer representar ou optar por receber o colar ou a medalha em sessão solene do Colégio de Procuradores de Justiça convocada, a critério do Procurador-Geral de Justiça, para outra data; e\nXII - as comendas a que se refere este artigo poderão ser cassadas, pelo voto de dois terços dos membros do Colégio de Procuradores de Justiça, se o agraciado vier a praticar ato atentatório à dignidade do Ministério Público.\n§ 5º Independentemente do disposto no parágrafo anterior e em seus incisos, será outorgado o \"Colar Mérito Institucional do Ministério Público do Estado do Pará\" ao membro do Ministério Público promovido ao cargo de Procurador de Justiça, devendo a condecoração ser-lhe entregue por ocasião de sua posse no referido cargo.\n§ 6º Nas sessões solenes do Colégio de Procuradores de Justiça seus integrantes usarão, obrigatoriamente, além das vestes talares, o \"Colar Mérito Institucional do Ministério Público do Estado do Pará\".\n§ 7º O diploma a que se refere o inciso IV do caput deste artigo será entregue na sessão solene do Colégio de Procuradores de Justiça comemorativa do Dia Nacional do Ministério Público, cabendo ao Corregedor-Geral do Ministério Público disciplinar, em ato normativo, a forma de apresentação e a seleção dos trabalhos ensejadores do prêmio.\n§ 8º Se, em cada categoria ou entrância, o trabalho selecionado tiver mais de um autor, o diploma a que se refere o inciso III do caput deste artigo será entregue individualmente a cada um deles.\"\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 11 de novembro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.431, DE 12/11/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-11-12; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-201",
+   "short": "LC 201/2025",
+   "title": "Lei Complementar nº 201, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei201_2025_42548.pdf",
+   "first_law": "lc-2025-201",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei201_2025_42548.pdf",
+     "sha256": "972ad9fdae2861f3d9a60c2436e5466c9c6a6fe5ddc35cc364f6f9bbae526ad7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 201, DE 30 DE DEZEMBRO DE 2025.\nAltera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, passa a vigorar com a seguinte redação:\n\"Art. 3º-A Os contratos temporários de pessoal firmados no âmbito da Administração Pública Estadual, de quaisquer órgãos e entidades, cujo prazo de vigência encerre até 31 de dezembro de 2025, poderão, de forma excepcional e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único, do art. 1º da Lei Complementar nº 07, de 1991, mediante justificativa do respectivo titular.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogado o art. 3º da Lei Complementar Estadual nº 183, de 2024, a contar de 31 de dezembro de 2025.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 30 de dezembro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.484, DE 30/12/2025 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-12-30; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-202",
+   "short": "LC 202/2026",
+   "title": "Lei Complementar nº 202, de 2026",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei202_2026_78219.pdf",
+   "first_law": "lc-2026-202",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-09",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei202_2026_78219.pdf",
+     "sha256": "f76d836a0a3219a3b4295a1baf7ee89356a3833b21219b53216a9237f31ac30b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 202, DE 8 DE JANEIRO DE 2026.\nAltera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus Membros.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso XVIII, do art. 6º da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 6º..................................................... .................................................................\nXVIII - executar e receber as verbas sucumbenciais decorrentes de sua atuação, inclusive quando devidas por quaisquer entes públicos, destinando-as a fundos geridos pela Defensoria Pública e destinados, exclusivamente, ao aparelhamento da Defensoria Pública e à capacitação profissional de seus membros e servidores; .................................................................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os §§ 2º e 3º do art. 46, da Lei Complementar nº 054, de 7 de fevereiro de 2006, passam a vigorar com as seguintes redações:\n\"Art. 46. ................................................... .................................................................\n§2º A diferença entre as diversas classes da carreira será de 5% (cinco por cento), calculados a partir do vencimento base da classe especial até chegar, em ordem decrescente, à classe inicial, cujo vencimento base será igual ao de Defensor Público Substituto.\n§3º Fica extinta a atual Gratificação de Escolaridade percebida pelos Defensores Públicos, e os valores a ela correspondentes serão integrados ao vencimento-base do cargo de Defensor Público do Estado. ..................................................................\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica acrescido o §9º-D ao art. 46 da Lei Complementar nº 054, de 7 de fevereiro de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 46. ................................................... .................................................................\n§9-D O membro da Defensoria Pública, quando no exercício de cargo comissionado ou função no âmbito da Defensoria Pública do Estado do Pará, poderá optar por receber ajuda de custo mensal de 30% (trinta por cento) do valor da remuneração do cargo comissionado ou função, de modo a indenizar as despesas de alimentação e locomoção decorrentes do exercício do cargo ou função, devendo o valor correspondente à ajuda de custo ser deduzido do valor total da retribuição prevista em lei para o exercício do cargo comissionado ou função.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A implementação da redução da diferença entre as classes da carreira, na forma prevista no §2º do art. 46 da Lei Complementar nº 054, de 07 de fevereiro de 2006, ocorrerá de modo fracionado, em duas parcelas iguais, sendo a primeira em novembro de 2026 e a segunda em novembro de 2027.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os efeitos financeiros decorrentes da aplicação do art. 46, §3º e §9º-D, da Lei Complementar nº 054, de 7 de fevereiro de 2006, se darão a partir de 1º de janeiro de 2026.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes do cumprimento desta Lei Complementar correrão por conta das dotações orçamentárias da Defensoria Pública do Estado do Pará.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 8 de janeiro de 2026.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.491, DE 09/01/2026.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-01-09; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-203",
+   "short": "LC 203/2026",
+   "title": "Lei Complementar nº 203, de 2026",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei203_2026_84343.pdf",
+   "first_law": "lc-2026-203",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-01",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei203_2026_84343.pdf",
+     "sha256": "38c662d1326e51c59cc761343f04a7390109105f3b25ae42041431536aec35dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 203, DE 1º DE ABRIL DE 2026.\nAltera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 183, de 20 dezembro de 2024, passa a vigorar com a seguinte redação:\n\"Art. 3º-B. Os contratos temporários de pessoal firmados no âmbito da Secretaria de Estado de Meio Ambiente, Clima e Sustentabilidade (SEMAS), cujo prazo de vigência se encerre de 31 de março de 2026 até 03 de julho de 2026, poderão, de forma excepcional e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único do art. 1º da Lei Complementar nº 07, de 25 de setembro de 1991, mediante justificativa formal do titular do órgão.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1º de abril de 2026.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.582, DE 01 DE ABRIL DE 2026 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-04-01; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-205",
+   "short": "LC 205/2026",
+   "title": "Lei Complementar nº 205, de 2026 (Altera a Lei Complementar Estadual nº 190, de 5 de junho de 2025, que estabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521130329_37e7ad81.pdf",
+   "first_law": "lc-2026-205",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521130329_37e7ad81.pdf",
+     "sha256": "e9ec32cde6b5ef9b379d6125dcf8eca716d8117b0bcb10600c3f04e0badc75ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 205, DE 29 DE ABRIL DE 2026.\nAltera a Lei Complementar Estadual nº 190, de 5 de junho de 2025, que estabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 190, de 5 de junho de 2025, passa a vigorar com a seguinte redação:\n\"Art. 1º ................... ..................................\nII - o adequado planejamento e transparência do Plano Estadual Amazônia Agora (PEAA), por meio da definição de metas, meios e resultados que assegurem a realização das ações e serviços públicos de meio ambiente e sustentabilidade; e ....................................\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º ....................... .....................................\n§ 1º Ainda que não constem no caput deste artigo, poderão ser compreendidas, como ações e serviços públicos de meio ambiente e sustentabilidade, outras ações desenvolvidas para a implementação das políticas públicas voltadas à defesa do meio ambiente, como os planos, programas, projetos, pesquisas e tecnologias diretamente relacionados ao Plano Estadual Amazônia Agora (PEAA). .....................................\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º ........................ .....................................\nII - ................................. .......................................\nd) Conselho Municipal de Desenvolvimento Rural Sustentável ou equivalente instituído e operativo;\ne) Plano Municipal de Redução de Emissões no Setor de Uso da Terra, Florestas e Agricultura; e\nf) comprovação do funcionamento e regular execução do Fundo Municipal de Meio Ambiente e sua gestão pelo Conselho Municipal do Meio Ambiente, com demonstração da aplicação dos recursos oriundos do ICMS Verde em conformidade com a legislação municipal e com o disposto no art. 4º da Lei Estadual nº 7.638, de 12 de julho de 2012. .....................................\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Núcleo Permanente de Acompanhamento do Plano Estadual Amazônia Agora (NPAA), cuja composição está disposta no art. 16 da Lei Estadual nº 10.750, de 31 de outubro de 2024, será coordenado pela Secretaria de Estado de Meio Ambiente, Clima e Sustentabilidade (SEMAS) e atuará no acompanhamento, na avaliação e na fiscalização da execução das metas do Plano Estadual Amazônia Agora (PEAA), que constituem as metas desta Lei. .....................................\"\nArt. 2º A Lei Estadual nº 10.750, de 31 de outubro de 2024, passa a vigorar com a seguinte redação:\n\"Art. 10. .............................. .............................................\nXIV - a Política Estadual de Manejo Florestal Comunitário e Familiar (PEMF Comunitário e Familiar);\nXV - a Política Estadual de Gerenciamento Costeiro (PEGC/PA); e\nXVI - a Lei de Responsabilidade Ambiental (Lei Complementar Estadual nº 190, de 5 de junho de 2025). .............................................\"\nArt. 3º Ficam revogados na Lei Complementar Estadual nº 190, de 2025:\nI - os incisos I, II, III, IV e V do § 1º do art. 3º;\nII - os §§ 1º, 2º, 3º e 4º do art. 11; e\nIII - o art. 13.\nArt. 4º Esta Lei Complementar Estadual entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 29 de abril de 2026.\nHANA GHASSAN TUMA\nGovernadora do Estado\nDOE Nº 36.612, DE 30/04/2026.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-04-30; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-206",
+   "short": "LC 206/2026",
+   "title": "Lei Complementar nº 206, de 2026",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929112926_6a3e9298.pdf",
+   "first_law": "lc-2026-206",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929112926_6a3e9298.pdf",
+     "sha256": "4ff9ddceaa72d1ba4feb5ad3ac6e21b6a574777c162175e8e9193304aa5dc766",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 206, DE 3 DE JUNHO DE 2026.\nAltera a Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, que altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 183, de 20 de dezembro de 2024, passa a vigorar com a seguinte redação:\n\"Art. 3º-C. Os contratos temporários de pessoal firmados no âmbito da Secretaria de Saúde Pública do Pará (SESPA), cujo prazo de vigência se encerre entre 31 de março de 2026 até 03 de julho de 2026, poderão, de forma excepcional e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único do art. 1º da Lei Complementar nº 07, de 25 de setembro de 1991, mediante justificativa formal do titular do órgão.\n"
+      },
+      "art-0003-d": {
+       "label": "Art. 3º-D",
+       "kind": "article",
+       "text": "Art. 3º-D. Os contratos temporários de pessoal firmados no âmbito da Universidade do Estado do Pará (UEPA), cujo prazo de vigência se encerre de 1º de maio de 2026 até 03 de julho de 2026, poderão, de forma excepcional e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único do art. 1º da Lei Complementar nº 07, de 25 de setembro de 1991, mediante justificativa formal do titular do órgão.\n"
+      },
+      "art-0003-e": {
+       "label": "Art. 3º-E",
+       "kind": "article",
+       "text": "Art. 3º-E. Os contratos temporários de pessoal firmados no âmbito da Polícia Científica do Estado do Pará (PCEPA), cujo prazo de vigência encerre entre 31 de março de 2026 até 03 de julho de 2026, poderão, de forma excepcional, e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único do art. 1º da Lei Complementar nº 07, de 25 de setembro de 1991, mediante justificativa formal do titular do órgão.\n"
+      },
+      "art-0003-f": {
+       "label": "Art. 3º-F",
+       "kind": "article",
+       "text": "Art. 3º-F. Os contratos temporários de pessoal firmados no âmbito da Administração Pública Estadual, de quaisquer órgãos e entidades, cujo prazo de vigência encerre entre 31 de março de 2026 até 31 de dezembro de 2026, poderão, de forma excepcional e a critério da Administração, ser prorrogados até 31 de janeiro de 2027, desde que mantidas as hipóteses excepcionais dispostas no parágrafo único do art. 1º da Lei Complementar nº 07, de 25 de setembro de 1991, mediante justificativa formal do titular do órgão\".\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 3 de junho de 2026.\nHANA GHASSAN TUMA\nGovernadora do Estado\nDOE Nº 36.650, DE 03/06/2026.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-06-03; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-207",
+   "short": "LC 207/2026",
+   "title": "Lei Complementar nº 207, de 2026",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113119_cb632d63.pdf",
+   "first_law": "lc-2026-207",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113119_cb632d63.pdf",
+     "sha256": "56ec578798ff0eed6cb763a16f6fdc5f7d44674ae70a3cafcb4de14686771ccc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 207, DE 26 DE JUNHO DE 2026.\nAltera a Lei Complementar nº 022, de 15 de março de 1994; cria cargos de provimento em comissão, na estrutura da Polícia Civil do Estado do Pará (PCPA); e cria a Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 022, de 15 de março de 1994, passa a vigorar com a seguinte redação:\n\"Art. 8º .................................................... ..................................................................\nII - manter o Secretário de Estado de Segurança Pública e Defesa Social informado das necessidades da Instituição, mediante relatórios periódicos, inclusive com indicativos das carências do quadro de pessoal e de recursos financeiros e materiais e de instalações; .................................................................\nXII - conceder direitos, vantagens e prerrogativas previstos em lei aos servidores da Instituição, em consonância com as diretrizes traçadas pela Secretaria de Estado de Planejamento e Administração (SEPLAD); .................................................................\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. O ingresso na Polícia Civil do Estado far-se-á mediante concurso público de provas ou de provas e títulos, realizado pela Polícia Civil em conjunto com a Secretaria de Estado de Planejamento e Administração (SEPLAD), em que se apure dos candidatos qualificações e aptidões específicas para o desempenho das atribuições do cargo a que concorre. ................................................................\n§3º A comissão de concurso será integrada por servidores da Secretaria de Estado de Planejamento e Administração (SEPLAD) e da Polícia Civil, sendo um deles seu Presidente, ficando facultada a participação de um Procurador do Estado como membro. ................................................................\"\nArt. 2º Fica criada, no âmbito da Polícia Civil do Estado do Pará, a Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro), subordinada à Diretoria de Polícia do Interior (DPI/PC-PA), com as seguintes competências:\nI - prevenir, reprimir e apurar crimes patrimoniais relacionados a semoventes domesticáveis de produção, abrangendo toda a cadeia produtiva, incluindo o abate clandestino e a receptação de carnes e derivados;\nII - investigar crimes patrimoniais vinculados à atividade rural, especialmente os que tenham por objeto a subtração de insumos, defensivos agrícolas e maquinários, bem como delitos praticados em propriedades rurais;\nIII - identificar e monitorar associações e organizações criminosas especializadas em infrações penais praticadas no meio rural;\nIV - centralizar, difundir e manter atualizado o banco de dados sobre crimes rurais, roubo e furto de gado, compreendendo o registro de veículos de carga viva, biometria animal (marcas e sinaléticas) e o georreferenciamento de estradas e propriedades rurais;\nV - articular e exercer, com o apoio das unidades policiais locais, ações contínuas de segurança pública voltadas ao enfrentamento da criminalidade em áreas rurais;\nVI - prestar apoio suplementar e operacional às demais unidades policiais, mediante solicitação e aprovação das Diretorias competentes, em casos de alta complexidade ou de relevante impacto econômico local;\nVII - fortalecer o intercâmbio de informações e a cooperação operacional com as forças de segurança de outras unidades da federação, visando ao enfrentamento transfronteiriço de crimes rurais;\nVIII - fomentar a realização de palestras, capacitações e cursos específicos voltados à prevenção de litígios e ao aperfeiçoamento da atividade-fim; e\nIX - desempenhar outras atividades correlatas ou que lhe forem atribuídas, em conformidade com a missão institucional e as normas vigentes.\nArt. 3º As unidades da Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro) serão implantadas nos Municípios de Xinguara (polo do Sul/Sudeste do Pará) e Soure (polo do Marajó), competindo-lhes a repressão e apuração da criminalidade rural nos municípios integrantes de suas respectivas circunscrições, conforme delimitação territorial a ser estabelecida por ato do Delegado-Geral da Polícia Civil.\nArt. 4º A Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro) funcionará em atuação concorrente com as Delegacias de Polícia Civil dos municípios, de acordo com a respectiva área de atuação.\n§1º A concorrência não acarretará conflito de atribuições, devendo a autoridade que primeiro tomar conhecimento do fato agir de acordo com o preconizado nas leis processuais, comunicando-se, obrigatoriamente, ao Diretor ou Superintendente Regional, pelo meio mais rápido de transmissão que estiver ao seu alcance, bem como prestar todo apoio necessário quando o caso exigir atuação da Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro), na circunscrição policial.\n§2º A Deleagro deverá promover a sistematização e o compartilhamento de dados relacionados à criminalidade no meio rural com os órgãos competentes da Polícia Civil, visando subsidiar ações de prevenção, investigação e formulação de políticas públicas voltadas à segurança no campo.\nArt. 5º A atuação das unidades da Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro) será exercida em regime de colaboração e compartilhamento de inteligência com:\nI - as Superintendências Regionais de Polícia Civil de cada circunscrição;\nII - os Núcleos de Apoio à Investigação (NAIs), sob supervisão e coordenação do Núcleo de Inteligência Policial (NIP), para suporte técnico e operacional em atividades de inteligência policial;\nIII - as Delegacias Especializadas em Conflitos Agrários (DECAs), para intercâmbio de informações e cooperação institucional em situações que envolvam conflitos fundiários, violência no campo ou fatos conexos, obervadas as atribuições legais de cada unidade policial.\nParágrafo único. O registro dos Boletins de Ocorrência Policial (BOPs) de crimes rurais, roubos e furtos de gado, poderá ser feito em qualquer unidade policial do Estado do Pará.\nArt. 6º A Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro) prestará apoio suplementar às Delegacias de Polícia Civil dos municípios, sempre que a complexidade do caso ou a atuação de organização criminosa exigir investigação especializada.\nParágrafo único. A atuação da Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro) será prioritária em casos que apresentem indícios de atuação de associações criminosas, reiteração delitiva ou quando o valor econômico dos bens subtraídos for relevante para a economia local.\nArt. 7º Ficam criados, no âmbito da Polícia Civil do Estado do Pará, passando a integrar o Anexo II da Lei Complementar Estadual nº 022, de 1994, os seguintes cargos de provimento em comissão:\nI - 2 (dois) cargos de Titular de Delegacia, padrão GEP-DAS.011.2;\nII - 2 (dois) cargos de Chefe de Operações de Delegacia de Polícia, padrão GEP-DAS.011.1; e\nIII - 2 (dois) cargos de Chefe de Cartório de Delegacia de Polícia, padrão GEP-DAS.011.1.\nArt. 8º Os cargos de provimento em comissão de Corregedor-Chefe e de Coordenador Chefe da Consultoria Jurídica previsto no Anexo II, da Lei Complementar Estadual nº 022, de 1994, passam a denominar-se Corregedor-Geral e Diretor da Consultoria Jurídica.\nArt. 9º O Anexo II da Lei Complementar Estadual nº 022, de 1994, passa a vigorar conforme o Anexo Único desta Lei Complementar.\nArt. 10. As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Poder Executivo, ficando este autorizado a proceder às transposições, remanejamentos ou transferências de recursos necessários, observados os limites da Lei de Responsabilidade Fiscal.\nArt. 11. O Delegado-Geral de Polícia Civil poderá editar atos para alteração da estrutura da Delegacia Especializada de Repressão a Crimes Rurais, Roubo e Furto de Gado (Deleagro), nos termos do que dispõe o art. 8º, incisos I e IX, da Lei Complementar Estadual nº 022, de 1994.\nArt. 12. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 26 de junho de 2026.\nHANA GHASSAN TUMA\nGovernadora do Estado\nDOE Nº 36.676, DE 29/06/2026\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-06-29; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

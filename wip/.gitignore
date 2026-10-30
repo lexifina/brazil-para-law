@@ -1,0 +1,7 @@
+.cache/
+.tmp/
+.tmp-build/
+BUILD_STATUS.json
+__pycache__/
+fetch.log
+fetch.err

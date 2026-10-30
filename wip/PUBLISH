@@ -1,0 +1,1 @@
+Verified 2026-10-30T17:41:12Z (gitlaw-scraper-dell): Pará published part by part; only corpus.d parts with their own .PUBLISH go to main (each checked against the ALEPA Banco de Leis PDFs: check.py clean, letters-and-digits check with a second reader, pdftotext, clean).

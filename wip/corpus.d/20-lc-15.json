@@ -1,0 +1,189 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2026-208": {
+   "label": "Lei Complementar nº 208, de 2026",
+   "title": "Altera a Lei Estadual nº 5.008, de 10 de dezembro de 1981 que dispõe sobre o Código de Organização Judiciária do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2026-07-01",
+   "published": "2026-07-02",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260722094620_149ec062.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-209": {
+   "label": "Lei Complementar nº 209, de 2026",
+   "title": "Altera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus membros.",
+   "kind": "law",
+   "enacted": "2026-07-20",
+   "published": "2026-08-12",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260901102155_23382170.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2026-208",
+   "short": "LC 208/2026",
+   "title": "Lei Complementar nº 208, de 2026 (Altera a Lei Estadual nº 5.008, de 10 de dezembro de 1981 que dispõe sobre o Código de Organização Judiciária do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260722094620_149ec062.pdf",
+   "first_law": "lc-2026-208",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-02",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260722094620_149ec062.pdf",
+     "sha256": "0cc29db767a6c47f7a120a5011e1f253d9a41e325be69ef750ee5ff8bca4ec65",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 208, DE 1º DE JULHO DE 2026.\nAltera a Lei Estadual nº 5.008, de 10 de dezembro de 1981 que dispõe sobre o Código de Organização Judiciária do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Estadual nº 5.008, de 10 de dezembro de 1981, que dispõe sobre o Código Judiciário do Estado do Pará, passa a vigorar com as seguintes alterações:\n\"CAPÍTULO VIII JUSTIÇA MILITAR\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. A Justiça Militar estadual, com sede na Capital e jurisdição sobre todo o Estado, é exercida:\nI - pelos(as) Juízes(as) de Direito e pelos Conselhos de Justiça Militar, em primeiro grau; e\nII - pelo Tribunal de Justiça, em segundo grau.\nJUIZ(A) DE DIREITO DA VARA ESPECIALIZADA DA JUSTIÇA MILITAR\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. O cargo de Juiz(a) de Direito da Vara Especializada da Justiça Militar será provido por remoção dentre os(as) Juízes(as) de Direito de 3ª entrância, ou por promoção, observadas as normas estabelecidas para provimentos da magistratura estadual, nos termos do art. 93, da Constituição Federal. ................................................................\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. O(A) Juiz(a) de Direito da Vara Especializada da Justiça Militar será substituído(a) por ato da Presidência do TJPA. ................................................................\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. Integram a Justiça Militar do Estado as seguintes espécies de Conselhos de Justiça:\nI - Conselho Especial de Justiça, composto por um(a) Juiz(a) de Direito, que o(a) preside, e por quatro oficiais militares, de posto superior ao do(a) acusado(a) ou, se de igual posto, de maior antiguidade, com competência para processar e julgar os(a) militares estaduais oficiais; e\nII - Conselho Permanente de Justiça, composto por um Juiz(a) de Direito, que o(a) preside, e por quatro oficiais militares, sendo um(a) deles(a)s do posto de Major e três intermediários ou subalternos(as), com competência para processar e julgar os militares estaduais praças e praças especiais.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. As diligências que tiverem de ser efetuadas fora da sede da Vara Especializada da Justiça Militar serão deprecadas aos(as) Juízes(as) de Direito da comarca onde tiver que se realizar o ato. ................................................................\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. ...................................................... ...................................................................\nII - .............................................................. ...................................................................\nc) o regulamento do concurso de provas e títulos para Juiz(a) de Direito Substituto(a). ..................................................................\nIX - ............................................................ ..................................................................\nc) VETADO.\n..................................................................\n"
+      },
+      "art-0142": {
+       "label": "Art. 142",
+       "kind": "article",
+       "text": "## CAPÍTULO XIX JUSTIÇA MILITAR\nArt. 142. Compete aos órgãos da Justiça Militar Estadual processar e julgar os militares do Estado do Pará nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil.\n§1º Compete ao(a) Juiz(a) de Direito processar e julgar, singularmente, os crimes militares praticados por militares estaduais contra civis e as ações judiciais contra atos disciplinares militares.\n§ 2º Compete aos Conselhos de Justiça Militar, após o recebimento da denúncia pelo Juiz(a) de Direito, processar e julgar os militares estaduais nos crimes militares definidos em lei, ressalvada a competência do Juiz(a) de Direito e do Tribunal de Justiça.\n"
+      },
+      "art-0143": {
+       "label": "Art. 143",
+       "kind": "article",
+       "text": "Art. 143. Compete ao Tribunal de Justiça processar e julgar:\na) originariamente, os Comandantes Gerais da Polícia Militar e do Corpo de Bombeiros Militar e o Chefe da Casa Militar, nos crimes militares e nos de responsabilidade; os membros militares dos Conselhos de Justiça nestes últimos crimes; as revisões criminais e os embargos opostos às suas decisões; e, os processos de justificação para perda do posto e da patente dos oficiais e da graduação das praças;\nb) os recursos interpostos das decisões proferidas pelo Juiz(a) de Direito ou pelos Conselhos de Justiça;\nc) os oficiais, na hipótese de não ser possível a constituição do Conselho Especial de Justiça;\nd) os pedidos de habeas corpus, quando a coação ou ameaça emanar do(a) Juiz(a) de Direito da Justiça Militar; e\ne) os conflitos de jurisdição suscitados entre os Conselhos de Justiça, ou entre o foro militar e o comum. .................................................................\n"
+      },
+      "art-0145": {
+       "label": "Art. 145",
+       "kind": "article",
+       "text": "Art. 145. No processo, no julgamento e na execução da sentença, em ambas as instâncias, aplicar-se-ão:\nI- no âmbito penal, o Código Penal Militar, o Código de Processo Penal Militar e a legislação Penal Militar correlata;\nII - no âmbito cível, o Código de Processo Civil e legislação correlata. .............................................................\n"
+      },
+      "art-0179": {
+       "label": "Art. 179",
+       "kind": "article",
+       "text": "Art. 179. Aplicam-se à Vara Especializada da Justiça Militar do Estado as disposições contidas neste Título.\"\nArt. 2º Ficam revogados, da Lei nº 5.008, de 1981, os arts. 53, 55, 56, 57, 58, 59, 60, 63, 66, 67, 84, inciso XXVII, 144, 222, 283 e 306, inciso VI.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1º de junho de 2026.\nHANA GHASSAN TUMA\nGovernadora do Estado\nDOE Nº 36.682, DE 02/07/2026.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-07-02; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-209",
+   "short": "LC 209/2026",
+   "title": "Lei Complementar nº 209, de 2026",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260901102155_23382170.pdf",
+   "first_law": "lc-2026-209",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260901102155_23382170.pdf",
+     "sha256": "acb3088ff50b9d7323a7f099ccdef630f80a4955397dc419feeb5253a69fc2d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 209, DE 20 DE JULHO DE 2026.\nAltera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus membros.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e seu Presidente, nos termos dos §§ 3º e 7º do art. 108, da Constituição do Estado do Pará, promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o §12 ao art. 6º da Lei Complementar nº 054, de 7 de fevereiro de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 6º ............................................. ..........................................................\n§12 A atividade da Defensoria Pública será ininterrupta, funcionando, nos dias em que não houver expediente regular, em regime de plantão, com atendimento prioritário para causas relativas à saúde, à violência doméstica e familiar, às ações de cidadania e demais hipóteses previstas em lei, conforme Resolução do Conselho Superior.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica acrescido o §9º-E ao art. 46 da Lei Complementar nº 054, de 7 de fevereiro de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 46. ........................................... ..........................................................\n§9º-E O membro da Defensoria Pública, quando atuar em regime de plantão, terá direito a 01 (um) dia de folga compensatória por cada dia de trabalho, conversível em pecúnia no valor de 2% (dois por cento) de seu vencimento-base, em caso de necessidade de serviço, conforme Resolução do Conselho Superior da Defensoria Pública.»\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A regulamentação do Conselho Superior a que se refere o art. 2º desta Lei Complementar observará disponibilidade orçamentária e financeira.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes do cumprimento desta Lei Complementar correrão por conta das dotações orçamentárias da Defensoria Pública do Estado do Pará.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO CABANAGEM, GABINETE DA PRESIDÊNCIA, EM 20 DE JULHO DE 2026.\nDEPUTADO FRANCISCO MELO (CHICÃO)\nPresidente da Assembleia Legislativa do Estado do Pará\nDOE Nº 36.729, DE 12/08/2026.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2026-08-12; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

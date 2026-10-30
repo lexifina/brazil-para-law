@@ -1,0 +1,678 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-187": {
+   "label": "Lei Complementar nº 187, de 2025",
+   "title": "Eleva a Comarca de Mocajuba à segunda entrância na estrutura do Poder Judiciário do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-03-25",
+   "published": "2025-03-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei187_2025_27582.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-188": {
+   "label": "Lei Complementar nº 188, de 2025",
+   "title": "Cria cargos de provimento em comissão na estrutura da Polícia Civil do Estado do Pará (PCPA), que passarão a integrar o Anexo II da Lei Complementar Estadual nº 022, de 15 de março de 1994.",
+   "kind": "law",
+   "enacted": "2025-05-29",
+   "published": "2025-05-30",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei188_2025_63461.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-189": {
+   "label": "Lei Complementar nº 189, de 2025",
+   "title": "Altera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.",
+   "kind": "law",
+   "enacted": "2025-06-03",
+   "published": "2025-06-04",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei189_2025_46377.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-190": {
+   "label": "Lei Complementar nº 190, de 2025",
+   "title": "Estabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-06-05",
+   "published": "2025-06-05",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521145555_1e96b7c3.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-191": {
+   "label": "Lei Complementar nº 191, de 2025",
+   "title": "Altera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará (PCPA).",
+   "kind": "law",
+   "enacted": "2025-09-17",
+   "published": "2025-09-18",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei191_2025_35494.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-192": {
+   "label": "Lei Complementar nº 192, de 2025",
+   "title": "Altera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará (PCPA).",
+   "kind": "law",
+   "enacted": "2025-09-17",
+   "published": "2025-09-18",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei192_2025_32936.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-193": {
+   "label": "Lei Complementar nº 193, de 2025",
+   "title": "Altera a Lei Complementar nº 142, de 16 de dezembro de 2021, que institui o Sistema de Proteção Social dos Militares do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-09-22",
+   "published": "2025-09-23",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei193_2025_37541.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-194": {
+   "label": "Lei Complementar nº 194, de 2025",
+   "title": "Altera dispositivos da Lei Complementar Estadual nº 041, de 29 de agosto de 2002, que altera a organização da Procuradoria-Geral do Estado do Pará, define sua competência e dispõe sobre a carreira dos Procuradores do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-10-14",
+   "published": "2025-10-15",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei194_2025_79178.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-195": {
+   "label": "Lei Complementar nº 195, de 2025",
+   "title": "Altera a Lei Estadual nº 5.008, de 10 de dezembro de 1981, Código Judiciário do Estado do Pará, para permitir a permuta entre juízes(as) de direito e desembargadores(as) vinculados(as) a diferentes tribunais de justiça.",
+   "kind": "law",
+   "enacted": "2025-10-15",
+   "published": "2025-10-16",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei195_2025_12933.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-196": {
+   "label": "Lei Complementar nº 196, de 2025",
+   "title": "Dispõe sobre a incorporação do Ministério Público de Contas do Estado pelo Tribunal de Contas do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-10-16",
+   "published": "2025-10-17",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei196_2025_75156.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-187",
+   "short": "LC 187/2025",
+   "title": "Lei Complementar nº 187, de 2025 (Eleva a Comarca de Mocajuba à segunda entrância na estrutura do Poder Judiciário do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei187_2025_27582.pdf",
+   "first_law": "lc-2025-187",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei187_2025_27582.pdf",
+     "sha256": "a446d6c0b59439c917c697dde50883be8138ca57813d2088af87a38c1d172066",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 187, DE 25 DE MARÇO DE 2025.\nEleva a Comarca de Mocajuba à segunda entrância na estrutura do Poder Judiciário do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Comarca de Mocajuba fica elevada à segunda entrância na estrutura do Poder Judiciário do Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para atender à elevação da Comarca de Mocajuba à segunda entrância, fica transformado o cargo de Juiz(a) de Direito de 1º Entrância em Juiz(a) de Direito de 2º Entrância.\n§ 1º O cargo de Juiz(a) de Direito convertido pelo presente artigo permanecerá com seu ocupante até a vacância, ocasião em que deverá ser preenchido observando os critérios de provimento e remoção em vigor no Tribunal de Justiça do Estado do Pará.\n§ 2º O(A) ocupante do cargo de Juiz(a) de Direito elevado pela presente Lei permanecerá como Juiz(a) de Direito de 1ª Entrância até a respectiva promoção, fazendo jus ao recebimento de gratificação de diferença de entrância enquanto perdurar a situação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas oriundas da execução desta Lei correrão por conta das dotações orçamentárias do Poder Judiciário do Estado do Pará, com observância do disposto no art. 169 da Constituição Federal de 1988 e na Lei Complementar nº 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 25 de março de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.172, DE 25/03/2025 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-03-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-188",
+   "short": "LC 188/2025",
+   "title": "Lei Complementar nº 188, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei188_2025_63461.pdf",
+   "first_law": "lc-2025-188",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei188_2025_63461.pdf",
+     "sha256": "954a48236183f36e2c40ebf930fc5714aa0ac08bb2eebf20aaa4e36044176348",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 188, DE 29 DE MAIO DE 2025.\nCria cargos de provimento em comissão na estrutura da Polícia Civil do Estado do Pará (PCPA), que passarão a integrar o Anexo II da Lei Complementar Estadual nº 022, de 15 de março de 1994.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados, no âmbito da Polícia Civil do Estado do Pará, passando a integrar o Anexo II da Lei Complementar Estadual nº 022, de 15 de março de 1994, os seguintes cargos de provimento em comissão:\nI - 01 (um) cargo de Superintendente Regional, padrão GEP-DAS.011.4;\nII - 01 (um) cargo de Corregedor Regional, padrão GEP-DAS.011.3;\nIII - 01 (um) cargo de Chefe de Operações de Superintendência, padrão GEP- DAS.011.2; e\nIV - 01 (um) cargo de Chefe de Cartório de Superintendência, padrão GEPDAS.011.2.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Anexo II da Lei Complementar Estadual nº 022, de 1994, passa a vigorar conforme o Anexo Único desta Lei Complementar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data da publicação.\nPALÁCIO DO GOVERNO, 29 de maio de 2025.\nHELDER BARBALHO\nGovernador do Estado\nANEXO ÚNICO\nQUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO\nDENOMINAÇÃO DO CARGO\nCÓDIGO/PADRÃO QUANTIDADE\nDELEGADO-GERAL\n1\nDELEGADO-GERAL ADJUNTO\n1\nCORREGEDOR-CHEFE\nGEP-DAS.011.6\n1\nCOORDENADOR-CHEFE DA\nCONSULTORIA JURÍDICA\nGEP-DAS.011.5\n1\nDIRETOR\nGEP-DAS.011.5\n11\nCHEFE DE GABINETE\nGEP-DAS.011.4\n1\nASSESSOR\nGEP-DAS.011.4\n5\nCOORDENADOR\nGEP-DAS.011.4\n10\nDIRETOR DE NÚCLEO\nGEP-DAS.011.4\n1\nSUPERINTENDENTE REGIONAL\nGEP-DAS.011.4\n15\nCOORDENADOR DE ASSUNTOS\nGEP-DAS.011.4\n1\nJURÍDICOS I\nINTEGRANTES DE COMISSÃO\nPERMANENTE DE PAD\nGEP-DAS.011.4\n12\nDIRETOR DE SECCIONAL\nGEP-DAS.011.3\n30\nCORREGEDOR REGIONAL\nGEP-DAS.011.3\n11\nASSISTENTE\nGEP-DAS.011.3\n1\nDIRETOR DE DIVISÃO\nESPECIALIZADA\nGEP-DAS.011.3\n8\nCOORDENADOR DE ASSUNTOS\nJURÍDICOS II\nGEP-DAS.011.3\n3\nDIRETOR DE DIVISÃO\nGEP-DAS.011.3\n29\nCHEFE DE CENTRO\nGEP-DAS.011.2\n4\nCHEFE DE COMISSÃO\nGEP-DAS.011.2\n1\nTITULAR DE DELEGACIA\nGEP-DAS.011.2\n102\nCHEFE DE OPERAÇÕES DE\nSECCIONAL\nGEP-DAS.011.2\n30\nCHEFE DE OPERAÇÕES DE\nSUPERINTENDÊNCIA\nGEP-DAS.011.2\n15\nCHEFE DE OPERAÇÕES DE DIVISÃO\nESPECIALIZADA\nGEP-DAS.011.2\n9\nCHEFE DE OPERAÇÕES DA\nCORREGEDORIA\nGEP-DAS.011.2\n1\nCHEFE DE CARTÓRIO DA SECCIONAL\nGEP-DAS.011.2\n30\nCHEFE DE CARTÓRIO DE\nSUPERINTENDÊNCIA\nGEP-DAS.011.2\n15\nCHEFE DE CARTÓRIO DE DIVISÃO\nESPECIALIZADA\nGEP-DAS.011.2\n9\nCHEFE DE CARTÓRIO DA\nCORREGEDORIA\nGEP-DAS.011.2\n1\nCHEFE DE SERVIÇOS\nGEP-DAS.011.1\n52\nCHEFE DE MUSEU\nGEP-DAS.011.1\n1\nCHEFE DE OPERAÇÕES DE\nDELEGACIA DE POLÍCIA\nGEP-DAS.011.1\n49\nCHEFE DE CARTÓRIO DE DELEGACIA\nDE POLÍCIA\nGEP-DAS.011.1\n49\nTOTAL\n510\nFUNÇÃO GRATIFICADA\nDENOMINAÇÃO\nSÍMBOLO/CÓDIGO QTDE.\nSECRETÁRIA\nFG-4\n40\nCHEFE DE SEÇÃO\nFG-4\n150\nCHEFE DE SETOR\nFG-3\n50\nTOTAL\n240\nDOE Nº 36.246, DE 30 DE MAIO DE 2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-05-30; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-189",
+   "short": "LC 189/2025",
+   "title": "Lei Complementar nº 189, de 2025 (Altera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei189_2025_46377.pdf",
+   "first_law": "lc-2025-189",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-04",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei189_2025_46377.pdf",
+     "sha256": "9ec2bff0803454a45ba4fe38086142551eadf2359e1b81dd9d1a96eeddf6e7c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 189, DE 3 DE JUNHO DE 2025.\nAltera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O §2º do art. 30, o inciso XVII do art. 37 e o §3º do art. 164, da Lei Complementar Estadual nº 057, de 6 de julho de 2006, passam a vigorar com a seguinte redação:\n\"Art. 30. …………………………… ……………………………………..\n§ 2º O Corregedor-Geral do Ministério Público será substituído nos seus impedimentos, ausências, férias ou licenças, pelo 1º ou pelo 2º Subcorregedor-Geral, nesta ordem. ……………………………………...\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. ……………………….…..… ……………………………………....\nXVII - dirigir e distribuir os serviços administrativos da Corregedoria-Geral do Ministério Público, inclusive por delegação de suas funções administrativas; ……………………………………….\n"
+      },
+      "art-0164": {
+       "label": "Art. 164",
+       "kind": "article",
+       "text": "Art. 164. …………………………… ……………………………………...\n§ 3º As inspeções correições dos serviços afetos aos Promotores de Justiça são pessoalmente realizadas pelo Corregedor-Geral do Ministério Público, ou, por delegação expressa deste, por um dos Subcorregedores-Gerais ou por um dos Promotores de Justiça Assessores da Corregedoria-Geral.\"\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 3 de junho de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.251, DE 04/06/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-06-04; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-190",
+   "short": "LC 190/2025",
+   "title": "Lei Complementar nº 190, de 2025 (Estabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521145555_1e96b7c3.pdf",
+   "first_law": null,
+   "earlier_laws": [
+    "lc-2025-190"
+   ],
+   "versions": [
+    {
+     "from": "2026-04-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260521145555_1e96b7c3.pdf",
+     "sha256": "1626e37cc8bb2ffe3e94079444fd0fc7e7d6a9e88dab68983d3b37fc85469749",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 190, DE 5 DE JUNHO DE 2025.\nEstabelece normas para a responsabilidade na gestão ambiental no Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DISPOSIÇÕES GERAIS\nArt. 1º Esta Lei Complementar estabelece normas para a responsabilidade na gestão ambiental no âmbito do Estado do Pará.\nParágrafo único. A responsabilidade na gestão ambiental pressupõe:\nI - a destinação obrigatória de recursos orçamentários a ações e serviços públicos de meio ambiente e sustentabilidade, mediante a vinculação entre receitas e despesas;\nII - o adequado planejamento e transparência do Plano Estadual Amazônia Agora (PEAA), por meio da definição de metas, meios e resultados que assegurem a realização das ações e serviços públicos de meio ambiente e sustentabilidade; e\nIII - a efetivação dos mecanismos de controle, monitoramento e fiscalização descritos nesta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos desta Lei Complementar:\nI - prover garantias orçamentárias e assumir compromissos entre a responsabilidade fiscal e ambiental;\nII - estruturar um modelo de governança pautado em objetivos de financiamento e obtenção de resultados em ações e serviços públicos de meio ambiente e sustentabilidade;\nIII - incentivar a criação de planos, programas e ações voltadas às ações e serviços públicos de meio ambiente e sustentabilidade, visando, dentre outros, ao alcance dos Objetivos de Desenvolvimento Sustentável (ODS), da Agenda 2030 da Organização das Nações Unidas (ONU);\nIV - propiciar a melhoria física, operacional, técnica e científica da infraestrutura da gestão ambiental do Estado;\nV - reduzir a emissão de Gases de Efeito Estufa (GEE) e o desmatamento;\nVI - promover investimentos em transição energética e energia limpa, reflorestamento, despoluição e aumento da produtividade pela adoção de novas tecnologias;\nVII - fomentar o desenvolvimento sustentável econômico, social e ecológico;\nVIII - apoiar a pesquisa, o desenvolvimento, a divulgação e a promoção do uso de tecnologias para o enfrentamento às mudanças climáticas e das medidas de adaptação e de mitigação dos respectivos impactos climáticos; e\nIX - propor políticas e estratégias que estimulem o desenvolvimento da bioeconomia, promovendo as soluções baseadas na natureza (SbN) para viabilizar a transição para uma economia diversificada, capaz de criar e/ou melhorar processos produtivos locais e da sociobiodiversidade, garantindo segurança ao patrimônio genético, bem como a proteção e valorização dos conhecimentos e cultura dos povos e comunidades tradicionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DAS AÇÕES E SERVIÇOS PÚBLICOS DE MEIO AMBIENTE E\n## SUSTENTABILIDADE\nArt. 3º São consideradas ações e serviços públicos de meio ambiente e sustentabilidade as realizadas para a implementação das políticas públicas voltadas à defesa do meio ambiente relacionadas:\nI - à transição econômica no uso da terra, à valorização da floresta viva e à promoção de uma economia inclusiva e de baixo carbono;\nII - ao ordenamento ambiental, fundiário e territorial do Estado;\nIII - à implantação e consolidação de áreas protegidas;\nIV - ao controle, o monitoramento e a fiscalização ambiental;\nV - ao incentivo à prestação de serviços ambientais em territórios individuais e coletivos, nos termos da Lei Federal nº 14.119, de 13 de janeiro de 2021;\nVI - à promoção do bem viver e valorização cultural dos povos e comunidades tradicionais, indígenas, quilombolas e extrativistas;\nVII - ao manejo florestal sustentável e a gestão de florestas públicas;\nVIII - à promoção e proteção da biodiversidade;\nIX - à promoção de atividades e cadeias econômicas sustentáveis pautadas no uso e aproveitamento racional dos recursos naturais;\nX - ao incremento de produtividade de cadeias produtivas agrossilvipastoris;\nXI - à recuperação de áreas degradadas e o incremento de estoques florestais;\nXII - ao fortalecimento dos instrumentos de gestão ambiental integrada, a exemplo do zoneamento ecológico-econômico, do Cadastro Ambiental Rural (CAR) e dos Comitês de Bacias Hidrográficas e congêneres;\nXIII - à capacitação de agentes públicos e a modernização da gestão administrativa ambiental e de sustentabilidade;\nXIV - ao fortalecimento dos instrumentos de governança e transparência para o controle social de políticas públicas socioambientais;\nXV - à tecnologia da informação, inovação, pesquisa científica e tecnológica no ambiente produtivo, social e ambiental;\nXVI - à adoção de medidas de mitigação e adaptação para reduzir os impactos e os efeitos adversos da mudança do clima e a vulnerabilidade dos sistemas ambiental, social e cultural;\nXVII - à promoção de planos e estratégias de fomento à bioeconomia;\nXVIII - à redução do desmatamento ilegal e de emissão de gases de efeito estufa no território paraense; e\nXIX - ao cumprimento de metas previstas nas políticas públicas de meio ambiente e sustentabilidade do Estado do Pará.\n§ 1º Ainda que não constem no caput deste artigo, poderão ser compreendidas, como ações e serviços públicos de meio ambiente e sustentabilidade, outras ações desenvolvidas para a implementação das políticas públicas voltadas à defesa do meio ambiente, como os planos, programas, projetos, pesquisas e tecnologias diretamente relacionados ao Plano Estadual Amazônia Agora (PEAA).\nI - REVOGADO\nII - REVOGADO\nIII - REVOGADO\nIV - REVOGADO\nV - REVOGADO\n§2º As prioridades de despesas com ações e serviços públicos de meio ambiente e sustentabilidade, para aplicação dos recursos financeiros estabelecidos nesta Lei Complementar, serão definidas no Plano Plurianual (PPA), na Lei de Diretrizes Orçamentárias (LDO) e na Lei Orçamentária Anual (LOA).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para os fins desta Lei Complementar, não serão computados os recursos:\nI - do Fundo Estadual de Meio Ambiente (FEMA);\nII - do Fundo de Compensação Ambiental do Estado do Pará (FCA);\nIII - do Fundo Estadual de Desenvolvimento Florestal (FUNDEFLOR);\nIV - de convênios e outras transferências;\nV- de doações de quaisquer naturezas; e\nVI - da alienação de bens, ressalvadas a alienação de ativos ambientais oriundos do Sistema Estadual de Redução das Emissões de Gases de Efeito Estufa provenientes do Desmatamento e da Degradação Florestal visando a Conservação dos Estoques de Carbono Florestal, Manejo Sustentável de Florestas e o Aumento dos Estoques de Carbono Florestal do Estado do Pará, denominado REDD + Jurisdicional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica vedada a utilização dos recursos destinados às ações e serviços públicos de meio ambiente e sustentabilidade para custear despesas de:\nI - encargos previdenciários de servidores inativos;\nII - vencimentos e gratificações a servidores públicos cedidos pelos órgãos e entidades estaduais que realizem ações e serviços públicos de meio ambiente e sustentabilidade;\nIII - indenizações e precatórios; e\nIV - aquisição de material permanente que não seja de uso exclusivo para as ações e serviços públicos de meio ambiente e sustentabilidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os órgãos do Sistema Estadual de Meio Ambiente e Recursos Hídricos (SISEMA) poderão instituir regimes de colaboração e parcerias com:\nI - entes federados, inclusive consórcios públicos;\nII - órgãos da Administração Pública Estadual direta e indireta;\nIII - organizações da sociedade civil;\nIV - organismos internacionais multilaterais; e\nV - instituições de pesquisa nacionais e internacionais.\nParágrafo único. Os regimes de colaboração e parcerias têm, como objeto, o cumprimento dos programas e das ações definidos em conformidade com esta Lei Complementar, obedecidas à legislação vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA VINCULAÇÃO DA RECEITA E DA APLICAÇÃO DE RECURSOS EM AÇÕES\n## E SERVIÇOS PÚBLICOS DE MEIO AMBIENTE E SUSTENTABILIDADE\nArt. 7º A vinculação da receita e aplicação de recursos para o desenvolvimento das ações e serviços públicos de meio ambiente e sustentabilidade, descritas no art. 3º desta Lei Complementar, serão realizadas, anualmente, por meio do Fundo Estadual de Meio Ambiente (FEMA), conforme a seguir:\nI - 30% (trinta por cento) das receitas de Transferências de Compensação Financeira pelo Uso de Recursos Naturais a que se refere o § 1º do art. 20 da Constituição Federal;\nII - 50% (cinquenta por cento) da receita da Taxa de Controle, Acompanhamento e Fiscalização das Atividades de Exploração e Aproveitamento de Recursos Hídricos (TFRH), conforme previsto na Lei Estadual nº 10.311, de 28 de dezembro de 2023; e\nIII - 10% (dez por cento) da receita da Taxa de Controle, Acompanhamento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários (TFRM), conforme previsto na Lei Estadual nº 7.591, de 28 de dezembro de 2011.\nParágrafo único. O saldo remanescente não comprometido por empenho e compromissos reconhecidos contabilmente deverá ser restituído à Conta Única do Estado, para fins de abertura de créditos adicionais dos órgãos e entidades, ressalvadas as vedações a pagamentos de pessoal e serviços da dívida.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DA TRANSFERÊNCIA VOLUNTÁRIA DE RECURSOS\nArt. 8º Ficam permitidas as transferências voluntárias dos recursos de que trata esta Lei Complementar a municípios do Estado do Pará, por meio de convênios, na forma da Lei de Diretrizes Orçamentária (LDO) vigente na data da celebração e do Decreto Estadual nº 3.302, de 29 de agosto de 2023, desde que:\nI - a transferência tenha finalidade compatível com as atividades descritas no art. 3º desta Lei Complementar;\nII - o ente municipal possua:\na) órgão ambiental capacitado;\nb) órgão de agricultura ou desenvolvimento econômico sustentável;\nc) Conselho Municipal de Meio Ambiente instituído e operativo;\nd) Conselho Municipal de Desenvolvimento Rural Sustentável ou equivalente instituído e operativo;\nf) comprovação do funcionamento e regular execução do Fundo Municipal de Meio Ambiente e sua gestão pelo Conselho Municipal do Meio Ambiente, com demonstração da aplicação dos recursos oriundos do ICMS Verde em conformidade com a legislação municipal e com o disposto no art. 4º da Lei Estadual nº 7.638, de 12 de julho de 2012.\n§1º As vedações do art. 5º desta Lei Complementar se aplicam ao uso dos recursos transferidos de que trata este artigo.\n§2º Os municípios terão prazo de 2 (dois) anos para adequação dos requisitos estabelecidos no inciso II, alíneas \"d\" e \"e\", deste artigo, após o qual fica vedada a transferência voluntária em caso de descumprimento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DOS MECANISMOS DE CONTROLE, MONITORAMENTO E FISCALIZAÇÃO\nArt. 9º O descumprimento do percentual que será transferido aos órgãos e entidades estaduais, em ações e serviços públicos de meio ambiente e sustentabilidade, impõe a eles as seguintes condições e sanções:\nI - proibição de receber transferências voluntárias; e\nII - proibição de obter garantia, direta ou indireta, de outro ente.\nParágrafo único. As sanções dispostas neste artigo só serão aplicadas após o devido processo legal e obedecidas as condições estabelecidas em regulamentação específica, conforme ato competente do Poder Executivo.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São instrumentos da transparência, do controle e da fiscalização da responsabilidade na gestão ambiental, aos quais se dará ampla divulgação, inclusive em meio eletrônico:\nI - Relatório Resumido da Execução Orçamentária (REREO), até o trigésimo dia após o encerramento de cada bimestre;\nII - Relatório do Cumprimento de Metas, até o trigésimo dia após o encerramento de cada quadrimestre; e\nIII - Relatório de Resultados, até 120 (cento e vinte) dias após o encerramento de cada exercício.\nParágrafo único. As informações apresentadas nos instrumentos listados neste artigo também constarão em carta à sociedade, elaborada com linguagem simples e dados objetivos, a que se dará publicidade.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Núcleo Permanente de Acompanhamento do Plano Estadual Amazônia Agora (NPAA), cuja composição está disposta no art. 16 da Lei Estadual nº 10.750, de 31 de outubro de 2024, será coordenado pela Secretaria de Estado de Meio Ambiente, Clima e Sustentabilidade (SEMAS) e atuará no acompanhamento, na avaliação e na fiscalização da execução das metas do Plano Estadual Amazônia Agora (PEAA), que constituem as metas desta Lei.\n§ 1º REVOGADO\n§ 2º REVOGADO\n§ 3º REVOGADO\n§ 4º REVOGADO\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Aos municípios que receberem transferências voluntárias decorrentes desta Lei Complementar aplica-se, no que couber, o disposto nos arts. 9º e 10 deste Capítulo.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## DISPOSIÇÕES FINAIS\nArt. 13. REVOGADO\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar do exercício de 2026.\nPALÁCIO DO GOVERNO, 5 de junho de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.253, DE 05/06/2025 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; Lei Complementar nº 190, de 2025 was altered on 2 date(s) its notes cite, the latest 2026-04-30."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-191",
+   "short": "LC 191/2025",
+   "title": "Lei Complementar nº 191, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei191_2025_35494.pdf",
+   "first_law": "lc-2025-191",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-18",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei191_2025_35494.pdf",
+     "sha256": "42c481b6fa3e8bc754bafde9fd4228fecd4d6a5098d53aea56f6f2ef70ced8cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 191, DE 17 DE SETEMBRO DE 2025.\nAltera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará (PCPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 022, de 15 de março de 1994, passa a vigorar com a seguinte redação:\n\"Art. 3º-A Fica instituída a data de 5 de abril como o dia da Polícia Civil. ...............................................................\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. ..................................................\n§ 1º Cada cargo policial é integrado pelas classes \"A\", \"B\", \"C\", \"D\" e \"Especial\", iniciando-se a carreira na classe \"A\".\n§ 2º O quantitativo de cargos efetivos da carreira policial civil fica distribuído da seguinte forma:\nI - Delegados de Polícia, no total de 1.050 (mil e cinquenta) cargos; ................................................................\nII - Escrivães de Polícia, no total de 1.050 (mil e cinquenta) cargos; ................................................................\nIII - Investigadores de Polícia, no total de 3.050 (três mil e cinquenta) cargos; ................................................................\nIV - Papiloscopistas, no total de 450 (quatrocentos e cinquenta) cargos. ................................................................\n"
+      },
+      "art-0029-a": {
+       "label": "Art. 29-A",
+       "kind": "article",
+       "text": "Art. 29-A. ...............................................\n§ 1º O quantitativo de vagas dos cargos de nível médio de que trata o caput deste artigo, distribuído nas classes \"A\", \"B\", \"C\" e \"D\" e \"Especial\", é o a seguir definido: ................................................................\n§ 2º Para fins de alocação dos servidores ocupantes dos cargos de nível médio do Quadro de que trata este artigo, nas classes referidas no § 1º deste artigo, aplica-se o interstício de 4 (quatro) anos de efetivo exercício na classe e os demais critérios estabelecidos no art. 54-B desta Lei Complementar, naquilo que couber. ................................................................\n"
+      },
+      "art-0054-b": {
+       "label": "Art. 54-B",
+       "kind": "article",
+       "text": "Art. 54-B. A promoção na carreira de Policial Civil consiste na movimentação do policial estável para a classe imediatamente superior, dentro do respectivo cargo, observados os seguintes requisitos:\nI - mínimo de 4 (quatro) anos de efetivo exercício na classe, contados da data da última promoção;\nII - média mínima de 70% (setenta por cento) na avaliação de desempenho;\nIII - concluir curso de aperfeiçoamento exigido para a respectiva classe;\nIV - não possuir em seus assentos funcionais punição disciplinar transitada em julgado; e\nV - não possuir condenação criminal com trânsito em julgado.\n§ 1º As promoções ocorrerão anualmente e serão formalizadas por Decreto Governamental, com publicação no dia 5 de abril no Diário Oficial do Estado, observado, em todo caso, o disposto no § 5º deste artigo.\n§ 2º Para o preenchimento dos requisitos previstos nos incisos II, III, IV e V do caput deste artigo, considera-se período base o interstício de 48 (quarenta e oito) meses anteriores à data da instauração do processo de promoção.\n§ 3º O policial que vier a falecer, se aposentar, ou estiver aposentado será promovido para a classe subsequente, mediante requerimento administrativo do interessado ou de seus representantes legais, desde que preenchidos os requisitos durante o período de efetivo exercício.\n§ 4º A efetivação das promoções previstas neste artigo estará condicionada à:\nI - existência de disponibilidade orçamentária e financeira e à observância dos limites estabelecidos pela Lei Complementar Federal nº 101, de 4 de maio de 2000; e\nII - definição e cumprimento dos procedimentos previstos no art. 54-C desta Lei.\n"
+      },
+      "art-0054-c": {
+       "label": "Art. 54-C",
+       "kind": "article",
+       "text": "Art. 54-C. O processo de promoção, bem como a avaliação de desempenho que o integra, serão regulamentados por Resolução do Conselho Superior da Polícia Civil, a ser homologada por Decreto, observados os critérios previstos nesta Lei Complementar.\n"
+      },
+      "art-0054-d": {
+       "label": "Art. 54-D",
+       "kind": "article",
+       "text": "Art. 54-D. A Comissão Permanente de Promoção (COPEP) ficará encarregada do processo de apuração dos candidatos à promoção, nos respectivos cargos.\nParágrafo único. O Delegado-Geral designará 3 (três) policiais civis de última classe para integrar a Comissão Permanente de Promoção (COPEP), sendo seu presidente um Delegado de Polícia.\n"
+      },
+      "art-0054-e": {
+       "label": "Art. 54-E",
+       "kind": "article",
+       "text": "Art. 54-E. O curso de aperfeiçoamento a que se refere o inciso III do caput do art. 54-B desta Lei Complementar, deverá guardar correlação com as atribuições da carreira da Polícia Civil, princípios, diretrizes ou funções institucionais, além de atender aos seguintes requisitos:\nI - para ascensão à classe \"B\" serão admitidos cursos de prática operacional policial e/ou cursos de extensão na área policial, com carga horária mínima de 60 (sessenta) horas-aula cada, totalizando 180 (cento e oitenta) horas-aula;\nII - para ascensão à classe \"C\" serão admitidos cursos de pós-graduação afetos à área policial, com carga horária mínima de 360 (trezentas e sessenta) horas-aula;\nIII - para ascensão à classe \"D\" serão admitidos cursos de pós-graduação afetos à gestão pública para os Delegados de Polícia e cursos de pós-graduação afetos à área policial para os demais cargos, com carga horária mínima de 360 (trezentas e sessenta) horas-aula; e\nIV - a promoção à classe \"Especial\" far-se-á por meio da realização de Curso Superior de Polícia de instituição oficial do país para o cargo de Delegado de Polícia e curso específico de pós-graduação para os demais cargos.\nParágrafo único. Os cursos de aperfeiçoamento serão válidos para a classe específica a que se destinam, não podendo ser aproveitados para promoção referente à classe subsequente.\n"
+      },
+      "art-0054-f": {
+       "label": "Art. 54-F",
+       "kind": "article",
+       "text": "Art. 54-F. A promoção extraordinária ocorrerá, em caráter excepcional, nas seguintes hipóteses:\nI - por falecimento ou invalidez permanente, decorrentes do exercício ou em razão da função; ou\nII - pela prática de ato de bravura.\n"
+      },
+      "art-0054-h": {
+       "label": "Art. 54-H",
+       "kind": "article",
+       "text": "Art. 54-H. A promoção por morte ou por invalidez permanente é aquela decorrente de acidente de trabalho ou moléstia profissional e se dará para a classe subsequente.\n§ 1º Na promoção por morte ou invalidez permanente não é exigido o atendimento dos requisitos previstos no art. 54-B desta Lei Complementar, salvo para ascensão à classe \"Especial\" que dependerá da conclusão do curso previsto no inciso IV do caput do art. 54-E desta Lei Complementar.\n§ 2º Os requisitos para caracterização do acidente de trabalho ou moléstia profissional serão regulamentados por Resolução do Conselho Superior de Polícia.\n§ 3º Os efeitos da promoção por morte ou invalidez permanente serão devidos a partir do protocolo do requerimento administrativo.\n"
+      },
+      "art-0054-i": {
+       "label": "Art. 54-I",
+       "kind": "article",
+       "text": "Art. 54-I. O reconhecimento por ato de bravura é conferido ao policial civil pela conduta que resultar na prática de ato não comum de coragem e audácia que, ultrapassando os limites normais do cumprimento do dever funcional, represente feitos úteis à sociedade na manutenção da segurança pública, pelos resultados alcançados ou pelo exemplo positivo deles emanados.\n§ 1º Na promoção por ato de bravura não é exigido o atendimento dos requisitos previstos no art. 54-B desta Lei Complementar, salvo para ascensão à classe \"Especial\" que dependerá da conclusão do curso previsto no inciso IV do caput do art. 54-E desta Lei Complementar.\n§ 2º Os requisitos para caracterização do ato de bravura serão regulamentados por Resolução do Conselho Superior de Polícia.\n§ 3º Os efeitos da promoção por ato de bravura serão devidos a partir do protocolo do requerimento administrativo.\n"
+      },
+      "art-0054-j": {
+       "label": "Art. 54-J",
+       "kind": "article",
+       "text": "Art. 54-J. O Delegado-Geral da Polícia Civil determinará a instauração de processo administrativo para comprovação dos fatos que justifiquem as promoções tratadas no art. 54-F desta Lei devendo ser elaborado relatório conclusivo no prazo de 30 (trinta) dias úteis.\nParágrafo único. O feito será remetido ao Conselho Superior da Polícia Civil para apreciação e julgamento, a ser realizado em até 60 (sessenta) dias úteis após o recebimento do relatório conclusivo, que o submeterá ao Governador do Estado. ................................................................\".\nArt. 2º Para fins da promoção prevista no art. 54-B da Lei Complementar Estadual nº 022, de 1994, fica estabelecido que:\nI - os policiais civis ocupantes da classe \"D\" serão de imediato promovidos à classe \"Especial\", desde que, na data de promulgação desta Lei Complementar, tenham:\na) 4 (quatro) anos de efetivo exercício na classe;\nb) nos 12 (doze) meses anteriores, cumprido os requisitos previstos nos incisos IV e V do caput do art. 54-B; e\nc) concluído Curso Superior de Polícia de instituição oficial do país, se Delegado de Polícia, ou curso específico, para os demais policiais civis;\nII - os policiais civis ocupantes da classe \"C\" serão de imediato promovidos à classe \"D\", desde que, na data de promulgação desta Lei Complementar, tenham:\na) 4 (quatro) anos de efetivo exercício na classe;\nb) nos 12 (doze) meses anteriores, cumprido os requisitos previstos nos incisos IV e V do caput do art. 54-B;\nIII - os policiais civis ocupantes da classe \"B\" serão de imediato promovidos à classe \"C\", desde que, na data de promulgação desta Lei Complementar, tenham:\na) 4 (quatro) anos de efetivo exercício na classe; e\nb) nos 12 (doze) meses anteriores, cumprido os requisitos previstos nos incisos IV e V do caput do art. 54-B;\nIV - os policiais civis ocupantes da classe \"A\" serão de imediato promovidos à classe \"B\", desde que, na data de promulgação desta Lei Complementar, tenham:\na) 4 (quatro) anos de efetivo exercício na classe; e\nb) nos 12 (doze) meses anteriores, cumprido os requisitos previstos nos incisos IV e V do caput do art. 54-B; e\nV - os atuais ocupantes dos cargos de nível médio de que tratam os art. 29-A e 106 da Lei Complementar Estadual nº 022, de 1994, serão de imediato promovidos à classe subsequente, desde que, na data de promulgação desta Lei Complementar, tenham:\na) 4 (quatro) anos de efetivo exercício na classe; e\nb) nos 12 (doze) meses anteriores, cumprido os requisitos previstos nos incisos IV e V do caput do art. 54-B.\nParágrafo único. O cumprimento das condições previstas no caput deste artigo não dispensa o cumprimento do disposto no § 5º do art. 54-B da Lei Complementar Estadual nº 022, de 1994.\nArt. 3º As despesas decorrentes da execução desta Lei Complementar correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\nArt. 4º Ficam revogados na Lei Complementar Estadual nº 022, de 1994:\nI - no § 2º do art. 29:\na) as alíneas \"a\" a \"d\" do inciso I;\nb) as alíneas \"a\" a \"d\" do inciso II;\nc) as alíneas \"a\" a \"d\" do inciso III; e\nd) as alíneas \"a\" a \"d\" do inciso IV;\nII - o art. 53, caput e §§ 1º a 3º;\nIII - o art. 54, caput e §§ 1º a 5º;\nIV - o art. 54-A, caput e §§ 1º e 2º.\nArt. 5º Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2026.\nPALÁCIO DO GOVERNO, 17 de setembro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.368, DE 18/09/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-09-18; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-192",
+   "short": "LC 192/2025",
+   "title": "Lei Complementar nº 192, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei192_2025_32936.pdf",
+   "first_law": "lc-2025-192",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-18",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei192_2025_32936.pdf",
+     "sha256": "6fc3170253646358706e35cf922d1ee4cc0bfc26821099063e759871ebb84fd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 192, DE 17 DE SETEMBRO DE 2025.\nAltera a Lei Complementar Estadual nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará (PCPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 022, de 15 de março de 1994, passa a vigorar com as seguintes alterações:\n\"Art. 69. .................................................. .................................................................\n§ 4º As gratificações previstas nos incisos I, II, III e IV do caput deste artigo têm caráter permanente e remuneratório e integram a remuneração e os proventos dos policiais civis ativos e aposentados para todos os efeitos legais, incidindo sobre elas a contribuição previdenciária.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. ................................................... ................................................................\n§ 9º Os adicionais previstos nos incisos V e IX do caput deste artigo têm caráter permanente e remuneratório e integram a remuneração e os proventos dos policiais civis ativos e aposentados para todos os efeitos legais, incidindo sobre eles a contribuição previdenciária.\"\nArt. 2º As despesas decorrentes da execução desta Lei Complementar correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 17 de setembro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.368, DE 18/09/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-09-18; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-193",
+   "short": "LC 193/2025",
+   "title": "Lei Complementar nº 193, de 2025 (Altera a Lei Complementar nº 142, de 16 de dezembro de 2021, que institui o Sistema de Proteção Social dos Militares do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei193_2025_37541.pdf",
+   "first_law": "lc-2025-193",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei193_2025_37541.pdf",
+     "sha256": "b75de3b1fe18ff061084424e57bbcdc799ba6292cee13ba93ee3d527ea376712",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 193, DE 22 DE SETEMBRO DE 2025.\nAltera a Lei Complementar nº 142, de 16 de dezembro de 2021, que institui o Sistema de Proteção Social dos Militares do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 142, de 16 de dezembro de 2021, passa a vigorar com a seguinte redação:\n\"Art. 78. ................................................ ...............................................................\nXI - guarda nas sedes dos órgãos da Administração direta e indireta do Estado do Pará. ...............................................................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 22 de setembro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.372, DE 23/09/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-09-23; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-194",
+   "short": "LC 194/2025",
+   "title": "Lei Complementar nº 194, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei194_2025_79178.pdf",
+   "first_law": "lc-2025-194",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-15",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei194_2025_79178.pdf",
+     "sha256": "8c4080972451e66616633b84eda4c802be01255d7845e5bcef67f425cb0b0e94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 194, DE 14 DE OUTUBRO DE 2025.\nAltera dispositivos da Lei Complementar Estadual nº 041, de 29 de agosto de 2002, que altera a organização da Procuradoria-Geral do Estado do Pará, define sua competência e dispõe sobre a carreira dos Procuradores do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 041, de 29 de agosto de 2002, passa a vigorar com a seguinte redação:\n\"Art. 41-A ................................................... .....................................................................\nIX - pagamento destinado aos procuradores de verba compensatória, de natureza indenizatória, em razão da demanda extraordinária de trabalho exigida para o cumprimento de metas de incremento na arrecadação dos créditos tributários inscritos em dívida ativa superiores a, no mínimo, 8% (oito por cento) ao previsto como receita relativa a esses créditos na Lei Orçamentária Anual, incluídas as multas e juros de mora, para fazer face aos gastos complementares com alimentação, uso de veículo próprio ou deslocamento. ..................................................................\n§ 3º O pagamento da vantagem a que se refere o inciso IX do caput deste artigo será em cotas, cujo valor unitário corresponderá a 3,09 (três inteiros e nove centésimos) da Unidade Padrão Fiscal do Estado do Pará (UPF/ PA) do mês de pagamento, ou outro índice que a substitua, com valor máximo de 900 (novecentas) cotas por trimestre, observada a disponibilidade financeira e orçamentária do Fundo Especial da Procuradoria-Geral do Estado.\n§ 4º As metas de que trata o inciso IX do caput deste artigo serão fixadas no último trimestre de cada ano em ato do Procurador-Geral do Estado, observados critérios estatísticos e externalidades de ordem legal, judicial, econômica e outras, além das reavaliações de meta realizadas no decorrer do ano.\n§ 5º A verba a que se refere o inciso IX do caput deste artigo será paga trimestralmente a todos os Procuradores do Estado ativos, exceto àqueles que se encontrem afastados voluntariamente aguardando aposentadoria.\n§ 6º O cumprimento das metas previstas no inciso IX do caput deste artigo será avaliado trimestralmente e embasará o pagamento da verba compensatória subsequente.\n§ 7º A verba de que trata o inciso IX do caput deste artigo será regulamentada em ato do Poder Executivo, com efeitos financeiros a partir de 1º de janeiro de 2025.\n§ 8º A verba de que trata o inciso IX do caput deste artigo será custeada com recursos do Tesouro Estadual oriundos das receitas da dívida ativa previstas na Lei Orçamentária Anual, até o limite do valor necessário à realização da despesa, por meio de aporte de recursos no Fundo Especial da Procuradoria-Geral do Estado. . ......\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros retroativos a 1º de janeiro de 2025.\nPALÁCIO DO GOVERNO, 14 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.399, DE 15/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-15; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-195",
+   "short": "LC 195/2025",
+   "title": "Lei Complementar nº 195, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei195_2025_12933.pdf",
+   "first_law": "lc-2025-195",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-16",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei195_2025_12933.pdf",
+     "sha256": "ee97bea93a21f3868ec478a9255def26e13470c9c0d883647a98770324374ed8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 195, DE 15 DE OUTUBRO DE 2025.\nAltera a Lei Estadual nº 5.008, de 10 de dezembro de 1981, Código Judiciário do Estado do Pará, para permitir a permuta entre juízes(as) de direito e desembargadores(as) vinculados(as) a diferentes tribunais de justiça.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A presente Lei altera a Lei Estadual nº 5.008, de 10 de dezembro de 1981, Código Judiciário do Estado do Pará, para permitir a permuta entre juízes(as) de direito e desembargadores(as) vinculados(as) a diferentes tribunais de justiça.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Estadual nº 5.008, de 1981, passa a vigorar com a seguinte alteração:\n\"Art. 68. .................................................. ...............................................................\nVI - ......................................................... ...............................................................\nb) sobre permuta, inclusive entre diferentes tribunais de justiça, ou remoção voluntária de magistrados(as); ................................................................\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 15 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.401, DE 16/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-16; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-196",
+   "short": "LC 196/2025",
+   "title": "Lei Complementar nº 196, de 2025 (Dispõe sobre a incorporação do Ministério Público de Contas do Estado pelo Tribunal de Contas do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei196_2025_75156.pdf",
+   "first_law": "lc-2025-196",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-17",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei196_2025_75156.pdf",
+     "sha256": "f0c06b0164c99d4cb85d2adf3b7234b4bb7e8f4bfa15b362925b30b4966f48a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 196, DE 16 DE OUTUBRO DE 2025.\nDispõe sobre a incorporação do Ministério Público de Contas do Estado pelo Tribunal de Contas do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a incorporação do Ministério Público de Contas do Estado do Pará pelo Tribunal de Contas do Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Ministério Público de Contas do Estado do Pará passa a integrar, a partir de 1º de janeiro de 2026, a estrutura orgânica do Tribunal de Contas do Estado do Pará, preservadas suas atribuições constitucionais e legais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O acervo patrimonial do Ministério Público de Contas do Estado do Pará passa a integrar, para todos os efeitos legais, o patrimônio do Tribunal de Contas do Estado do Pará.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Tribunal de Contas do Estado do Pará sucederá o Ministério Público de Contas do Estado do Pará em todos os seus direitos e obrigações, inclusive quanto às disponibilidades financeiras, dotações orçamentárias, limites fiscais vinculados a sua estrutura, contratos, convênios e demais ajustes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Lei Complementar Estadual nº 081, de 26 de abril de 2012, passa a vigorar com a seguinte redação:\n\"Art. 2º .................................................... .................................................................\nVII - conceder licença, férias e outros afastamentos a Conselheiros, Auditores e membros do Ministério Público de Contas do Estado do Pará; .................................................................\nX - autorizar a realização de concurso público para provimento dos cargos de Auditor, de Procurador de Contas, do seu quadro de pessoal e homologar seus resultados; ................................................................\nXI-A - delegar ao Ministério Público de Contas do Estado do Pará o poder de celebrar termos de cooperação, acordos, parcerias e instrumentos congêneres para o aprimoramento de suas atividades finalísticas, desde que sem ônus financeiro; .................................................................\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Funciona junto ao Tribunal de Contas do Estado o Ministério Público de Contas do Estado, conforme organização, composição e atribuições dispostas por esta Lei.\n"
+      },
+      "art-0029-a": {
+       "label": "Art. 29-A",
+       "kind": "article",
+       "text": "## TÍTULO II\n## CAPÍTULO IX\n## MINISTÉRIO PÚBLICO DE CONTAS DO ESTADO DO PARÁ\nArt. 29-A. Ao Ministério Público de Contas do Estado do Pará compete promover e fiscalizar o cumprimento e a guarda da Constituição e das Leis, no que se referir à fiscalização contábil, financeira, orçamentária, operacional e patrimonial, de competência do Tribunal de Contas do Estado, que lhe garantirá os meios necessários para o pleno exercício de suas atribuições.\n"
+      },
+      "art-0029-b": {
+       "label": "Art. 29-B",
+       "kind": "article",
+       "text": "Art. 29-B. O Ministério Público de Contas do Estado do Pará, ao qual se aplicam os princípios institucionais da unidade, da indivisibilidade e da independência funcional, compreende:\nI - Órgãos de deliberação superior:\na) Colégio de Procuradores de Contas;\nb) Procuradoria-Geral de Contas;\nc) Subprocuradoria-Geral de Contas;\nd) Corregedoria Ministerial;\ne) Ouvidoria Ministerial;\nII - Órgãos de execução: Procuradorias de Contas;\nIII - Setores auxiliares.\n§ 1º O Colégio de Procuradores de Contas é o órgão máximo de deliberação superior do Ministério Público de Contas do Estado do Pará, integrado por todos os membros da carreira, presidido pelo Procurador-Geral de Contas e organizado na forma de regimento aprovado por maioria absoluta de seus membros.\n§ 2º O Procurador-Geral de Contas será nomeado pelo Governador do Estado dentre os membros da carreira, escolhido em lista tríplice elaborada pelo Colégio de Procuradores de Contas, com mandato de 02 (dois) anos, permitida uma recondução por igual período, e prestará compromisso de posse perante o Presidente do Tribunal de Contas do Estado, conforme procedimento estabelecido em ato do Ministério Público de Contas do Estado do Pará.\n§ 3º A chefia do Ministério Público de Contas do Estado do Pará será exercida pelo Procurador-Geral de Contas, que designará, dentre os integrantes do Colégio de Procuradores de Contas, um Subprocurador-Geral de Contas para substituí-lo, bem como para exercer as funções e atribuições que lhe forem delegadas.\n§ 4º A Corregedoria Ministerial é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas do Estado do Pará, conforme ato normativo do Colégio de Procuradores de Contas.\n§ 5º A Ouvidoria Ministerial tem por finalidade contribuir para elevar os padrões de qualidade, transparência, presteza e segurança das atividades finalísticas do Ministério Público de Contas do Estado do Pará.\n§ 6º Os órgãos e setores auxiliares terão suas normas de funcionamento regulamentadas em ato próprio do Ministério Público de Contas do Estado do Pará, quando não importarem em aumento de despesa.\n"
+      },
+      "art-0029-c": {
+       "label": "Art. 29-C",
+       "kind": "article",
+       "text": "Art. 29-C. Ao Ministério Público de Contas do Estado do Pará, compete:\nI - promover a defesa da ordem jurídica, guardando a Constituição e as Leis, fiscalizando sua execução, requerendo perante o Tribunal de Contas do Estado as medidas e providências do interesse da Justiça, da Administração e do Erário Público, bem como outras definidas em lei ou que decorram de suas funções;\nII - fazer-se representar nas sessões do Tribunal de Contas do Estado e dizer do direito, oralmente ou por escrito, sobre todos os assuntos sujeitos à apreciação do Tribunal, sendo obrigatória a sua audiência nos atos de admissão de pessoal, concessão inicial de aposentadoria, pensão, reforma, prestação ou tomada de contas, consultas, e outros que a lei indicar;\nIII - acompanhar, junto aos órgãos e entes públicos competentes, o ressarcimento ao Erário em razão de débitos e multas fixados pelo Tribunal de Contas do Estado;\nIV - interpor os recursos permitidos em lei;\nV - emitir parecer prévio e manifestar-se oralmente nas sessões deliberativas do Tribunal de Contas do Estado quando da apreciação de proposições legislativas e demais atos normativos que versem sobre suas atribuições e organização, bem como sobre direitos, garantias, prerrogativas e vedações de seus membros;\nVI - desenvolver outras competências previstas em lei ou ato normativo.\n"
+      },
+      "art-0029-d": {
+       "label": "Art. 29-D",
+       "kind": "article",
+       "text": "Art. 29-D. Ao Procurador-Geral de Contas compete, especificamente:\nI - supervisionar e dirigir os serviços do Ministério Público de Contas do Estado do Pará, representando-o para todos os fins de direito;\nII - dar posse aos Procuradores de Contas, observadas as formalidades legais;\nIII - solicitar ao Presidente do Tribunal de Contas do Estado o apoio administrativo e de pessoal necessários ao desempenho das atribuições do Ministério Público de Contas do Estado do Pará;\nIV - solicitar ao Presidente do Tribunal de Contas a abertura de Concurso Público para o provimento dos cargos de Procurador de Contas;\nV - propor ao Presidente do Tribunal de Contas a escala de férias anual dos membros do Ministério Público de Contas do Estado do Pará;\nVI - conhecer e dirimir suspeições, impedimentos e conflitos de atribuições dos membros do Ministério Público de Contas do Estado do Pará, cabendo recurso ao Colégio de Procuradores;\nVII - encaminhar ao Presidente do Tribunal de Contas do Estado os pedidos de diárias, licenças, férias ou autorizações de afastamentos de membros do Ministério Público de Contas do Estado do Pará;\nVIII - expedir, no âmbito da sua competência, os atos próprios necessários ao funcionamento do Ministério Público de Contas do Estado do Pará;\nIX - exercer outras atribuições previstas em lei ou ato normativo.\n"
+      },
+      "art-0029-e": {
+       "label": "Art. 29-E",
+       "kind": "article",
+       "text": "Art. 29-E. Os atos aprovados pelo Colégio de Procuradores poderão ser sustados pelo Tribunal Pleno quando caracterizada, de forma fundamentada, a exorbitação do poder regulamentar de suas atribuições, mediante decisão aprovada por dois terços dos Conselheiros, ouvido previamente o Ministério Público de Contas do Pará.\n"
+      },
+      "art-0029-f": {
+       "label": "Art. 29-F",
+       "kind": "article",
+       "text": "Art. 29-F. O Ministério Público de Contas do Pará contará com o apoio administrativo e de pessoal do Tribunal de Contas do Estado, conforme organização estabelecida na Legislação do Tribunal.\n"
+      },
+      "art-0029-g": {
+       "label": "Art. 29-G",
+       "kind": "article",
+       "text": "Art. 29-G. O Ministério Público de Contas do Estado do Pará é composto por 8 (oito) Procuradores de Contas.\n§ 1º O ingresso na carreira far-se-á mediante concurso público de provas e títulos, presidido por Procurador de Contas designado pelo Colégio de Procuradores de Contas, assegurada a participação da Ordem dos Advogados do Brasil - Conselho Seccional do Pará em sua realização e observada, nas nomeações, a ordem de classificação, dentre brasileiros bacharéis em Direito com no mínimo 03 (três) anos de atividade jurídica.\n§ 2º Os membros do Ministério Público de Contas do Estado do Pará serão nomeados pelo Presidente do Tribunal de Contas do Estado e tomarão posse perante o Procurador- Geral de Contas dentro de 30 (trinta) dias após a nomeação, podendo o referido prazo ser prorrogado, a requerimento do interessado, por até 30 (trinta) dias.\n§ 3º Os membros do Ministério Público de Contas do Estado do Pará serão vitaliciados no cargo após 02 (dois) anos de exercício, por decisão do Colégio de Procuradores de Contas.\n"
+      },
+      "art-0029-h": {
+       "label": "Art. 29-H",
+       "kind": "article",
+       "text": "Art. 29-H. Aos membros do Ministério Público de Contas do Estado do Pará aplicam- se, de forma subsidiária, as disposições normativas relativas aos membros do Ministério Público do Estado do Pará, especialmente quanto a direitos, garantias, prerrogativas, vedações, regime disciplinar e forma de investidura na carreira.\nParágrafo único. As vantagens asseguradas aos membros do Ministério Público de Contas do Estado do Pará observarão os parâmetros e a natureza jurídica das atribuídas aos Conselheiros do Tribunal de Contas do Estado.\n"
+      },
+      "art-0029-i": {
+       "label": "Art. 29-I",
+       "kind": "article",
+       "text": "Art. 29-I. Aos membros do Ministério Público de Contas do Estado do Pará aplica-se, subsidiariamente, a legislação pertinente ao Ministério Público do Estado do Pará no âmbito funcional e disciplinar. .................................................................\"\nArt. 6º O mandato em curso do cargo de Procurador-Geral de Contas, iniciado com fundamento no art. 7º da Lei Complementar nº 09, de 27 de janeiro de 1992, permanece válido até o seu término, em 28 de fevereiro de 2026.\nArt. 7º Ficam revogadas as Leis Complementares nºs. 09, de 27 de janeiro de 1992; 085, de 3 de janeiro de 2013; 106, de 21 de julho de 2016; e 151, de 15 de junho de 2022.\nArt. 8º Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2026.\nPALÁCIO DO GOVERNO, 16 de outubro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.402, DE 17/10/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-10-17; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

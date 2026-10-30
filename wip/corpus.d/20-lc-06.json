@@ -1,0 +1,563 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2016-105": {
+   "label": "Lei Complementar nº 105, de 2016",
+   "title": "LEI COMPLEMENTAR Nº 105, DE 23 DE MARÇO DE 2016. Altera dispositivos da Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará. DOE Nº 33.095, DE 28/032016.",
+   "kind": "law",
+   "enacted": "2016-03-23",
+   "published": "2016-03-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei105_2016_17391.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2016-106": {
+   "label": "Lei Complementar nº 106, de 2016",
+   "title": "Dá nova redação e acrescenta dispositivos à Lei Complementar nº 09, de 27 de janeiro de 1992, que dispõe sobre a Lei Orgânica do Ministério Público de Contas do Estado, e revoga dispositivo da Lei Complementar nº 085, de 3 de janeiro de 2013.",
+   "kind": "law",
+   "enacted": "2016-07-21",
+   "published": "2016-08-03",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei106_2016_74636.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2016-107": {
+   "label": "Lei Complementar nº 107, de 2016",
+   "title": "Altera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 - Lei Orgânica do Ministério Público do Estado do Pará e dá outras providências.",
+   "kind": "law",
+   "enacted": "2016-08-17",
+   "published": "2016-08-19",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei107_2016_62151.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2016-110": {
+   "label": "Lei Complementar nº 110, de 2016",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 039, DE 9 DE JANEIRO DE 2002, QUE INSTITUI O REGIME DE PREVIDÊNCIA ESTADUAL DO PARÁ, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2016-12-28",
+   "published": "2016-12-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei110_2016_46247.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-113": {
+   "label": "Lei Complementar nº 113, de 2017",
+   "title": "Altera a Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará",
+   "kind": "law",
+   "enacted": "2017-04-27",
+   "published": "2017-04-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei113_2017_66744.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-114": {
+   "label": "Lei Complementar nº 114, de 2017",
+   "title": "Altera dispositivos da Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2017-04-27",
+   "published": "2017-04-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei114_2017_11348.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-115": {
+   "label": "Lei Complementar nº 115, de 2017",
+   "title": "ALTERA, ACRESCE E REVOGA DISPOSITIVOS DA LEI COMPLEMENTAR N° 039, DE 9 DE JANEIRO DE 2002, QUE DISPÕE SOBRE O REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO ESTADO DO PARÁ; ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N° 112, DE 29 DE DEZEMBRO DE 2016, QUE DISPÕE SOBRE O REGIME PRÓPRIO DE PREVIDÊNCIA DO ESTADO DO PARÁ.",
+   "kind": "law",
+   "enacted": "2017-07-17",
+   "published": "2017-07-18",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei115_2017_94328.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-116": {
+   "label": "Lei Complementar nº 116, de 2017",
+   "title": "DISPÕE SOBRE A ELEVAÇÃO DE ENTRÂNCIA DAS PROMOTORIAS DE JUSTIÇA E A RECLASSIFICAÇÃO DE CARGOS NA CARREIRA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.",
+   "kind": "law",
+   "enacted": "2017-08-23",
+   "published": "2017-08-24",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei116_2017_33545.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2018-118": {
+   "label": "Lei Complementar nº 118, de 2018",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 057, DE 06 DE JULHO DE 2006 - LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.",
+   "kind": "law",
+   "enacted": "2018-09-13",
+   "published": "2018-09-14",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei118_2018_23393.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2018-119": {
+   "label": "Lei Complementar nº 119, de 2018",
+   "title": "ALTERA DISPOSITIVO DA LEI COMPLEMENTAR Nº 057, DE 6 DE JULHO DE 2006 (LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ).",
+   "kind": "law",
+   "enacted": "2018-10-01",
+   "published": "2018-10-02",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei119_2018_24759.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2016-105",
+   "short": "LC 105/2016",
+   "title": "Lei Complementar nº 105, de 2016",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei105_2016_17391.pdf",
+   "first_law": "lc-2016-105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-03-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei105_2016_17391.pdf",
+     "sha256": "0085bb0acd18d4b8b43ea1052dec5efe2a3804cd35e2049ce04e71dbad4c3fc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 105, DE 23 DE MARÇO DE 2016.\nAltera dispositivos da Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 17, 39, 46, 47, 48, 54 e 110, da Lei Complementar nº 022, de 15 de março de 1994, passam a vigorar com as seguintes alterações:\n\"Art. 17. .................................\nV - Diretoria de Identificação 'Enéas Martins' - DIDEM\".\n\"Art. 39. ................................\nVII - efetuar registro de ocorrência policial, de forma concorrente com os demais agentes da autoridade;\nVIII - confeccionar relatório de diligências relacionadas a atos de rotina do procedimento da polícia judiciária;\nIX - elaborar relatório de investigação, cuja finalidade consiste na descrição das informações obtidas no curso das diligências realizadas, visando a elucidação da infração penal;\nX - acessar bancos de dados em geral e os específicos disponíveis a área de segurança pública, através da rede mundial de computadores e outros meios de consulta, objetivando subsidiar a persecução penal.\"\n\"Art. 46. ..................................\n§ 1º Nas provas ou provas e títulos da primeira etapa do concurso público, bem como nas disciplinas ministradas pela Academia de Polícia Civil/IESP na segunda etapa, para o cargo de Delegado de Polícia, a nota mínima para aprovação será sete.\n§ 2º Para os cargos de Investigador de Polícia, de Escrivão de Polícia e de Papiloscopista, a nota mínima para aprovação será de seis em ambas as etapas.\n§ 3º A comissão de concurso será integrada por servidores da Polícia Civil e da SEAD, sendo um deles seu Presidente, ficando facultada a participação de um Procurador do Estado como membro.\"\n\"Art. 47. ...................................\nIV - nível de escolaridade de bacharel em direito para o cargo de Delegado de Polícia Civil e nível superior completo para os cargos de Investigador de Polícia, Escrivão de Polícia e Papiloscopista;\"\n\"Art. 48. .................................\nI - ...........................................\na) provas objetiva e/ou discursiva;\nb) peça processual, apenas para o cargo de Delegado de Polícia;\nII - .........................................\na) o curso de formação de Polícia Civil, ministrado pela Academia de Polícia Civil, com carga horária mínima de 680 (seiscentas e oitenta) hora-aula, distribuídas em aulas teóricas e práticas, bem como em estágios supervisionados nos órgãos policiais.\n§ 4º Os candidatos não convocados para cursar a Academia de Polícia serão eliminados do concurso.\n§ 5º O candidato matriculado na Academia de Polícia para submeter-se à segunda etapa do concurso não criará vínculo com o Estado.\n§ 6º A classificação final do candidato no concurso público será a resultante da média geral das disciplinas do curso de formação ministrado pela Academia de Polícia Civil do Estado.\n§ 7º A nota obtida no curso de formação, resultante da média geral das disciplinas, será obedecida para efeito de lotação.\"\n\"Art. 54. ..................................\n§ 1º Não poderá ser promovido o policial civil que tenha sido punido penal ou disciplinarmente, nos doze meses anteriores à data de instauração do processo de promoção.\n§ 2º Não poderá concorrer à promoção, o policial que estiver preso cautelarmente, ou em virtude de sentença penal condenatória.\n§ 3º Será submetido ao processo de promoção, em igualdade de condições com os demais, o policial que vier a falecer ou se aposentar, desde que não tenha sido efetivada a promoção a que tinha direito anteriormente.\n§ 4º A promoção à última classe do policial civil far-se-á através da realização de curso específico, sem caráter eliminatório, sendo para os Delegados, o Curso Superior de Polícia de instituição oficial do país ou estrangeira.\"\n\"Art. 110. ..................................\n§ 1º Somente poderão ser licenciados os servidores eleitos para cargos de direção ou representação nas referidas entidades, até o máximo de quatro por entidade constituída em conformidade com o art. 5º, inciso LXX, alínea \"b\", da Constituição Federal.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 23 de março de 2016.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.095, DE 28/03/2016.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2016-03-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2016-106",
+   "short": "LC 106/2016",
+   "title": "Lei Complementar nº 106, de 2016",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei106_2016_74636.pdf",
+   "first_law": "lc-2016-106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-08-03",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei106_2016_74636.pdf",
+     "sha256": "98102f4b8656f9da63d5431701b08b4129465eca94d74c3f63078f182e94ef9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 106, DE 21 DE JULHO DE 2016.\nDá nova redação e acrescenta dispositivos à Lei Complementar nº 09, de 27 de janeiro de 1992, que dispõe sobre a Lei Orgânica do Ministério Público de Contas do Estado, e revoga dispositivo da Lei Complementar nº 085, de 3 de janeiro de 2013.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e seu Presidente, nos termos do § 7º do art. 108 da Constituição do Estado do Pará promulga a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A ementa da Lei Complementar nº 09, de 27 de janeiro de 1992, passa a vigorar com a seguinte redação: \"Dispõe sobre a Lei Orgânica do Ministério Público de Contas do Estado do Pará\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os arts. 1º, 3º, 4º, 7º, 8º, 9º, 11, 12, 13, 14, 15, 16, 17, 20, 22, 23, 26, 27, 29 e 31 da Lei Complementar nº 09, de 27 de janeiro de 1992, passam a vigorar com a seguinte redação:\n\"Art. 1º Ao Ministério Público de Contas do Estado do Pará compete promover e fiscalizar o cumprimento e a guarda da Constituição e das Leis, no que se referir à fiscalização contábil, financeira, orçamentária, operacional e patrimonial, da competência do Tribunal de Contas do Estado.\"\n\"Art. 3º O Ministério Público de Contas do Estado compõe-se de oito Procuradores de Contas.\"\n\"Art. 4º A chefia do Ministério Público de Contas do Estado será exercida pelo Procurador-Geral de Contas, que gozará de tratamento protocolar correspondente ao conferido ao Presidente do Tribunal de Contas do Estado.\"\n\"Art. 7º O Procurador-Geral de Contas será nomeado pelo Governador do Estado dentre os membros da carreira, escolhido em lista tríplice elaborada na forma desta Lei.\n.........................................................................................\n§ 2º A lista tríplice será elaborada mediante votação secreta por, pelo menos, cinco integrantes da carreira e com a antecedência mínima de trinta dias do término do mandato do Procurador Geral de Contas.\n.........................................................................................\n§ 4º O mandato do Procurador-Geral de Contas é de dois anos, permitida uma recondução, por igual período.\"\n\"Art. 8º Vagando o cargo de Procurador-Geral de Contas, assumirá o Procurador de Contas mais antigo, ou, em caso de empate, o mais idoso, apenas para completar o mandato, findo o qual será elaborada lista tríplice, na forma e para fins do artigo anterior.\"\n\"Art. 9º Nos casos de impedimento, férias, licença ou afastamento, o Procurador-Geral de Contas será substituído pelo membro da carreira escolhido pelo Colégio de Procuradores de Contas.\"\n\"Art. 11. Ao Ministério Público de Contas do Estado do Pará compete:\n.........................................................................................\n\"Art. 12. Ao Procurador-Geral de Contas compete, especificamente:\nI - supervisionar e dirigir os serviços do Ministério Público de Contas do Estado;\nII - nomear e dar posse aos Procuradores de Contas, ao Secretário e demais servidores do órgão, observadas as formalidades legais prescritas para cada caso.\"\n\"Art. 13. Aos membros do Ministério Público de Contas do Estado aplicam-se os direitos, vedações, garantias, prerrogativas, impedimentos e formas de investidura, prescritos na Constituição e na Lei para os membros do Ministério Público do Estado do Pará.\"\n\"Art. 14. Os membros do Ministério Público de Contas do Estado, terão Carteira Funcional expedida pela Secretaria do órgão e assinada pelo Procurador-Geral de Contas, valendo em todo o Território Nacional, com cédula de identidade e com os mesmos efeitos previstos na Lei Orgânica Nacional do Ministério Público e Lei Orgânica do Ministério Público do Estado do Pará.\"\n\"Art. 15. Ao Ministério Público de Contas do Estado aplica-se, subsidiariamente, a legislação pertinente ao Ministério Público do Estado do Pará.\"\n\"Art. 16. Os membros do Ministério Público de Contas do Estado do Pará, terão direito, anualmente, a sessenta dias de férias.\"\n§ 1º As férias serão concedidas pelo Procurador-Geral de Contas, que organizará uma escala, conciliando as exigências do serviço com a necessidade e sugestões dos interessados, que lhe forem apresentadas até trinta de novembro de cada ano.\n§ 2º Por absoluta necessidade de serviço, o Procurador-Geral de Contas poderá indeferir as férias já programadas ou até determinar que qualquer membro do órgão, em gozo de férias, reassuma, imediatamente, o exercício do cargo.\"\n\"Art. 17. ............................................................................\n.........................................................................................\n§ 1º As licenças serão concedidas pelo Procurador-Geral de Contas, observadas as formalidades legais. .........................................................................................\"\n\"Art. 20. O cargo de Secretário do Ministério Público de Contas do Estado é de provimento em comissão, por indicação do Procurador-Geral de Contas, na forma da Lei nº 4.580, de 8 de setembro de 1975, publicada no Diário Oficial do Estado, de 13 de setembro de 1975, preenchidas as formalidades legais.\"\n\"Art. 22. Aos ocupantes de cargos em comissão, do quadro do Ministério Público de Contas do Estado, aplica-se o que for prescrito pela legislação estadual pertinente, ou à sua falta, pela legislação federal que disciplina o assunto.\"\n\"Art. 23. ............................................................................\n.........................................................................................\nIII - expedir certidões que forem autorizadas pelo Procurador Geral de Contas;\nIV - anotar e comunicar ao Procurador-Geral de Contas, as falhas do serviço, as faltas, inclusive disciplinares, dos servidores da Secretaria, bem como qualquer irregularidade ocorrida no setor;\nV - apresentar, anualmente, ao Procurador-Geral de Contas, até o dia 31 de janeiro, relatório circunstanciado de todo o movimento da Secretaria, do ano anterior;\nVI - promover a liberação e movimentação, junto aos órgãos da Administração Estadual, das dotações orçamentárias e créditos adicionais destinados ao Ministério Público de Contas do Estado, mediante prévia autorização do Procurador-Geral de Contas;\nVII - prestar as informações que lhe forem solicitadas pelo Procurador-Geral de Contas, Procuradores de Contas, Tribunal de Contas do Estado, Conselheiros ou pessoas que tenham interesse efetivo em processos que tramitem no órgão, notifi cando, sempre, o Procurador-Geral de Contas;\nVIII - executar outros serviços compatíveis ou decorrentes de sua função, determinados pelo Procurador-Geral de Contas.\"\n\"Art. 26. O compromisso de posse dos membros do Ministério Público de Contas do Estado será prestado:\nI - o Procurador-Geral de Contas perante o Governador do Estado;\nII - os Procuradores de Contas, Secretários e demais servidores do órgão perante o Procurador-Geral de Contas.\"\n\"Art. 27. O quadro de pessoal do Ministério Público de Contas é o consolidado pela Lei nº 8.100, de 1º de janeiro de 2015.\" \"Art. 29. O Procurador-Geral de Contas poderá ser destituído por deliberação da maioria absoluta da Assembleia Legislativa, aplicando-se o procedimento previsto na Lei Orgânica do Ministério Público do Estado do Pará.\"\n\"Art. 31. O Ministério Público de Contas gozará de isenção no pagamento da publicação de seus atos, inclusive administrativos, junto à Imprensa Oficial do Estado.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam acrescidos os seguintes dispositivos à Lei Complementar nº 09, de 27 de janeiro de 1992:\n\"Art. 3º-A O Ministério Público de Contas do Estado compreende:\nI - Órgãos da Administração Superior:\na) Procuradoria-Geral de Contas;\nb) Colégio de Procuradores de Contas;\nc) Conselho Superior;\nd) Corregedoria-Geral.\nII - Órgão de Administração e Execução: Procuradorias de Contas;\nIII - Órgãos Auxiliares.\"\n\"Art. 9º-A O Colégio de Procuradores de Contas é o órgão máximo de administração superior do Ministério Público de Contas do Estado, integrado por todos os membros da carreira, presidido pelo Procurador-Geral de Contas e organizado na forma de seu regimento.\"\n\"Art. 9º-B O Conselho Superior é órgão consultivo, integrado pelo Procurador-Geral de Contas, pelo Corregedor-Geral e por dois Procuradores de Contas eleitos dentre os membros da carreira para mandato coincidente, cujas atribuições serão definidas em ato do Colégio de Procuradores de Contas.\"\n\"Art. 9º-C A Corregedoria-Geral do Ministério Público de Contas é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas, incumbindo-lhe dentre outras atribuições:\nI - realizar correições e inspeções, remetendo relatório reservado ao Colégio de Procuradores;\nII - fazer recomendações, sem caráter vinculativo, a órgão de execução;\nIII - instaurar, de ofício ou por provocação dos demais órgãos da Administração Superior do Ministério Público de Contas, processo disciplinar contra membro da instituição, presidindo-o e aplicando as sanções administrativas cabíveis;\nIV - remeter aos demais órgãos da Administração Superior do Ministério Público de Contas informações necessárias ao desempenho de suas atribuições;\nV - apresentar ao Procurador-Geral de Contas, na primeira quinzena de fevereiro, relatório com dados estatísticos sobre as atividades dos órgãos de execução, relativas ao ano anterior.\n§ 1º A Corregedoria-Geral é exercida pelo Corregedor Geral, eleito dentre os integrantes da carreira e nomeado pelo Procurador-Geral de Contas para mandato de dois anos, permitida a recondução para um único mandato subsequente.\n§ 2º O mandato do Corregedor será coincidente com o do Procurador-Geral de Contas.\n§ 3º O Corregedor-Geral em suas ausências, impedimentos, férias ou licenças, será substituído por quaisquer dos membros, observada a ordem de antiguidade na carreira.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogados o inciso V do art. 17 e os arts. 6º, 10, 18, 24, 25 e 30 da Lei Complementar nº 09, de 27 de janeiro de 1992, bem como o art. 2º da Lei Complementar nº 085, de 3 de janeiro de 2013.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO CABANAGEM, GABINETE DA PRESIDÊNCIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, EM 21 DE JULHO DE 2016.\nDEPUTADO MÁRCIO MIRANDA\nPresidente da Assembleia Legislativa do Estado do Pará\nDOE Nº 33. 183, DE 03/08/2016.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2016-08-03; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2016-107",
+   "short": "LC 107/2016",
+   "title": "Lei Complementar nº 107, de 2016 (Altera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 - Lei Orgânica do Ministério Público do Estado do Pará e dá outras providências.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei107_2016_62151.pdf",
+   "first_law": "lc-2016-107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-08-19",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei107_2016_62151.pdf",
+     "sha256": "3785feb10ddb2efd7866436ad898b3fa4edc4da9aaa7601380fe3bee6a9d639a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 107, DE 17 DE AGOSTO DE 2016.\nAltera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 - Lei Orgânica do Ministério Público do Estado do Pará e dá outras providências.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os dispositivos a seguir enumerados, da Lei Complementar nº 057, de 6 de julho de 2006 - Lei Orgânica do Ministério Público do Estado do Pará, passam a vigorar com a seguinte redação:\n\"Art. 9º .............................................................................\n§ 2º Vagando o cargo de Procurador-Geral de Justiça antes do término do mandato, será exercido, interinamente, pelo Procurador de Justiça mais antigo no Colégio de Procuradores de Justiça do Ministério Público, até a posse do Procurador-Geral de Justiça eleito para novo mandato, que ocorrerá no prazo máximo de noventa dias a contar da vacância, observado, no que couber, o disposto no art. 10, desta Lei Complementar.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. .............................................................................\n§ 1º A lista tríplice a que se refere este artigo será formada pelos membros do Ministério Público mais votados em eleição realizada para esse fim, mediante voto secreto dos integrantes da carreira, em até três candidatos.\n§ 2º ..................................................................................\nI - a eleição será realizada entre trinta e quarenta e cinco dias de antecedência do término do mandato em curso ou, no caso do § 2º do artigo anterior, dentro do prazo de sessenta dias, a contar da vacância;\nXII - ..................................................................................\nb) não se desincompatibilizar até trinta dias da data da eleição, mediante licença devidamente comprovada por ocasião do pedido de registro da candidatura, se ocupante de cargo de representação classista ou de cargo eletivo ou de confiança nos órgãos da Administração Superior do Ministério Público, salvo no caso do próprio Procurador- Geral de Justiça, se candidato à recondução, que permanecerá no cargo;\nc) praticar as condutas vedadas previstas neste artigo, observado o devido processo legal.\nXXXI - são vedados nos trinta dias anteriores à eleição de que trata este artigo, a fim de garantir a igualdade de oportunidade entre os candidatos:\na) a promoção, a realização ou o patrocínio, por qualquer órgão do Ministério Público, de congressos, seminários, cursos, reuniões de polo e outros eventos abertos à participação de membros e servidores da instituição;\nh) a nomeação para cargos de confiança e a designação para funções comissionadas, salvo no caso de estrita necessidade de serviço, em substituição devidamente motivada;\nXXXII - a infringência das vedações contidas no inciso anterior importa na cassação do registro da candidatura e configura grave violação dos deveres do cargo e dos deveres funcionais, sujeitando o infrator, se membro do Ministério Público, às sanções previstas nesta Lei Complementar, e, se servidor, às sanções disciplinares previstas em lei, sem prejuízo da responsabilização por improbidade administrativa;\nXXXIII - a Comissão Eleitoral regulamentará, mediante resolução, as formas de propaganda de candidatura no âmbito interno do Ministério Público para a eleição de que trata este artigo, podendo aplicar sanções que podem variar de simples advertência à cassação do registro da candidatura, nos casos de descumprimento de recomendação expedida pela própria Comissão ou de comprovação da prática das condutas vedadas previstas neste artigo, assegurado o devido processo legal ao candidato interessado, inclusive recurso ao Colégio de Procuradores de Justiça, com efeito suspensivo, nos termos do inciso XI.\n§ 3º Os recursos previstos neste artigo perderão o efeito suspensivo caso não sejam julgados pelo Colégio de Procuradores de Justiça no prazo de cinco dias, contados da sua interposição, salvo na hipótese do inciso XXXIII do § 2º deste artigo.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. .............................................................................\nVIII - o mandato dos membros efetivos do Conselho Superior do Ministério Público é de dois anos, permitida apenas uma recondução consecutiva, salvo quando não houver outros concorrentes em número igual ou superior ao dos cargos em disputa;\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. As regras de inelegibilidade e impedimento previstas nesta Lei Complementar para a eleição do Procurador-Geral de Justiça aplicam-se, no que couber, à eleição do Corregedor-Geral e dos Subcorregedores-Gerais do Ministério Público.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. .............................................................................\n§ 1º Não se aplica o disposto neste artigo ao Chefe de Gabinete do Procurador-Geral de Justiça, aos Coordenadores dos Centros de Apoio Operacional e ao Diretor-Geral do Centro de Estudos e Aperfeiçoamento Funcional - CEAF.\n"
+      },
+      "art-0233": {
+       "label": "Art. 233",
+       "kind": "article",
+       "text": "Art. 233. ............................................................................\n§ 3º ..................................................................................\nI - o colar e a medalha serão concedidos, cada um, respectivamente, em número máximo de cinco e dez por ano;\"\nArt. 2º Fica revogado o inciso XIII do § 2º do art. 10, renumerando-se os incisos XIV a XXXIII deste parágrafo da Lei Complementar nº 057, de 6 de julho de 2006 - Lei Orgânica do Ministério Público do Estado do Pará.\nArt. 3° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 17 de agosto de 2016.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.194, DE 19/08/2016.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2016-08-19; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2016-110",
+   "short": "LC 110/2016",
+   "title": "Lei Complementar nº 110, de 2016 (ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 039, DE 9 DE JANEIRO DE 2002, QUE INSTITUI O REGIME DE PREVIDÊNCIA ESTADUAL DO PARÁ, E DÁ OUTRAS PROVIDÊNCIAS.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei110_2016_46247.pdf",
+   "first_law": "lc-2016-110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-12-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei110_2016_46247.pdf",
+     "sha256": "16d5f7ab6b648e465cdee7879f6ab2e44327a6e192eb88d7b830ca04de8ebdea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLEIA LEGISLATIVA ASSESSORIA TÉCNICA\nLEI COMPLEMENTAR N° 110, DE 28 DE DEZEMBRO DE 2016.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 039, DE 9 DE JANEIRO DE 2002, QUE INSTITUI O REGIME DE PREVIDÊNCIA ESTADUAL DO PARÁ, E DÁ OUTRAS PROVIDÊNCIAS.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 14 da Lei Complementar nº 039, de 9 de janeiro de 2002, passa a vigorar com a seguinte redação:\n\"Art. 14. ...................................\nIII - o filho que alcançar a maioridade civil, ainda que antecipada, mesmo que esteja regularmente matriculado em curso de nível técnico ou superior, ressalvado o direito ao benefício pelo inciso III do art. 6º.\n.................................................\nX - o cônjuge, companheiro ou companheira de segurado falecido, pelo decurso dos seguintes períodos, estabelecidos de acordo com a sua idade na data de óbito do segurado, depois de vertidas dezoito contribuições mensais ininterruptas e pelo menos dois anos após o início do casamento ou da união estável:\na) em três anos, caso tenha menos de vinte e um anos de idade;\nb) em seis anos, caso tenha entre vinte e um e vinte e seis anos de idade;\nc) em dez anos, caso tenha entre vinte e sete e vinte e nove anos de idade;\nd) em quinze anos, caso tenha entre trinta e quarenta anos de idade;\ne) em vinte anos, caso tenha entre quarenta e um e quarenta e três anos de idade;\nXI - o filho maior inválido, pela cessação da invalidez;\nXII - o dependente em geral, pela perda da qualidade do segurado ativo com o Estado.\n§ 1º O cônjuge, companheiro ou companheira de segurado falecido receberá pensão vitalícia, no caso de ter quarenta e quatro ou mais anos de idade na data de óbito do segurado.\n§ 2º Após os períodos designados no inciso X deste artigo, extingue-se o direito ao benefício de pensão, independentemente de qualquer outra condição.\n§ 3º Caso não se verifique o cumprimento dos requisitos contidos no inciso X do presente artigo, o dependente fará jus ao benefício de pensão por morte pelo período improrrogável de quatro meses.\n§ 4º Aplicam-se diretamente os prazos previstos nas alíneas do inciso X se o óbito do segurado decorrer diretamente do exercício do cargo ou função, de acidente de qualquer natureza ou de doença profissional ou do trabalho, dispensadas a observância do recolhimento mínimo de dezoito contribuições mensais ininterruptas pelo segurado e a comprovação de dois anos de casamento ou de união estável.\n§ 5º As disposições do inciso X deste artigo não se aplicam aos dependentes cônjuge, companheiro ou companheira de servidores públicos, cujo óbito decorra diretamente do exercício da atividade de seu respectivo cargo/função, tão pouco aos dependentes cônjuge, companheiro ou companheira de militares, que farão jus a pensão vitalícia independentemente da causa do óbito ou da sua idade.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 36-C da Lei Complementar nº 039, de 2002, passa a vigorar com a seguinte redação:\n\"Art. 36-C. Os proventos de aposentadoria e as pensões previdenciárias aos quais seja aplicável o disposto no § 8º do art. 40 da Constituição da República Federativa do Brasil, com a redação dada pela Emenda Constitucional nº 41, de 19 de dezembro de 2003, sem a garantia da paridade, deverão ser reajustados anualmente, na data-base de 1º de janeiro, pelo Índice Nacional e Preços ao Consumidor - INPC, calculado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As regras para fruição do benefício de pensão por morte estabelecidas pela presente Lei aplicam-se apenas aos óbitos que ocorrerem após o início de sua vigência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de dezembro de 2016.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.281, DE 29/12/2016.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2016-12-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-113",
+   "short": "LC 113/2017",
+   "title": "Lei Complementar nº 113, de 2017",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei113_2017_66744.pdf",
+   "first_law": "lc-2017-113",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-04-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei113_2017_66744.pdf",
+     "sha256": "49aba2bc27b83dcad74219450d3662d47d41087d9ec382c2fc59ab494b6467a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 113, DE 27 DE ABRIL DE 2017\nAltera a Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluída a alínea \"c\" ao inciso III do art. 17 da Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará, com a seguinte redação:\n\"Art. 17 (...)\n(...)\nIII - (...)\n(...)\nc) uma Divisão Estadual de Narcóticos:\nc.1) um cargo de Diretor de Divisão, GEP-DAS-011.3;\nc.2) dois cargos de Titular de Delegacia, GEP-DAS-011.2;\nc.3) um cargo de Chefe de Centro, GEP-DAS-011.2;\nc.4) um cargo de Chefe de Cartório de Divisão Especializada, GEP-DAS-011.2;\nc.5) um cargo de Chefe de Cartório de Delegacia de Polícia, GEP-DAS-011.1;\nc.6) um cargo de Chefe de Operações de Divisão Especializada, GEP-DAS-011.2;\nc.7) um cargo de Chefe de Operações de Delegacia de Polícia, GEP-DAS-011.1;\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam criados, na estrutura de cargos de provimento em comissão da Polícia Civil do Estado do Pará, um cargo de Diretor de Divisão, padrão GEP-DAS-011.3, dois cargos de Titular de Delegacia, padrão GEP-DAS-011.2, um cargo de Chefe de Centro, padrão GEP-DAS-011.2, um cargo de Chefe de Cartório de Divisão Especializada, padrão GEP-DAS-011.2, um cargo de Chefe de Cartório de Delegacia de Polícia, padrão GEP-DAS-011.1, um cargo de Chefe de Operações de Divisão Especializada, padrão GEP-DAS-011.2 e um cargo de Chefe de Operações de Delegacia de Polícia, GEP-DAS-011.1, que passam a integrar o Anexo II da Lei Complementar nº 022, de 15 de março de 1994.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 27 de abril de 2017.\nSIMÃO JATENE\nGovernador do Estado\nANEXO II\nQUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO\nDEMONSTRAÇÃO DO CARGO\nCÓDIGO/PADRÃO\nQUANTIDADE Diretor de Divisão Especializada\nGEP-DAS.011.3\n01\nChefe de Centro\nGEP-DAS.011.2\n01\nTitular de Delegacia\nGEP-DAS.011.2\n02 Chefe de Operações de Divisão Especializada\nGEP-DAS.011.2\n01 Chefe de Cartório de Divisão Especializada\nGEP-DAS.011.2\n01 Chefe de Operações de Delegacia de Polícia\nGEP-DAS.011.1\n01 Chefe de Cartório de Delegacia Especializada\nGEP-DAS.011.1\n01\nDOE Nº. 33.363, de 28/04/2017.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2017-04-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-114",
+   "short": "LC 114/2017",
+   "title": "Lei Complementar nº 114, de 2017",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei114_2017_11348.pdf",
+   "first_law": "lc-2017-114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-04-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei114_2017_11348.pdf",
+     "sha256": "554fabe3c0d55d7af2959541d34971cf25818b4a2ff098389417e0bc3d76f2b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 114, DE 27 DE ABRIL DE 2017.\nAltera dispositivos da Lei Complementar nº 022, de 15 de março de 1994, que estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os artigos da Lei Complementar nº 022, de 15 de março de 1994, a seguir mencionados, passam a vigorar com as seguintes alterações:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## TÍTULO III\n## DOS POLICIAIS CIVIS\n## CAPÍTULO I\n## DAS CARREIRAS POLICIAIS CIVIS\n## \"Art. 29. .................................................\n## § 2° O quantitativo ideal de cargos efetivos da carreira policial civil, por classe, fi ca distribuído da seguinte forma:\n## I - Delegados de Polícia, no total de 1.050 (mil e cinquenta) cargos, distribuídos nas seguintes classes:\n## a) Classe \"A\": 420 cargos\n## b) Classe \"B\": 315 cargos\n## c) Classe \"C\": 210 cargos\n## d) Classe \"D\": 105 cargos\n## II - Escrivães de Polícia, no total de 1.050 (mil e cinquenta) cargos, distribuídos nas seguintes classes:\n## a) Classe \"A\": 420 cargos\n## b) Classe \"B\": 315 cargos\n## c) Classe \"C\": 210 cargos\n## d) Classe \"D\": 105 cargos\n## III - Investigadores de Polícia, no total de 3.050 (três mil e cinquenta) cargos, distribuídos nas seguintes classes:\n## a) Classe \"A\": 1.220 cargos\n## b) Classe \"B\": 915 cargos\n## c) Classe \"C\": 610 cargos\n## d) Classe \"D\": 305 cargos\n## IV - Papiloscopistas, no total de 450 (quatrocentos e cinquenta) cargos, distribuídos nas seguintes classes:\n## a) Classe \"A\": 180 cargos\n## b) Classe \"B\": 135 cargos\n## c) Classe \"C\": 90 cargos\n## d) Classe \"D\": 45 cargos\"\n## CAPÍTULO III\n## DA PROMOÇÃO\n## \"Art. 53. .....................................\n## § 3º As promoções ocorrerão anualmente no mês de abril e serão publicadas em 21 de abril no Diário Oficial do Estado.\"\n## \"Art. 54. ....................................\n## § 5º Será submetido ao processo de promoção, em igualdade de condições com os demais, o policial que vier a falecer, desde que não tenha sido efetivada a promoção a que tinha direito anteriormente.\"\n## TÍTULO IV\n## DO INGRESSO NAS CARREIRAS POLICIAIS\n## CAPÍTULO VII\n## DOS DIREITOS, DOS VENCIMENTOS, DAS\n## GRATIFICAÇÕES E DAS VANTAGENS\n## Seção IV\n## Das Vantagens\n## \"Art. 70 ...................................\n## V - adicional de curso de extensão ou pós-graduação, na área jurídica ou policial, com importância para o aprimoramento da atividade policial civil, obedecidos os seguintes requisitos:\"\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 27 de abril de 2017.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.363, de 28/04/2017.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2017-04-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-115",
+   "short": "LC 115/2017",
+   "title": "Lei Complementar nº 115, de 2017",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei115_2017_94328.pdf",
+   "first_law": null,
+   "earlier_laws": [
+    "lc-2017-115"
+   ],
+   "versions": [
+    {
+     "from": "2019-12-31",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei115_2017_94328.pdf",
+     "sha256": "dd622b9beb089dabdb4078797850c6ae00909a561907f0ee0b59f368da1229a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 115, DE 17 DE JULHO DE 2017.\nALTERA, ACRESCE E REVOGA DISPOSITIVOS DA LEI COMPLEMENTAR N° 039, DE 9 DE JANEIRO DE 2002, QUE DISPÕE SOBRE O REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO ESTADO DO PARÁ; ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N° 112, DE 29 DE DEZEMBRO DE 2016, QUE DISPÕE SOBRE O REGIME PRÓPRIO DE PREVIDÊNCIA DO ESTADO DO PARÁ.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput e os §§ 1º, 2º, 3º, 4º, 5º e 6º do art. 5º da Lei Complementar Estadual nº 112, de 28 de dezembro de 2016, passam a vigorar com a seguinte redação:\n\"Art. 5º Os rendimentos apurados no exercício de 2016 e seguintes, decorrentes da capitalização do FUNPREV, de que trata o art. 70-A, serão revertidos ao FINANPREV, de que trata o art. 70, ambos da Lei Complementar Estadual nº 039, de 9 de janeiro de 2002, com a finalidade de viabilizar o pagamento dos benefícios previdenciários de sua competência.\n§ 1° A transferência de recursos de que trata o caput deste artigo será destinada ao pagamento imediato de benefícios previdenciários bem como a formação de reservas para o pagamento de benefícios futuros do FINANPREV, de acordo com os seguintes critérios:\nI - serão integralmente utilizados no pagamento imediato de benefícios previdenciários do FINANPREV os rendimentos do FUNPREV referentes ao exercício de 2016;\nII - serão utilizados 80% dos rendimentos do FUNPREV referentes ao exercício de 2017 no pagamento imediato de benefícios previdenciários do FINANPREV, sendo o restante destinado à constituição de reservas;\nIII - serão utilizados 50% dos rendimentos do FUNPREV referentes ao exercício de 2018 no pagamento imediato de benefícios previdenciários do FINANPREV, sendo o restante destinado à constituição de reservas;\nIV - serão utilizados 50% dos rendimentos do FUNPREV referentes ao exercício de 2019 no pagamento imediato de benefícios previdenciários do FINANPREV, sendo o restante destinado à constituição de reservas;\nV - serão utilizados 50% dos rendimentos do FUNPREV referentes ao exercício de 2020 no pagamento imediato de benefícios previdenciários do FINANPREV, sendo o restante destinado à constituição de reservas;\nVI - os rendimentos referentes ao exercício de 2021 e aos exercícios subsequentes serão integralmente destinados à constituição de reservas no FINANPREV.\n§ 2° Os rendimentos do FUNPREV referentes ao exercício de 2016 serão revertidos ao FINANPREV no prazo de trinta dias a partir da promulgação da presente Lei Complementar.\n§ 3° Os rendimentos apurados no exercício de 2017 e seguintes, serão revertidos ao FINANPREV mensalmente, no mês subsequente ao de sua competência, até o dia 20 de cada mês.\n§ 4° A transferência de que trata este artigo fi cará condicionada ao equilíbrio financeiro e atuarial do FUNPREV, apurado anualmente pelo IGEPREV na forma da Lei Complementar Estadual n° 039, de 9 de janeiro de 2002.\n§ 5° A utilização das reservas constituídas no FINANPREV ficará condicionada à impossibilidade de transferência de recursos do FUNPREV, na forma do § 4° deste artigo.\n§ 6° O Estado do Pará está autorizado a capitalizar o FINANPREV ou o FUNPREV com bens e ativos de qualquer natureza, nos termos do art. 249 da Constituição Federal, sendo-lhe permitido, inclusive, a integralização de quaisquer participações acionárias que detenha em sociedades de economia mista ou empresas públicas, bem como a integralização de bens públicos cuja exploração tenha potencial de gerar disponibilidades financeiras ao Regime Próprio de Previdência, para o pagamento dos benefícios previdenciários.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 70-A e o parágrafo único do art. 74, da Lei Complementar Estadual nº 039, de 9 de janeiro de 2002, passam a vigorar com a seguinte redação:\n\"Art. 70-A. Fica, igualmente, instituído o Fundo Previdenciário do Estado do Pará - FUNPREV, de natureza contábil, em regime de capitalização, também vinculado ao Instituto de Gestão Previdenciária do Estado do Pará, com a finalidade de prover recursos, exclusivamente, para o pagamento dos benefícios de aposentadoria, reserva remunerada e reforma, e pensão aos segurados do Regime de Previdência Estadual de que trata a presente Lei Complementar, que ingressaram no Estado a partir de janeiro de 2017, ressalvada a disposição do art. 6º da Lei Complementar nº 112, de 29 de dezembro de 2016.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criados os parágrafos 1º e 2º ao art. 74, o parágrafo único ao art. 76, e o parágrafo único do art. 81, da Lei Complementar nº 039, de 9 de janeiro de 2002: \"Art. 74. ....................................\n§ 1º O IGEPREV contabilizará, separadamente dos Fundos, as despesas de que trata o inciso IV deste artigo.\n§ 2º Fica ressalvada a possibilidade de utilização dos recursos do FUNPREV, conforme disposto no art. 6º da Lei Complementar nº 112, de 29 de dezembro de 2016.\"\n\"Art. 76. ..................................\nParágrafo único. Fica ressalvada a possibilidade de utilização dos recursos do FUNPREV, conforme disposto no art. 6° da Lei Complementar nº 112, de 29 de dezembro de 2016.\"\n\"Art. 81. .................................\nParágrafo único. Fica ressalvada a possibilidade de utilização dos recursos do FUNPREV, conforme disposto no art. 6º da Lei Complementar nº 112, de 29 de dezembro de 2016.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica revogado o parágrafo único do art. 74, da Lei Complementar nº 039, de 9 de janeiro de 2002.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 17 de julho de 2017.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.418, DE 18 DE JULHO DE 2017.\n"
+      }
+     },
+     "note": "Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; Lei Complementar nº 115, de 2017 was altered on 2 date(s) its notes cite, the latest 2019-12-31."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-116",
+   "short": "LC 116/2017",
+   "title": "Lei Complementar nº 116, de 2017 (DISPÕE SOBRE A ELEVAÇÃO DE ENTRÂNCIA DAS PROMOTORIAS DE JUSTIÇA E A RECLASSIFICAÇÃO DE CARGOS NA CARREIRA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei116_2017_33545.pdf",
+   "first_law": "lc-2017-116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-08-24",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei116_2017_33545.pdf",
+     "sha256": "d553c54092d8664aab9f671b276d8f45addf9845f027e46e215ee2cd89128765",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 116, DE 23 DE AGOSTO DE 2017.\nDISPÕE SOBRE A ELEVAÇÃO DE ENTRÂNCIA DAS PROMOTORIAS DE JUSTIÇA E A RECLASSIFICAÇÃO DE CARGOS NA CARREIRA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam elevadas da Primeira para a Segunda Entrância as Promotorias de Justiça e os respectivos cargos de Promotor de Justiça de Canaã dos Carajás e Novo Progresso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Aos atuais ocupantes dos cargos de Promotor de Justiça lotados nas Promotorias de Justiça elevadas na forma do art. 1º desta Lei Complementar, é garantido o direito de opção previsto no art. 107, §§ 1º, 2º e 3º, da Lei Complementar nº 057, de 6 de julho de 2006.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes desta Lei Complementar correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará, respeitado o limite total de despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 23 de agosto de 2017.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33444, de 24/08/2017.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2017-08-24; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2018-118",
+   "short": "LC 118/2018",
+   "title": "Lei Complementar nº 118, de 2018 (ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 057, DE 06 DE JULHO DE 2006 - LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei118_2018_23393.pdf",
+   "first_law": "lc-2018-118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-09-14",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei118_2018_23393.pdf",
+     "sha256": "ef9a8eddc3e5143c4d603882706e40ca6fab63d073b0bc517261816ea9999fe7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 118, DE 13 DE SETEMBRO DE 2018.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 057, DE 06 DE JULHO DE 2006 - LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso I do § 2º do art. 10 da Lei Complementar nº 057, de 06 de julho de 2006, passa a vigorar com a seguinte redação:\n\"Art. 10. ........................................................................... ........................................................................................\n§ 2º .................................................................................\nI - a eleição é realizada na primeira quinzena do mês de dezembro do ano anterior ao término do mandato do Procurador-Geral de Justiça ou, no caso do § 2º do artigo anterior, dentro do prazo de sessenta dias, a contar da vacância;\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam acrescidos os §§ 3º e 4º ao art. 11 da Lei Complementar nº 057, de 06 de julho de 2006, com a seguinte redação:\n\"Art. 11. ........................................................................... .......................................................................................\n§ 3º No prazo máximo de trinta dias a contar da publicação no Diário Oﬁcial do ato de nomeação do Procurador-Geral de Justiça, o chefe do Ministério Público apresentará, obrigatoriamente, ao nomeado, relatório escrito e pormenorizado, com todas as informações de natureza administrativa, contábil, ﬁnanceira, institucional, processual, orçamentária, operacional e patrimonial do Ministério Público do Estado, facultando-se ainda ao Procurador-Geral de Justiça nomeado requisitar diretamente aos diretores ou coordenadores dos órgãos auxiliares quaisquer informações que julgar úteis à formulação do seu plano de gestão.\n§ 4º A não disponibilização do relatório e informações a que se refere o parágrafo anterior importa em violação dos deveres funcionais, sujeitando o membro ou o servidor responsável pela omissão ou recusa à inabilitação para o exercício de qualquer cargo ou função eletivos ou de conﬁança na administração do Ministério Público Estadual pelo prazo de dois anos, a contar da omissão ou recusa.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 13 de setembro de 2018.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.700, de 14/09/2018.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2018-09-14; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2018-119",
+   "short": "LC 119/2018",
+   "title": "Lei Complementar nº 119, de 2018 (ALTERA DISPOSITIVO DA LEI COMPLEMENTAR Nº 057, DE 6 DE JULHO DE 2006 (LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei119_2018_24759.pdf",
+   "first_law": "lc-2018-119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-10-02",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei119_2018_24759.pdf",
+     "sha256": "9ac8a151ee8ff6202c7b296bef25d6b44aacc7fbc9b03e8129a4081bd1e232a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 119, DE 1º DE OUTUBRO DE 2018.\nALTERA DISPOSITIVO DA LEI COMPLEMENTAR Nº 057, DE 6 DE JULHO DE 2006 (LEI ORGÂNICA DO MINISTÉRIO PÚBLICO DO ESTADO DO PARÁ).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogados os incisos XIV, XV, XVI e XVII do § 2º do art. 10 da Lei Complementar nº 057, de 6 de julho de 2006, com a consequente renumeração dos demais incisos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1º de outubro de 2018.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 33.712, de 02/10/2018.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2018-10-02; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

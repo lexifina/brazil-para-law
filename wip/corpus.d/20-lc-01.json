@@ -1,0 +1,586 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-1997-032": {
+   "label": "Lei Complementar nº 32, de 1997",
+   "title": "LEI COMPLEMENTAR N° 032, DE 09 DE JULHO DE 1997. * Altera a Lei Complementar nº 021, de 28 de fevereiro de 1994. Modifica a redação dos incisos I e II do art. 2° da Lei Complementar n° 21, de 28 de fevereiro de 1994. DOE n° 28.501, de 09/07/1997.",
+   "kind": "law",
+   "enacted": "1997-07-09",
+   "published": "1997-07-09",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei32_1997_91434.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-1997-033": {
+   "label": "Lei Complementar nº 33, de 1997",
+   "title": "LEI COMPLEMENTAR N° 033, DE 4 DE NOVEMBRO DE 1997 Estabelece a obrigatoriedade de republicação da legislação alterada e dá outras providências. DOE N° 28.616, de 18/12/1997.",
+   "kind": "law",
+   "enacted": "1997-11-04",
+   "published": "1997-12-18",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei33_1997_95928.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-1997-034": {
+   "label": "Lei Complementar nº 34, de 1997",
+   "title": "LEI COMPLEMENTAR N° 034, DE 29 DE DEZEMBRO DE 1997 Suprime o parágrafo único do artigo 13 da Lei Complementar n° 01/90, de 18 de janeiro de 1990, cria o § 1° ao artigo 14 e renumera o seu parágrafo único para § 2°, do mesmo Diploma Legal e dá outras providências. DOE N° 28.624, de 31/12/1997.",
+   "kind": "law",
+   "enacted": "1997-12-29",
+   "published": "1997-12-31",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei34_1997_41711.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-1998-035": {
+   "label": "Lei Complementar nº 35, de 1998",
+   "title": "LEI COMPLEMENTAR N° 035, DE 24 DE JUNHO DE 1998 Disciplina a destinação dos recursos de que trata o art. 247 da Constituição Estadual e dá outras providências. DOE N° 28.743, de 25/06/1998.",
+   "kind": "law",
+   "enacted": "1998-06-24",
+   "published": "1998-06-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei35_1998_25151.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-1998-036": {
+   "label": "Lei Complementar nº 36, de 1998",
+   "title": "LEI COMPLEMENTAR N° 036, DE 04 DE DEZEMBRO DE 1998. * Ver Lei Complementar nº 07, de 25/09/1991. Dispõe sobre os servidores temporários contratados do Estado do Pará, com base no art. 36 da Constituição Estadual e Leis Complementares. DOE N° 28.857, de 08/12/1998.",
+   "kind": "law",
+   "enacted": "1998-12-04",
+   "published": "1998-12-08",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei36_1998_91148.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2000-037": {
+   "label": "Lei Complementar nº 37, de 2000",
+   "title": "LEI COMPLEMENTAR N° 037, DE 19 DE JANEIRO DE 2000. Altera dispositivos da Lei Complementar n° 022, de 15 de março de 1994, que \"Estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\" DOE N° 29.134, de 20/01/2000.",
+   "kind": "law",
+   "enacted": "2000-01-19",
+   "published": "2000-01-20",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei37_2000_76449.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2001-038": {
+   "label": "Lei Complementar nº 38, de 2001",
+   "title": "LEI COMPLEMENTAR Nº 038, DE 10 DE JULHO DE 2001. Introduz modificações na Lei complementar nº 21, de 28 de fevereiro de 1994. DOE Nº 29.496, de 12/07/2001.",
+   "kind": "law",
+   "enacted": "2001-07-10",
+   "published": "2001-07-12",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei38_2001_69948.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2002-040": {
+   "label": "Lei Complementar nº 40, de 2002",
+   "title": "LEI COMPLEMENTAR Nº 040, DE 24 DE JUNHO DE 2002. Dispõe sobre os servidores temporários contratados no Estado do Pará, com base no art. 36 da Constituição Estadual. DOE Nº 29.725, de 25/06/2002.",
+   "kind": "law",
+   "enacted": "2002-06-24",
+   "published": "2002-06-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei40_2002_33786.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2002-043": {
+   "label": "Lei Complementar nº 43, de 2002",
+   "title": "LEI COMPLEMENTAR Nº 043, DE 31 DE DEZEMBRO DE 2002. DISPÕE SOBRE A PRORROGAÇÃO DOS CONTRATOS DE SERVIDORES TEMPORÁRIOS NO ESTADO DO PARÁ E DÁ OUTRAS PROVIDÊNCIAS. DOE Nº 29.853 de 31/12/2002.",
+   "kind": "law",
+   "enacted": "2002-12-31",
+   "published": "2002-12-31",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei43_2002_95982.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2003-044": {
+   "label": "Lei Complementar nº 44, de 2003",
+   "title": "LEI COMPLEMENTAR Nº 044, DE 23 DE JANEIRO DE 2003. ALTERA A LEI COMPLEMENTAR Nº 039, DE 9 DE JANEIRO DE 2002, QUE INSTITUI O REGIME DE PREVIDÊNCIA ESTADUAL DO PARÁ, E DÁ OUTRAS PROVIDÊNCIAS. * Republicada por ter saído com incorreções no D.O.E. nº 29.870, de 24.1.2003. DOE Nº 29.874 de 30/01/2003.",
+   "kind": "law",
+   "enacted": "2003-01-23",
+   "published": "2003-01-30",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei44_2003_15167.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-1997-032",
+   "short": "LC 32/1997",
+   "title": "Lei Complementar nº 32, de 1997",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei32_1997_91434.pdf",
+   "first_law": "lc-1997-032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-07-09",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei32_1997_91434.pdf",
+     "sha256": "6cbd35b787d6784387c32d5d13a8a9aaffd4b86c66157f40a40e61326bad7adf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 032, DE 09 DE JULHO DE 1997.\nModifica a redação dos incisos I e II do art. 2° da Lei Complementar n° 21, de 28 de fevereiro de 1994.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Os incisos I e II do art. 2° da Lei Complementar n° 21, de 28 de fevereiro de 1994, passam a ter a seguinte redação:\n\"Art. 2° ..............................................\nI - Promoção e fortalecimento do Poder Judiciário, através da permanente adequação e manutenção de sua estrutura organizacional e funcional às condições sócio-políticas emergentes.\nII - Expansão e melhoria dos serviços judiciários no Estado, com ênfase para o programa de instalação e manutenção de Comarcas do Interior e Juizados Especiais.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPALÁCIO DO GOVERNO, 08 de julho de 1997\nALMIR GABRIEL\nGovernador do Estado\nDOE n° 28.501, de 09/07/1997.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 1997-07-09; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-1997-033",
+   "short": "LC 33/1997",
+   "title": "Lei Complementar nº 33, de 1997",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei33_1997_95928.pdf",
+   "first_law": "lc-1997-033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-12-18",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei33_1997_95928.pdf",
+     "sha256": "126ea81ccc9c23afdb3c23eb10d504c0fd1405fc8298db323bcbc75a5dde812c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 033, DE 4 DE NOVEMBRO DE 1997.\nEstabelece a obrigatoriedade de republicação da legislação alterada e dá outras providências.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - É obrigatória a publicação do diploma legal vigente, que tenha algum de seus dispositivos alterado ou revogado por norma posterior.\n§ 1° - A publicação será com as alterações introduzidas pela lei nova e se dará na mesma data em que for publicado o diploma legal que a alterou.\n§ 2° - A publicação da lei alterada conservará sua numeração original, ressalvando-se o motivo pelo qual assim se procede.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Exclui-se do disposto nesta Lei somente as alterações introduzidas na Constituição do Estado do Pará, obrigando-se porém, o Poder Legislativo efetuar a publicação anual de edição atualizada, sempre no mês de janeiro de cada ano.\nParágrafo único - Fica o Poder Legislativo desobrigado da publicação prevista neste artigo, caso não haja alterações durante o ano, no texto constitucional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Revogam-se as disposições em contrário.\nPALÁCIO DO GOVERNO, 4 de novembro de 1997.\nALMIR GABRIEL\nGovernador do Estado\nDOE N° 28.616, de 18/12/1997.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 1997-12-18; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-1997-034",
+   "short": "LC 34/1997",
+   "title": "Lei Complementar nº 34, de 1997",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei34_1997_41711.pdf",
+   "first_law": "lc-1997-034",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1997-12-31",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei34_1997_41711.pdf",
+     "sha256": "a720f3e5a395615f1cec99d640ea810da4a67f3164c23b79f4f43012998a01e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 034, DE 29 DE DEZEMBRO DE 1997.\nSuprime o parágrafo único do artigo 13 da Lei Complementar n° 01/90, de 18 de janeiro de 1990, cria o § 1° ao artigo 14 e renumera o seu parágrafo único para § 2°, do mesmo Diploma Legal e dá outras providências.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica suprimido o parágrafo único do artigo 13, da Lei Complementar n° 01, de 18 de janeiro de 1990.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - O parágrafo único do artigo 14, da Lei Complementar de que trata o artigo anterior, passa a ser § 2°, criando-se o § 1° com a seguinte redação:\n\"Art. 14 - ................................\n§ 1° - Quando não houver acordo, será observado o disposto nos §§ 2° e 3° do artigo 55 da Constituição Estadual, com respectivo parecer técnico de viabilidade econômica, exarado pelo IDESP e ITERPA.\n§ 2° - O resultado do plebiscito, de trata este artigo, sendo favorável, a Assembléia Legislativa votará a Lei retificando os limites territoriais dos municípios interessados\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Revogam-se as disposições em contrário.\nPALÁCIO DO GOVERNO, 29 de dezembro de 1997.\nALMIR GABRIEL\nGovernador do Estado\nDOE N° 28.624, de 31/12/1997.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 1997-12-31; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-1998-035",
+   "short": "LC 35/1998",
+   "title": "Lei Complementar nº 35, de 1998",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei35_1998_25151.pdf",
+   "first_law": "lc-1998-035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-06-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei35_1998_25151.pdf",
+     "sha256": "79dc87a8f6ab08c13ae9e565a2fe0d0b16983b7b8c7401d862af73fa625becd6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 035, DE 24 DE JUNHO DE 1998.\nDisciplina a destinação dos recursos de que trata o art. 247 da Constituição Estadual e dá outras providências.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Os recursos provenientes da participação estadual no resultado da exploração dos recursos hídricos existentes no território do Estado do Pará, previstos no art. 20, § 1° da Constituição Federal e no art. 247 da Constituição do Estado, serão destinados da seguinte forma:\nI - 10% (dez por cento) à Agência de Regulação e Controle dos Serviços Públicos do Estado do Pará - ARCON, repassados pelo Governo do Estado do Pará em prazo não superior a 10 (dez) dias, contados do seu recebimento;\nII - 90% (noventa por cento) ao fundo de Desenvolvimento Econômico do Estado do Pará - FDE, criado pela Lei n° 5.674, de 21 de outubro de 1991, com as alterações introduzidas pela Lei n° 6.007, de 27 de dezembro de 1996, sendo prioritariamente destinados à realização de investimentos no setor elétrico, em áreas de interesse social, sob a forma de empréstimos à iniciativa privada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Para custear as despesas da ARCON, durante o exercício de 1998, fica o Poder Executivo autorizado a destinar à Agência até 20% (vinte por cento) da receita de que trata o art. 1°, através de remanejamento parcial das dotações consignadas na unidade orçamentária 17102 - Encargos gerais sob a Supervisão da Secretaria de Estado da Fazenda - Projeto 1057 - Participação do Estado no aumento de capital da Centrais Elétricas do Pará S.A.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Revogam-se as disposições em contrário, especialmente a Lei Complementar n° 16, de 24 de janeiro de 1994.\nPALÁCIO DO GOVERNO, 24 de junho de 1998.\nALMIR GABRIEL\nGovernador do Estado\nDOE N° 28.743, de 25/06/1998.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 1998-06-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-1998-036",
+   "short": "LC 36/1998",
+   "title": "Lei Complementar nº 36, de 1998",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei36_1998_91148.pdf",
+   "first_law": "lc-1998-036",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1998-12-08",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei36_1998_91148.pdf",
+     "sha256": "478c2938785fdc9f1666d879327fbd9a931aef0a4530317322ce46c8b5a31e14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 036, DE 04 DE DEZEMBRO DE 1998.\nDispõe sobre os servidores temporários contratados do Estado do Pará, com base no art. 36 da Constituição Estadual e Leis Complementares.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica autorizada a Administração Pública Direta, Indireta ou Fundacional, de qualquer dos Poderes do Estado inclusive Tribunais de Contas e Ministério Público, a prorrogar os contratos dos servidores temporários até 31 de dezembro de 2002, admitidos por força da Lei Complementar n° 07/91 de 25 de setembro de 1991.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Devem as autoridades responsáveis tomar as providências para a realização de concurso público, para admissão de pessoal, em caráter permanente, nos setores em que houver vagas e necessidade de serviços.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Ratificam-se os termos e exigências da Lei Complementar n° 07/91 de 25 de setembro de 1991, naquilo que não tiver sido alterado por esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° - Revogam-se as disposições em contrário.\nPALÁCIO DO GOVERNO, 4 de dezembro de 1998.\nALMIR GABRIEL\nGovernador do Estado\nDOE N° 28.857, de 08/12/1998.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 1998-12-08; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2000-037",
+   "short": "LC 37/2000",
+   "title": "Lei Complementar nº 37, de 2000",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei37_2000_76449.pdf",
+   "first_law": "lc-2000-037",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2000-01-20",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei37_2000_76449.pdf",
+     "sha256": "3ca27ca7490193df4eed863f9638f8d0137af8f326da6703219298b53a39210f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 037, DE 19 DE JANEIRO DE 2000.\nAltera dispositivos da Lei Complementar n° 022, de 15 de março de 1994, que \"Estabelece normas de organização, competências, garantias, direitos e deveres da Polícia Civil do Estado do Pará.\"\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Ficam revogados o inciso II do art., 5°, o inciso VI do art. 12, o inciso II do art. 17, os arts. 23 e 24, o inciso II do art. 29, os arts. 31, 35, 36, 37, 38, 66, 101, 102, 103 e 104 da Lei Complementar n° 022, de 15 de março de 1994.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - O art. 25, o inciso IV do art. 47 e o inciso III do art. 88 da Lei Complementar n° 022, de 15 de março de 1994, passam a vigorar com as seguinte redação:\n\"Art. 25 - Ao Instituto de Identificação de Polícia Civil compete o processamento, a expedição e o arquivo de identificação civil e criminal, a realização de perícias, o desenvolvimento de estudos e pesquisas no seu campo respectivo, bem como a direção, planejamento, supervisão, orientação, coordenação e controle no âmbito de sua área especifica.\"\n\"Art. 47 - ...............................................................\nIV - Nível de escolaridade de Bacharel em Direito, para Delegado de Polícia Civil; segundo grau completo, para Investigador, Escrivão, Papiloscopista e Auxiliar Técnico de Polícia Civil; e primeiro grau completo, para Motorista Policial;\"\n\"Art. 88 - ................................................................\nIII - Pelo Corregedor-Geral de Polícia Civil, pelo Diretor de Polícia Operacional e pelo Diretor da Academia de Polícia Civil, até 15 (quinze) dias de suspensão.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Revogam-se as disposições em contrario.\nPALÁCIO DO GOVERNO, 19 de janeiro de 2000.\nALMIR GABRIEL\nGovernador do Estado\nDOE N° 29.134, de 20/01/2000.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2000-01-20; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2001-038",
+   "short": "LC 38/2001",
+   "title": "Lei Complementar nº 38, de 2001 (LEI COMPLEMENTAR Nº 038, DE 10 DE JULHO DE 2001. Introduz modificações na Lei complementar nº 21, de 28 de fevereiro de 1994. DOE Nº 29.496, de 12/07/2001.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei38_2001_69948.pdf",
+   "first_law": "lc-2001-038",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2001-07-12",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei38_2001_69948.pdf",
+     "sha256": "912eee869c5d7716040c71ec0dcf7cd8c999e0507e15ff573fe8993f908f6f19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 038, DE 10 DE JULHO DE 2001.\nIntroduz modificações na Lei complementar nº 21, de 28 de fevereiro de 1994.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam acrescidos no art. 2º da Lei Complementar nº 21, de 28 de fevereiro de 1994, três incisos com a seguinte redação: \"Art. 2º - ...................................................................................... ......................................................................................................\nVI - manutenção de Comarcas do interior e do serviço de informática;\nVII - locação de imóveis ou outras despesas destinadas ao funcionamento de Fórum, residências oficiais e sedes de Juizados Especiais;\nVIII - construção, ampliação e reforma de prédios próprios do poder Judiciário e de imóveis objeto de comodato, bem como outras despesas de capital ou de custeio, exceto as pertinentes à folha de pagamento de pessoal dos quadros permanentes, e respectivos encargos.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 3º da lei complementar nº 21, de 28 de fevereiro de 1994, passa a vigorar com a seguinte redação:\n\"Art. 3º - Constituem recursos do fundo de Reaparelhamento do Judiciário - FRJ:\nI - dotações específicas destinadas ao fundo no Orçamento do estado;\nII - as receitas dos cartórios Judiciais e Extrajudiciais estatizados, na forma da legislação pertinente;\nIII - os valores percentuais decorrentes do inciso anterior, incidentes sobre os emolumentos devidos por lei pelos atos praticados pelos Extajudiciais (notariais e de registro);\nIV - as custas previstas no Regimento de Custas destinadas a este Fundo;\nV - os emolumentos referentes aos atos dos Magistrados;\nVI - a Taxa Judiciária, na forma prevista em lei;\nVII - doações, legados e outras contribuições;\nVIII - auxílios públicos ou privados, específicos ou oriundos de convênios, acordos ou contratos firmados com o tribunal de Justiça para os serviços afetos ao Poder Judiciário;\nIX - os recursos transferidos por entidades públicas ou créditos adicionais que lhe venham a ser atribuídos;\nX - o produto da arrecadação decorrente de alienação ou locação de bens móveis ou de imóveis e inservíveis;\nXI - a remuneração oriunda de aplicação financeira;\nXII - cominações pecuniárias (multas, fianças, etc.), decorrentes de processos judiciais, inclusive as previstas na legislação processual e no Regimento de Custas do Estado;\nXIII - as taxas de inscrição pagas por candidatos a concursos em geral e as relativas aos cursos, conferências, simpósios e outros eventos promovidos pela Escola Superior da Magistratura; (NR)\nXIV - os valores provenientes da alienação do selo de segurança dos atos praticados no exercício dos serviços notariais e de registro;\nXV - outros recursos de origem diversa que lhe forem transferidos.\n§ 1º - O recolhimento dos valores mencionados nos incisos III e XIV deste artigo serão disciplinados em Provimento expedido pelo Desembargador Corregedor Geral da Justiça.\n§ 2º - Os valores referidos no inciso XIII serão disponibilizados, preferentemente, para o custeio de atividades de qualificação dos quadros do Poder Judiciário, conforme plano de aplicação apresentado pela Escola Superior da Magistratura.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Revogam-se as disposições em contrário.\nPALÁCIO DO GOVERNO, 10 de julho de 2001.\nALMIR GABRIEL\nGovernador do Estado\nDOE Nº 29.496, de 12/07/2001.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2001-07-12; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2002-040",
+   "short": "LC 40/2002",
+   "title": "Lei Complementar nº 40, de 2002",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei40_2002_33786.pdf",
+   "first_law": "lc-2002-040",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2002-06-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei40_2002_33786.pdf",
+     "sha256": "87d32a404033695d2b4b7c19e9b66d41dcce56668e8e713990699e01483c6f3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLÉIA LEGISLATIVA - ASSESSORIA TÉCNICA\nLEI COMPLEMENTAR Nº 040, DE 24 DE JUNHO DE 2002.\nDispõe sobre os servidores temporários contratados no Estado do Pará, com base no art. 36 da Constituição Estadual.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e seu Presidente nos termos do § 7º do art. 108 da Constituição do Estado promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica autorizada a transferência para o Quadro Suplementar do funcionalismo público deste Estado, onde se encontram os não concursados e não estáveis de todos os servidores temporários da administração direta, indireta, funcionários do BANPARÁ e fundações, inclusive Tribunais de Contas e Ministério Público, mediante o apostilamento dos respectivos contratos.\nParágrafo Único. Para efeito do estabelecido no caput deste artigo, o servidor temporário deve ter sido contratado até a data da promulgação da Emenda Constitucional Federal nº 20, de 15 de dezembro de 1998, publicada no Diário Oficial da União de 16 de dezembro de 1998.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Revogam-se as disposições em contrário.\nPALÁCIO CABANAGEM, GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ, EM 24 DE JUNHO DE 2002.\nDeputado MARTINHO CARMONA\nPresidente da Assembléia Legislativa do Estado do Pará\nDOE Nº 29.725, de 25/06/2002.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2002-06-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2002-043",
+   "short": "LC 43/2002",
+   "title": "Lei Complementar nº 43, de 2002",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei43_2002_95982.pdf",
+   "first_law": "lc-2002-043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2002-12-31",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei43_2002_95982.pdf",
+     "sha256": "359ddd09cbd54b6690ce5c87d71f3919f67f3c9411689ef12302c021418da817",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 043, DE 31 DE DEZEMBRO DE 2002.\nDISPÕE SOBRE A PRORROGAÇÃO DOS CONTRATOS DE SERVIDORES TEMPORÁRIOS NO ESTADO DO PARÁ E DÁ OUTRAS PROVIDÊNCIAS.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e seu Presidente, nos termos do § 7º do art. 108 da Constituição do Estado, promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica autorizada a prorrogação dos atuais contratos temporários, no âmbito da Administração Pública Direta, Indireta ou Fundacional de qualquer dos Poderes do Estado, inclusive Tribunais de Contas e Ministério Público, até 31 de dezembro de 2004, que tenham sido admitidos por força da Lei Complementar nº 07, de 25 de setembro de 1991.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Convalidam-se os termos e exigências da Lei Complementar nº 07, de 25 de setembro de 1991, naquilo que não for alterado por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Revogam-se as disposições em contrário.\nPALÁCIO CABANAGEM, GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ, EM 31 DEZEMBRO DE 2002.\nDeputado MARTINHO CARMONA\nPresidente da Assembléia Legislativa do Estado do Pará\nDOE Nº 29.853 de 31/12/2002.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2002-12-31; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2003-044",
+   "short": "LC 44/2003",
+   "title": "Lei Complementar nº 44, de 2003",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei44_2003_15167.pdf",
+   "first_law": "lc-2003-044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2003-01-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei44_2003_15167.pdf",
+     "sha256": "eac266d810f71c18a7b95d2309ce52ecb7b22df97e9aea94ed49b835b3591509",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 044, DE 23 DE JANEIRO DE 2003.\nALTERA A LEI COMPLEMENTAR Nº 039, DE 9 DE JANEIRO DE 2002, QUE INSTITUI O REGIME DE PREVIDÊNCIA ESTADUAL DO PARÁ, E DÁ OUTRAS PROVIDÊNCIAS.\nA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os artigos da Lei Complementar nº 039, de 9 de janeiro de 2002, a seguir mencionados, passam a vigorar com as seguintes alterações:\n\"Art. 3º .......................................................................................................\nI - .............................................................................................................\nc) aposentadoria voluntária por tempo de contribuição e por idade;\n.................................................................................................................\n§ 3º Os benefícios de auxílio-doença, salário-maternidade, auxílio-reclusão e salário- família permanecerão sendo administrados e custeados diretamente pelo Estado, suas autarquias e fundações, e demais entidades sob seu controle direto ou indireto.\n§ 4º Observadas as normas previstas na presente Lei, os militares continuam regidos pela legislação específica a eles aplicável, nos termos dos arts. 42, § 1º, e 142, § 3º, inciso X, da Constituição Federal.\"\n\"Art. 6º ................................... ...................................................................\nIII - filhos maiores inválidos, solteiros e desde que a invalidez anteceda o fato gerador do benefício e não percebam benefício previdenciário federal, estadual ou municipal como segurados;\n§ 1º A existência de dependentes de qualquer das classes previstas neste artigo exclui do direito às prestações os das classes seguintes.\n§ 5º A dependência econômica das pessoas indicadas nos incisos I e II é presumida e a das demais, prevista nos incisos III, V, VI e VII, deve ser comprovada de acordo com o disposto em regulamento e resolução do Conselho Estadual de Previdência.\"\n\"Art. 7º No caso de dependente inválido para fins de inscrição e concessão do benefício, a invalidez será apurada por junta médica oficial do Estado ou por instituição credenciada pelo Poder Público.\"\n\"Art. 8º A qualidade de segurado do Regime de Previdência Estadual representa condição essencial para auferição de qualquer benefício previsto na presente Lei.\" .................................................................................................................\n\"Art. 11. A inscrição dos dependentes mencionados nos incisos II, III, V, VI e VII do art. 6º depende de comprovação dos requisitos especificados em relação a cada classe, devendo se fazer acompanhar dos documentos exigidos por regulamento e resoluções do Conselho Estadual de Previdência.\"\n.................................................................................................................\n\"Art. 14. .....................................................................................................\n.................................................................................................................\nIII - O filho que alcançar a maioridade civil, ainda que antecipada, ressalvado o direito ao benefício pelo inciso III do art. 6º;\n.................................................................................................................\nX - o maior inválido, pela cessação da invalidez;\"\n.................................................................................................................\n\"Art. 23. Os requisitos de idade e de tempo de contribuição serão reduzidos em cinco anos em relação ao disposto no inciso I do artigo anterior, para o professor que comprove exclusivamente tempo de efetivo exercício de funções de magistério na educação infantil e no ensino fundamental e médio.\"\n\"Art. 24. As condições de transferência do militar para a inatividade regulam-se por disposições de lei específica a eles aplicável, nos termos dos arts. 42, § 1º, e 142, § 3º, inciso X, da Constituição Federal.\"\n\"Art. 25. A pensão por morte será devida ao conjunto dos dependentes do segurado falecido, ativo ou inativo, definidos e limitados nos termos do art. 6º e parágrafos desta Lei, equivalente ao valor dos proventos do segurado falecido ou ao valor dos proventos a que teria direito o segurado em atividade na data de seu falecimento, observados os limites e restrições previstos na Constituição Federal.\"\n\"Art. 26. A pensão por ausência será devida ao conjunto dos dependentes do segurado ausente, ativo ou inativo, definidos e com limites no art. 6º e parágrafos desta Lei, pelo estado de ausente ou de morte presumida em virtude de acidente e/ou catástrofe.\"\n§ 1º A pensão de que versa o \"caput\" corresponderá ao valor dos proventos do segurado ausente ou ao valor dos proventos a que teria direito o segurado em atividade na data de sua ausência ou morte presumida, observados os limites e restrições previstos na Constituição Federal.\"\n.................................................................................................................\n\"Art. 60. Fica criado o Instituto de Gestão Previdenciária do Estado do Pará - IGEPREV, autarquia estadual, com sede e foro na Capital do Estado do Pará, vinculada à Secretaria Especial de Estado de Gestão, dotada de personalidade jurídica de direito público, patrimônio e receitas próprios, gestão administrativa, técnica, patrimonial e financeira descentralizadas.\"\n\"Art. 61. .....................................................................................................\n.................................................................................................................\nIV - o Presidente do IGEPREV;\"\n.................................................................................................................\n\"Art. 68. .....................................................................................................\n.................................................................................................................\nVIII - apreciar a prestação de contas anual a ser remetida ao Tribunal de Contas do Estado, devendo, para tanto, contratar auditoria externa a custo do IGEPREV;\n.................................................................................................................\nX - deliberar sobre os casos omissos no âmbito das regras aplicáveis ao Regime de Previdência Estadual, editar atos de caráter normativo em matéria de sua competência e exercer as atribuições de Conselho de Administração do IGEPREV.\"\n.................................................................................................................\n\"Art. 70. Fica instituído o Fundo Financeiro de Previdência do Estado do Pará, vinculado ao IGEPREV, com a finalidade de prover recursos, exclusivamente, para o pagamento dos benefícios de aposentadoria, reserva remunerada, reforma e pensão aos beneficiários do Regime de Previdência Estadual de que trata a presente Lei.\"\n.................................................................................................................\n\"Art. 75. As aplicações financeiras dos recursos do Fundo serão realizadas, diretamente ou por intermédio de instituições especializadas credenciadas para esse fim pelo IGEPREV, após aprovação e exclusivamente segundo critérios estabelecidos pelo Conselho Estadual de Previdência, em operações que preencham os seguintes requisitos, de modo a assegurar a cobertura tempestiva de suas obrigações:\"\n.................................................................................................................\n\"Art. 87. As contribuições devidas pelos segurados serão descontadas de ofício pelos setores encarregados do pagamento das respectivas remunerações, soldos e subsídios e recolhidas ao Fundo até o 12º (décimo segundo) dia do mês subseqüente, sob pena de responsabilidade civil, penal e administrativa do responsável pelo órgão ou entidade inadimplente, independente do disposto no art. 91, parágrafo único, desta Lei.\"\n.................................................................................................................\n\"Art. 91. .....................................................................................................\nParágrafo único. Os recursos a que se refere o \"caput\" deste artigo, a partir do prazo estabelecido no § 1º do art. 60-A desta Lei, serão repassados pelo IGEPREV ao Poder Judiciário, ao Poder Legislativo, ao Ministério Público Estadual, ao Ministério Público junto aos Tribunais de Contas do Estado e dos Municípios e aos Tribunais de Contas do Estado e dos Municípios.\"\n.................................................................................................................\n\"Art. 101. Revogam-se as disposições em contrário, especialmente o art. 130 e parágrafos da Lei 5.810, 24 de janeiro de 1994, e os §§ 2º e 3º do art. 70 da Lei Complementar nº 022, de 15 de março de 1994.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 3º da Lei Complementar nº 039, de 2002, passa a vigorar acrescido dos §§ 5º e 6º, que terão a seguinte redação:\n\"Art. 3º .......................................................................................................\n.................................................................................................................\n§ 5º À segurada do Regime de Previdência Estadual que adotar ou obtiver guarda judicial para fins de adoção de criança é devido salário-maternidade pelo período de 120 (cento e vinte) dias, se a criança tiver até 1 (um) ano de idade, de 60 (sessenta) dias, se a criança tiver entre 1(um) e 4 (quatro) anos de idade, e de 30 (trinta) dias, se a criança tiver de 4 (quatro) a 8 (oito) anos de idade.\n§ 6º O salário-família será devido mensalmente ao servidor ativo ou inativo na proporção do respectivo número de filhos ou equiparados, nos termos do art. 6º, § 6º, desta Lei Complementar, de qualquer condição, até 14 (quatorze) anos ou inválidos.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 6º da Lei Complementar nº 039, de 2002, passa a vigorar acrescido do § 6º, que terá a seguinte redação:\n\"Art. 6º .......................................................................................................\n.................................................................................................................\n§ 6º Para fins de percepção de benefícios previdenciários, observados os requisitos previstos em lei, regulamento ou resolução do Conselho Estadual de Previdência, o enteado e o menor tutelado se equiparam ao filho.\"\n.................................................................................................................\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 94 da Lei Complementar nº 039, de 2002, passa a vigorar acrescido dos §§ 1º, 2º e 3º, que terão a seguinte redação:\n\"Art. 94. .....................................................................................................\n§ 1º A revogação de que trata o \"caput\" deste artigo estende-se às disposições legais que impliquem incorporação de verbas de caráter temporário, decorrentes do exercício de representação, cargos em comissão ou funções gratificadas, à remuneração, soldo, subsídio ou qualquer outra espécie remuneratória dos servidores e militares do Estado.\n§ 2º Fica assegurado o direito adquirido à incorporação pelo exercício de representação, cargo em comissão ou função gratificada aos servidores e militares estaduais que, até a data da publicação desta Lei, completaram período mínimo exigido em lei para a aquisição da vantagem.\n§ 3º Aos servidores e militares que, na data da publicação desta Lei, possuírem direito adquirido à incorporação do adicional por exercício de representação, cargo em comissão ou função gratificada e que vierem a exercer referidos cargos ou funções a partir dessa data, é vedada a percepção simultânea da vantagem incorporada com a representação devida em razão do exercício de tais cargos ou funções, ressalvado o direito de opção.\"\n.................................................................................................................\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Lei Complementar nº 039, de 2002, fica acrescida do art. 60-A e incisos I, II, III e IV, e §§ 1º, 2º e 3º, com a seguinte redação:\n\"Art. 60-A. Cabe ao IGEPREV, em relação aos servidores do Poder Executivo e militares do Estado, a gestão dos benefícios previdenciários de que trata a presente Lei, sob a orientação superior do Conselho Estadual de Previdência, tendo por incumbência:\nI - executar, coordenar e supervisionar os procedimentos operacionais de concessão dos benefícios do Regime Básico de Previdência, com as ressalvas do § 3o do presente artigo;\nII - executar as ações referentes à inscrição e ao cadastro de segurados e beneficiários;\nIII - processar a concessão e o pagamento dos benefícios previdenciários de que trata o art. 3º desta Lei;\nIV - acompanhar e controlar o Plano de Custeio Previdenciário.\n§ 1º Manter-se-ão as competências dos órgãos do Estado e do IPASEP, definidas na legislação em vigor, quanto à inscrição, cadastro, recolhimento de contribuições, concessão e pagamento de benefícios, até que se realize a estruturação do IGEPREV, no prazo máximo de 12 (doze) meses, a partir da data de publicação desta Lei.\n§ 2º A partir do prazo mencionado no parágrafo anterior, fica a cargo do IGEPREV efetuar os atos necessários ao processo de concessão e de pagamento das aposentadorias em relação aos servidores do Poder Executivo e aos militares do Estado.\n§ 3º A gestão dos benefícios previdenciários de que trata a presente Lei, no que concerne aos membros e servidores do Poder Judiciário, servidores do Poder Legislativo, membros e servidores do Ministério Público Estadual, do Ministério Público junto aos Tribunais de Contas do Estado e dos Municípios e dos Tribunais de Contas do Estado e dos Municípios, caberá, respectivamente, aos órgãos competentes de cada qual.\" .................................................................................................................\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Lei Complementar nº 039, de 2002, fica acrescida dos arts. 93-A e 96-A, com a seguinte redação:\n\"Art. 93-A. Enquanto não for efetuada a reestruturação prevista no § 1º do art. 60-A, o integrante do CEP disposto no inciso IV do art. 61 será designado pelo Governador do Estado.\" .................................................................................................................. \"\n"
+      },
+      "art-0096-a": {
+       "label": "Art. 96-A",
+       "kind": "article",
+       "text": "Art. 96-A. O Poder Executivo, no prazo de 90 (noventa) dias, encaminhará à Assembléia Legislativa projetos de lei dispondo sobre a estrutura interna do IGEPREV e a reestruturação dos órgãos da Administração Estadual alterados por força desta Lei.\"\n.................................................................................................................\nArt. 7º Ficam revogados o inciso IV do art. 6º, o art. 13, o inciso IV do art. 14, o § 1º do art. 16, o § 2º do art. 22, o § 1º do art. 25, o art. 28, o art. 34, o art. 35, o § 2º do art. 54 e o art. 95, todos da Lei Complementar nº 039, de 2002, bem como o § 1º e incisos I, II e III do art. 154 e o art. 159 e parágrafos da Lei 5.810, de 1994.\nArt. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\nArt. 9º Revogam-se as disposições em contrário.\nPALÁCIO DO GOVERNO, 23 de janeiro de 2003.\nSIMÃO JATENE\nGovernador do Estado\nDOE Nº 29.874 de 30/01/2003.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2003-01-30; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

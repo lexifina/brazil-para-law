@@ -1,0 +1,695 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2020-131": {
+   "label": "Lei Complementar nº 131, de 2020",
+   "title": "Altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2020-04-16",
+   "published": "2020-04-17",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei131_2020_95445.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-132": {
+   "label": "Lei Complementar nº 132, de 2020",
+   "title": "Dispõe sobre a transformação da função gratificada de Chefe de Unidade de Apoio (Código MP.FG-3) em Função Gratificada de Pregoeiro (Código MP.FG-3).",
+   "kind": "law",
+   "enacted": "2020-06-24",
+   "published": "2020-06-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei132_2020_16992.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-133": {
+   "label": "Lei Complementar nº 133, de 2020",
+   "title": "Trata sobre a destinação da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) no Estado do Pará.",
+   "kind": "law",
+   "enacted": "2020-11-06",
+   "published": "2020-11-06",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei133_2020_72484.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2020-134": {
+   "label": "Lei Complementar nº 134, de 2020",
+   "title": "Altera a Lei Complementar nº 041, de 29 de agosto de 2002.",
+   "kind": "law",
+   "enacted": "2020-11-06",
+   "published": "2020-11-06",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei134_2020_83348.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-135": {
+   "label": "Lei Complementar nº 135, de 2021",
+   "title": "Altera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus Membros.",
+   "kind": "law",
+   "enacted": "2021-01-13",
+   "published": "2021-01-14",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei135_2021_36226.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-136": {
+   "label": "Lei Complementar nº 136, de 2021",
+   "title": "Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2021-03-17",
+   "published": "2021-03-17",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei136_2021_16731.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-137": {
+   "label": "Lei Complementar nº 137, de 2021",
+   "title": "Altera a Lei Complementar Estadual n° 111, de 28 de dezembro de 2016, que instituiu o Regime de Previdência Complementar no âmbito do Estado do Pará e deu outras providências.",
+   "kind": "law",
+   "enacted": "2021-10-28",
+   "published": "2021-10-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei137_2021_45426.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-138": {
+   "label": "Lei Complementar nº 138, de 2021",
+   "title": "Altera a Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).",
+   "kind": "law",
+   "enacted": "2021-11-18",
+   "published": "2021-11-19",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei138_2021_24626.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-139": {
+   "label": "Lei Complementar nº 139, de 2021",
+   "title": "Altera a Lei Complementar Estadual n° 41, de 29 de agosto de 2002, que altera a organização da Procuradoria-Geral do Estado do Pará, define sua competência e dispõe sobre a carreira dos Procuradores do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2021-12-01",
+   "published": "2021-12-03",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei139_2021_78568.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-140": {
+   "label": "Lei Complementar nº 140, de 2021",
+   "title": "Altera o art. 3° da Lei Complementar Estadual n° 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-16",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei140_2021_22884.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2020-131",
+   "short": "LC 131/2020",
+   "title": "Lei Complementar nº 131, de 2020",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei131_2020_95445.pdf",
+   "first_law": null,
+   "earlier_laws": [
+    "lc-2020-131"
+   ],
+   "versions": [
+    {
+     "from": "2023-12-19",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei131_2020_95445.pdf",
+     "sha256": "ec48e6c4f5a770fe0aa1b23f021435b1b6cd7d68730a42a19918f57cd5aee523",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 131, DE 16 DE ABRIL DE 2020.\nAltera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 07, de 25 de setembro de 1991, passa a vigorar com as seguintes alterações:\n\"Art. 1º A Administração Direta, Autárquica e Fundacional, de qualquer dos Poderes do Estado, inclusive Tribunais de Contas e Ministério Público, poderá contratar pessoal por tempo determinado para atender necessidade temporária de excepcional interesse público.\nParágrafo único. É considerado, para os fins desta Lei Complementar, de excepcional interesse público, o seguinte:\nI - assistência a situações de calamidade pública;\nII - assistência a emergências em saúde pública;\nIII - realização de recenseamentos e outras pesquisas de natureza estatística;\nIV - admissão de professor substituto em caso de impossibilidade de atendimento da carga horária por professor ocupante de cargo efetivo;\nV - atividades:\na) para atender a projetos temporários na área industrial ou a encargos temporários de obras e serviços de engenharia;\nb) de identificação e demarcação territorial;\nc) no âmbito de projetos de cooperação com prazo determinado, implementados por meio de acordos internacionais, desde que haja, em seu desempenho, subordinação do contratado ao órgão ou à entidade pública;\nd) necessárias à implantação de órgãos ou entidades ou de novas atribuições definidas para organizações existentes ou aquelas decorrentes de aumento transitório no volume de trabalho que não possam ser atendidas por meio de extensão de carga horária de servidores ocupantes de cargo efetivo;\ne) didático-pedagógicas em escolas de governo;\nf) de ensino e assistência à saúde para comunidades indígenas;\ng) com o objetivo de atender a encargos temporários de obras e serviços de engenharia destinados à construção, à reforma, à ampliação e ao aprimoramento de estabelecimentos penais;\nh) de pesquisa e desenvolvimento de produtos e serviços, no âmbito de projetos com prazo determinado, com admissão de pesquisador ou de técnico com formação em área tecnológica de nível intermediário ou superior, nacional ou estrangeiro;\ni) que se tornarão obsoletas no curto ou médio prazo, em decorrência do contexto de transformação social, econômica ou tecnológica, que torne desvantajoso o provimento efetivo de cargos em relação às contratações de que trata esta Lei; e\nj) preventivas temporárias com objetivo de conter situações de grave e iminente risco à sociedade que possam ocasionar incidentes de calamidade pública ou danos e crimes ambientais, humanitários ou à saúde pública.\nVI - greve de servidores públicos, quando declarada ilegal pelo órgão judicial competente;\nVII - admissão de pesquisador, de técnico com formação em área tecnológica de nível intermediário ou de tecnólogo, nacionais ou estrangeiros, para projeto de pesquisa com prazo determinado, em instituição destinada à pesquisa, ao desenvolvimento e à inovação;\nVIII - combate a emergências ambientais, na hipótese de declaração, pelo Chefe do Poder Executivo Estadual, da existência de emergência ambiental na região específica;\nIX - admissão de profissional de nível superior especializado para atendimento a pessoas com deficiência, nos termos da legislação, matriculadas regularmente na rede pública estadual de ensino; e\nX - assistência a situações de emergência humanitária que ocasionem aumento súbito do ingresso de estrangeiros no Estado do Pará.\"\n\"Art. 5º A seleção do pessoal contratado na forma desta Lei Complementar será feita mediante prévio processo seletivo simplificado, na forma do regulamento e edital, obedecendo os princípios constitucionais da isonomia, legalidade, impessoalidade, moralidade e publicidade.\nParágrafo único. Fica dispensada a realização de processo seletivo simplificado quando a contratação se der em virtude dos incisos I e II, alíneas \"f\" e \"j\" do inciso V, dos incisos VI, VIII e X do parágrafo único do art. 1º desta Lei Complementar.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As contratações de pessoal temporárias necessárias ao enfrentamento da pandemia do COVID-19 poderão ser feitas sem a realização de processo seletivo simplificado, conforme disposto no parágrafo único do art. 5º da Lei Complementar Estadual nº 07, de 1991.\n§ 1º Para as contratações feitas na forma deste artigo, fica excepcionado o cumprimento do prazo previsto no parágrafo único do art. 2º da Lei Complementar Estadual nº 07, de 1991.\n§ 2º Os contratos temporários celebrados na forma deste artigo terão duração de 6 (seis) meses e poderão ser prorrogados enquanto perdurarem os efeitos da pandemia do COVID-19.\nArt. 2º-A Os servidores temporários contratados na forma do art. 2º desta Lei, após o término deste vínculo, poderão ser contratados na próxima vez, sem a observância do prazo de 6 (seis) meses do término da primeira contratação.\nParágrafo único. A dispensa do cumprimento do parágrafo único do art. 2º da Lei Complementar Estadual nº 07, de 25 de setembro de 1991, na forma prevista no caput deste artigo, não afasta o cumprimento das demais regras previstas na Lei Complementar Estadual nº 07, de 1991.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os contratos temporários de pessoal com fim de vigência entre 1º de dezembro de 2023 a 31 de janeiro de 2024, podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de janeiro de 2025.\nParágrafo único. Os servidores temporários cujos contratos forem prorrogados na forma do caput do art. 3° desta Lei Complementar podem ser distratados antes do término da prorrogação de seus contratos para serem substituídos por servidores ocupantes de cargos efetivos, a critério da Administração Pública Estadual.\nArt.3º Os contratos temporários de pessoal com fim de vigência a partir de 16 de março de 2020 podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de dezembro de 2021, excetuando-se os celebrados nos termos do art. 2º desta Lei Complementar Estadual.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 16 de abril de 2020.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.187, DE 17/04/2020.\n"
+      }
+     },
+     "note": "Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; Lei Complementar nº 131, de 2020 was altered on 8 date(s) its notes cite, the latest 2023-12-19."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-132",
+   "short": "LC 132/2020",
+   "title": "Lei Complementar nº 132, de 2020 (Dispõe sobre a transformação da função gratificada de Chefe de Unidade de Apoio (Código MP.FG-3) em Função Gratificada de Pregoeiro (Código MP.FG-3).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei132_2020_16992.pdf",
+   "first_law": "lc-2020-132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-06-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei132_2020_16992.pdf",
+     "sha256": "b8e4189e301834190a30ef1c26fbe9f2392932209b2dbbe78f0b7453b4bd5e5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 132, DE 24 DE JUNHO DE 2020.\nDispõe sobre a transformação da função gratificada de Chefe de Unidade de Apoio (Código MP.FG-3) em Função Gratificada de Pregoeiro (Código MP.FG-3).\nA Assembleia Legislativa do Estado do Pará estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam transformadas 3 (três) Funções Gratificadas de Chefe de Unidade de Apoio (código MP.FG-3), previstas no Anexo II da Lei nº 5.856, de 18 de agosto de 1994, em 3 (três) Funções Gratificadas de Pregoeiro (código MP.FG-3).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As funções gratificadas ora transformadas terão as atribuições e o valor estabelecidos nos Anexos I e II desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Função Gratificada de Pregoeiro (código MP.FG-3) deverá ser ocupada por servidor efetivo do Ministério Público do Estado do Pará que possua capacitação específica para exercer a função de pregoeiro e que efetivamente a desempenhe.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Será dispensado da Função Gratificada de Pregoeiro (código MP.FG-3) o servidor que deixar de desempenhar efetivamente as atribuições da função.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará, respeitado o limite total da despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 24 de junho de 2020.\nHELDER BARBALHO\nGovernador do Estado\nANEXO I\nATRIBUIÇÕES\nI - coordenar e julgar o processo administrativo licitatório, na modalidade pregão, na sua fase externa, forma presencial ou eletrônica, observando todos os requisitos legais necessários;\nII - conduzir o pregão eletrônico no sistema informatizado adotado pelo Ministério Público do Estado do Pará, auxiliado por equipe de apoio designada pela autoridade superior;\nIII - receber, instruir, examinar e decidir as impugnações e esclarecimentos apresentados por interessados, quanto aos termos do instrumento convocatório, recorrendo às equipes técnicas setoriais, quando necessário;\nIV - promover o credenciamento dos interessados;\nV - receber os envelopes das propostas de preços e da documentação de habilitação;\nVI - realizar a abertura dos envelopes das propostas de preços, o seu exame e a classificação dos proponentes;\nVII - conduzir os procedimentos relativos aos lances e à escolha da proposta ou do lance de menor preço;\nVIII - verificar a conformidade das propostas com os requisitos estabelecidos no instrumento convocatório;\nIX - dirigir a etapa de lances;\nX - verificar e julgar as condições de habilitação;\nXI - intentar a negociação dos preços, com vistas a sua redução;\nXII - receber, instruir, examinar e decidir os recursos, em qualquer fase do processo licitatório, encaminhando à autoridade competente quando mantiver sua decisão;\nXIII - indicar o vencedor do certame;\nXIV - adjudicar o objeto, quando não houver recurso;\nXV - conduzir os trabalhos da equipe de apoio;\nXVI - encaminhar o processo devidamente instruído à autoridade superior e propor a homologação;\nXVII - publicar o resultado e homologação da licitação na modalidade pregão e encaminhar o processo licitatório para o setor administrativo responsável pela elaboração da Ata de Registro de Preços, se houver, ou do contrato administrativo ou instrumento substitutivo;\nXVIII - executar agenda, divulgar sessões, elaborar atas, minutar ato de homologação e organizar os processos licitatórios, referentes à modalidade Pregão, na forma presencial ou eletrônica;\nXIX - em qualquer fase da licitação, promover diligência destinada a esclarecer ou a complementar a instrução do processo, na modalidade pregão, na sua forma presencia I ou eletrônica;\nXX - publicar respostas e decisões quanto a esclarecimentos, impugnações e recursos, e realizar as publicações no Diário Oficial, referentes à modalidade pregão, na forma presencial ou eletrônica.\nANEXO II\nQUADRO DE GRATIFICAÇÃO\nCÓDIGO\nDENOMINAÇÃO DA FUNÇÃO\nVALOR MP.FG-3\nFunção Gratificada de Pregoeiro\nR$ 2.346,76\nDOE Nº 34.263, DE 25/06/2020.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2020-06-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-133",
+   "short": "LC 133/2020",
+   "title": "Lei Complementar nº 133, de 2020 (Trata sobre a destinação da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) no Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei133_2020_72484.pdf",
+   "first_law": null,
+   "earlier_laws": [
+    "lc-2020-133"
+   ],
+   "versions": [
+    {
+     "from": "2022-03-30",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei133_2020_72484.pdf",
+     "sha256": "6f8f0fa9466a301757db4e2b254d134d31beaad3408dfe0dea223cda5e93448d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 133, DE 6 DE NOVEMBRO DE 2020.\nTrata sobre a destinação da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) no Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n\"Art. 1° Dos recursos da compensação financeira pela Exploração de Recursos Minerais (CFEM), destinada ao Estado do Pará, ficam reservados, preferencialmente, pelo menos 20% (vinte por cento) a serem aplicados em atividades relativas à diversificação econômica, ao desenvolvimento mineral sustentável e ao desenvolvimento científico e tecnológico, conforme prevê o inciso V do § 6° do art. 2° da Lei Federal n° 8.001, de 13 de março de 1990.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º REVOGADO\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A aplicação dos recursos de que trata esta Lei Complementar deverá estar em consonância com os planos plurianuais e os orçamentos anuais do Estado.\nParágrafo único. Os recursos de que tratam os incisos I e II do art. 2º ficarão sob a responsabilidade da Secretaria de Estado de Ciência, Tecnologia e Educação Profissional e Tecnológica (SECTET).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No desenvolvimento das ações e atividades visando o avanço econômico, científico e tecnológico, a SECTET poderá fazer destaque orçamentário a outros órgãos e unidades do Governo do Estado, de modo a garantir melhores resultados decorrentes da aplicação desta Lei Complementar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo Estadual autorizado a promover os ajustes orçamentários necessários à implementação desta Lei Complementar, na forma dos arts. 41 e 43 da Lei n° 4.320, de 17 de março de 1964, observando-se os limites orçamentários estabelecidos pela Lei Orçamentária Anual.\nArt. 5°-A O saldo financeiro decorrente dos recursos de que trata esta Lei Complementar e seus respectivos rendimentos de aplicação deverão ser restituídos integralmente ao caixa único do Tesouro Estadual, após a data limite para emissão de Nota de Empenho de Despesa.\n§ 1° Entende-se como data limite para emissão de empenho, aquela fixada em Decreto Estadual de Encerramento de Exercício e publicado, anualmente, em Diário Oficial.\n§ 2° Fica a Secretaria de Estado de Planejamento e Administração (SEPLAD), autorizada a utilizar os saldos disponíveis das dotações orçamentárias que trata esta Lei Complementar, para fins de abertura de créditos adicionais dos órgãos e entidades, ressalvadas as vedações a pagamentos de pessoal e serviços da dívida.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica revogada a Lei Complementar Estadual n° 18, de 2 de janeiro de 1994.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 6 de novembro de 2020.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.396, DE 06/11/2020.\n"
+      }
+     },
+     "note": "Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; Lei Complementar nº 133, de 2020 was altered on 2 date(s) its notes cite, the latest 2022-03-30."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2020-134",
+   "short": "LC 134/2020",
+   "title": "Lei Complementar nº 134, de 2020 (Altera a Lei Complementar nº 041, de 29 de agosto de 2002.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei134_2020_83348.pdf",
+   "first_law": "lc-2020-134",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-06",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei134_2020_83348.pdf",
+     "sha256": "d7cc6c8237d85f5d031e1e6fbb9c271f15c623714be8c5e179423d58d875fcec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 134, DE 6 DE NOVEMBRO DE 2020.\nAltera a Lei Complementar nº 041, de 29 de agosto de 2002.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 041, de 29 de agosto de 2002, passa a vigorar com as seguintes alterações:\n\"Art. 27. ......................................................................................... ......................................................................................................\n§ 5º O montante equivalente a 10% (dez por cento) dos valores arrecada- dos a título de honorários será destinado à Procuradoria-Geral do Estado para fins de reaparelhamento do Órgão e custeio de programa de qualificação profissional de seu quadro de pessoal.\n§ 6º Dos valores arrecadados a título de honorários serão destinados 10% (dez por cento) aos: ......................................................................................................\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 6 de novembro de 2020.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.396, DE 06/11/2020.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2020-11-06; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-135",
+   "short": "LC 135/2021",
+   "title": "Lei Complementar nº 135, de 2021",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei135_2021_36226.pdf",
+   "first_law": "lc-2021-135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-01-14",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei135_2021_36226.pdf",
+     "sha256": "e293743198051c0a5abc45851219280a836ff5c6d68757cf2f04bf0a97213ccc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 135, DE 13 DE JANEIRO DE 2021.\nAltera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus Membros.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARA estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 2º, 3º, 6º, 8º, 10, 11, 12, 13, 14, 17, 23-A, 25, 26, 28, 32, 33, 35, 37, 38, 39, 44, 45, 46, 47, 52, 56, 57, 69, 74 da Lei Complementar nº 054, de 7 de fevereiro de 2006, passam a vigorar com a seguinte redação:\n\"Art. 2º ................................................. ..............................................................\n§ 2º Presume-se verdadeira a alegação de vulnerabilidade declarada pelo assistido, nos termos da Resolução do Conselho Superior. ..............................................................\n§ 4º A gratuidade, a comprovação de vulnerabilidade, pode ser feita em petição, contestação, ou mediante declaração de hipossuficiência assinada pelo assistido, presumindo-se verdadeira, sob as penas da lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Defensoria Pública do Estado tem por chefe o Defensor Público Geral, nomeado pelo Governador do Estado, dentre membros estáveis da carreira, maiores de trinta e cinco anos, escolhidos em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório de todos os membros da carreira, para mandato de dois anos, permitida uma recondução. ..............................................................\n§ 2º Compete ao Conselho Superior, até 90 (noventa) dias antes da data prevista para o término do mandato do Defensor Público Geral do Estado, editar normas regulamentadoras do processo eleitoral, observadas as seguintes regras, dentre outras: ..............................................................\n§ 8º A eleição a que se refere o caput deste artigo será realizada, na Capital do Estado, na primeira quinzena do mês de janeiro do último ano do mandato do Defensor Público Geral; ..............................................................\n§ 11. O mandato do Defensor Público Geral terá como termo inicial o dia 1º de março dos anos ímpares, seguintes à eleição.\n§ 12. A partir da decisão de deferimento das inscrições pela comissão eleitoral, os defensores públicos considerados aptos a concorrerem ao cargo de Defensor Geral terão prioridade para concessão e gozo de férias e licenças-prêmio, com fruição até a data do pleito eleitoral, nos termos da Resolução do Conselho Superior.\n§ 13. É proibido o voto por procurador ou portador e por via postal.\n§ 14. É obrigatória a desincompatibilização dos candidatos, mediante afastamento, pelo menos 60 (sessenta) dias antes da data prevista para a realização da eleição, para os integrantes da carreira que ocupem cargos em comissão, bem como participar, de qualquer modo, de atos públicos de gestão, sob pena de inelegibilidade.\n§ 15. A regra disposta no parágrafo anterior não se aplica ao Defensor Público Geral candidato à reeleição.\"\n\"Art. 6º ................................................. ..............................................................\nIX - promover a mais ampla defesa dos direitos fundamentais dos necessitados, abrangendo seus direitos individuais, coletivos, sociais, econômicos, culturais e ambientais, sendo admissíveis todas as espécies de ações e posições processuais capazes de propiciar sua adequada e efetiva tutela, inclusive atuando como parte, representante e intervir em favor dos vulneráveis e na promoção dos direitos humanos; ..............................................................\nXVIII - (VETADO) ..............................................................\nXXI - intervir como guardiã constitucional dos vulneráveis nas causas individuais ou coletivas de qualquer natureza que impactem nos interesses da instituição por produzirem efeitos na esfera dos direitos dos vulneráveis e/ou na promoção dos direitos humanos, inclusive na formação de precedentes, nos termos da Legislação Federal e Constituição Federal;\nXXII - realizar a Defesa do Patrimônio Público e da Moralidade Administrativa, de forma a promover a tutela individual e coletiva dos vulneráveis, sempre que repercutir na promoção dos direitos humanos e for necessária a proteção dos necessitados, nos termos das Leis Federais e Constituição Federal, conforme Resolução do Conselho Superior:\nXXIII - (VETADO)\nXXIV - expedir recomendações, objetivando adoção de providências necessárias pelo destinatário, pessoa natural ou jurídica, pública ou privada, dentro das atribuições e âmbito de competência do órgão de execução:\nXXV - celebrar compromissos de ajustamento de conduta, observando o disposto na Legislação federal, e nos termos de resolução do Conselho Superior;\nXXVI - instaurar Procedimento Administrativo de Tutela Coletiva, de natureza extrajudicial, que verse sobre direitos individuais homogêneos, coletivos e difusos, podendo expedir notificações para colher depoimento ou esclarecimentos.\nXXVII - velar pela regular execução da pena, da medida de segurança, da prisão provisória e medida socioeducativa, oficiando, no processo executivo, nos incidentes da execução, e nos processos e procedimentos em geral para a promoção dos direitos humanos dos vulneráveis em todos os graus e instâncias, de forma individual e coletiva. ..............................................................\n§ 10. A Defensoria Pública deve ser oficiada pelo juízo quando este se deparar com diversas demandas individuais sobre a mesma questão de direito, a fim de que seja promovida a propositura da ação coletiva respectiva.\n§ 11. Nas ações em que figure em quaisquer dos polos processuais grande número de litigantes em situação de vulnerabilidade, a Defensoria Pública poderá requerer sua intervenção para acompanhar o feito.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º ..................................................\nX - firmar convênios, termos de cooperação técnica ou instrumentos equivalentes com entidades estatais, concessionárias ou permissionárias de serviço público e entidades privadas para fortalecer o desempenho das funções institucionais dos membros da carreira e serviços auxiliares; ..............................................................\nXXI - designar membro da Defensoria Pública do Estado para exercício de suas atribuições em órgão de atuação diverso do de sua lotação ou, em caráter excepcional, perante Juízos, Tribunais ou Ofícios diferentes dos estabelecidos para sua Defensoria de atuação; ..............................................................\nXXX - representar a Defensoria Pública do Estado nas sessões dos tribunais ou delegar a outro membro da carreira tal representação, podendo intervir nos julgamentos quando relacionadas aos interesses e funções institucionais e legais, nos termos do Regimento Interno do respectivo Tribunal;\nXXXI - requisitar força policial para assegurar a incolumidade física dos membros e servidores da Defensoria Pública, quando estes se encontrarem ameaçados em razão do desempenho de suas atribuições institucionais;\nXXXII - constituir Grupos de Atuação Especial (GAE), em caráter extraordinário e sem prejuízo das demais atribuições, compostos por membros e servidores da Defensoria Pública, respeitados os princípios do Defensor natural e da independência funcional;\nXXXIII - encaminhar ao Poder Legislativo os projetos de lei de iniciativa da Defensoria Pública;\nXXXIV - (VETADO) ..........................................................\n§ 3º A Defensoria Pública do Estado, enquanto Estado Defensor, por meio do Defensor Público Geral ou membro por ele designado, poderá peticionar em prol de seus interesses institucionais em qualquer juízo ou grau de jurisdição, como decorrência de suas atribuições constitucionais e legais.\"\n§ 4º As nomeações em cargos em comissão e funções gratificadas, no âmbito da Defensoria Pública, previstas nesta Lei serão realizadas de modo a observar, preferencialmente, a ocupação paritária de gênero e étnico-racial, e obrigatoriamente o percentual de 5% (cinco por cento) destinado às pessoas com deficiência, observados os demais requisitos legais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. ............................................ .........................................................\nII - como membros eleitos, dois integrantes da classe especial, dois integrantes da classe final, dois integrantes da classe intermediária e dois integrantes da classe inicial, todos estáveis e da carreira de Defensor Público, eleitos pelo voto direto e secreto de todos os membros da Carreira para mandato de dois anos, permitida uma reeleição. ..............................................................\n§ 2º As eleições serão realizadas em conformidade com Resolução baixada pelo Conselho Superior. ..............................................................\n§ 6º É proibido o voto por procurador ou portador e por via postal.\n§ 7º A eleição para o Conselho Superior da Defensoria Pública será realizada, na Capital do Estado, na primeira quinzena do mês de janeiro do último ano do mandato dos Conselheiros eleitos.\n§ 8º O mandato do Conselheiro eleito terá como termo inicial o dia 1° de março dos anos ímpares seguintes à eleição.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Ao Conselho Superior também compete exercer a normatização no âmbito da Defensoria Pública do Estado nas questões relativas a seus membros, serviços auxiliares e carreira, cabendo-lhe ainda: ..........................................................\nXIX - fixar o número de Defensorias Públicas em cada classe, criando-as, extinguindo- as e declarando-as vagas, dando-se prioridade às regiões com maiores índices de exclusão social e adensamento populacional, observando a disponibilidade orçamentária e financeira; ..............................................................\nXXI - fixar o número de vagas a serem providas por promoção e remoção, observando, entre outros aspectos, a dotação orçamentária da instituição e o equilíbrio entre as classes;\nXXII - fixar o quantitativo de cargos por classe na carreira, dando publicidade do ato; ..............................................................\nXXV - opinar sobre os anteprojetos de lei de iniciativa da Defensoria Pública;\nXXVI - aprovar as normas de transparência dos dados públicos, de acesso à informação e do planejamento estratégico institucional no âmbito da instituição;\nXXVII - opinar sobre os anteprojetos de Lei da Defensoria Pública do Estado que versem sobre o Plano Plurianual e suas revisões, Lei de Diretrizes Orçamentárias e Lei Orçamentária Anual;\nXXVIII - aprovar a outorga do \"Colar do Mérito Institucional da Defensoria Pública\" e da \"Medalha do Mérito Institucional da Defensoria Pública\", nos termos de Resolução do Conselho Superior;\nXXIX - expedir Enunciados, sem caráter normativo, aos órgãos da Defensoria Pública, para o desempenho de suas funções;\nXXX - fixar o valor de sua bolsa de estudos dos estagiários e dos residentes, mediante proposta do Defensor Público Geral;\nXXXI - estabelecer a política de acessibilidade às pessoas com deficiência no âmbito da Instituição para o assistido e para o corpo funcional, inclusive regulamentando condições especiais de trabalho aos seus membros e servidores, nos termos da legislação em vigor.\nXXXII - aprovar normas eleitorais para o Cargo de Defensor Público Geral e para o Conselho Superior, observando a forma de votação eletrônica e presencial ou exclusivamente eletrônica, nos termos da legislação em vigor. ..............................................................\n§ 4º Os membros do Conselho Superior da Defensoria Pública serão empossados pelo Defensor Público Geral em sessão solene e especialmente designada para esse fim, sendo considerado função relevante, a ser assentado nos registros funcionais.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A Corregedoria Geral é o órgão de controle, fiscalização e orientação da atividade funcional e da conduta dos membros e dos servidores da instituição, indicado pelo Conselho Superior em lista tríplice, dentre os integrantes da classe mais elevada da carreira e nomeado pelo Defensor Público Geral para um mandato de dois anos, permitida uma recondução.\n§ 1º O Corregedor Geral poderá ser destituído antes do término do mandato, por proposta do Defensor Público Geral, pelo voto de 2/3 dos membros do Conselho Superior, assegurada ampla defesa.\n§ 2º A eleição para o cargo de Corregedor Geral da Defensoria Pública será realizada na primeira quinzena do mês de março do último ano do mandato do Corregedor Geral.\n§ 3º O mandato do Corregedor Geral terá como termo inicial o dia 1° de abril dos anos impares, seguintes à eleição.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. ............................................. ..........................................................\nIX -apresentar ao Defensor Público Geral, até o final de janeiro, relatório com dados estatísticos sobre as atividades das Defensorias Públicas, relativas ao ano anterior; ..........................................................\nXVII - remeter aos demais órgãos da Administração Superior da Defensoria Pública as informações necessárias ao desempenho de suas atribuições;\nXVIIII - realizar correições e inspeções;\nXIX - fazer recomendações, sem caráter vinculativo, a órgão de execução;\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. .............................................\nParágrafo único. Os órgãos de atuação são constituídos de Defensorias Públicas de classe inicial (substitutos e titulares), de classe intermediária, de classe final e de Classe Especial, com atuação nas respectivas defensorias, nos termos de Resolução do Conselho Superior.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. ............................................. ..........................................................\nIII - tomar ciência pessoal das decisões e interpor recursos cabíveis para os Tribunais e demais instâncias superiores e promover a revisão criminal;\n"
+      },
+      "art-0023-a": {
+       "label": "Art. 23-A",
+       "kind": "article",
+       "text": "Art. 23-A .......................................... .........................................................\n§ 2º Compete ao Conselho Superior aprovar o Regimento Interno da Escola Superior da Defensoria Pública, que regulamentará suas atividades e seu funcionamento.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. A carreira de Defensor Público é constituída por cinco categorias, denominadas de Classe Inicial, formada por Defensores Públicos Substitutos e Titularizados, cargos iniciais da carreira; Defensor Público de Classe Intermediária; Defensor Público de Classe Final e de Classe Especial.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. ............................................. ..........................................................\n§ 3º O edital do concurso indicará, obrigatoriamente, o número de cargos vagos na classe inicial da carreira. ..........................................................\n§ 13. Nos concursos públicos e processos seletivos, serão asseguradas, no mínimo, cotas para pessoas com deficiência e étnico-raciais, nos termos da legislação em vigor e na forma estabelecida por Resolução do Conselho Superior da\nDefensoria Pública.\n§ 14. A resolução prevista no parágrafo anterior será editada no prazo de 12 (doze) meses, a contar da vigência da presente Lei.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. A nomeação para a categoria inicial da carreira de Defensor Público será feita pelo Defensor Público Geral do Estado, observada a ordem de classificação no concurso e o número de vagas existentes.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. .............................................\n§ 1º Não fará jus ao período de trânsito, devendo assumir incontinenti suas novas funções, apenas interrompidas as anteriores, o Defensor Público removido dentro da mesma Comarca.\n§ 2º Quando removido durante o gozo de férias e licença, o prazo para o Defensor Público entrar em exercício, contar-se-á de seu término, e quando no período de exercício em cargo comissionado no âmbito ou não da Instituição, o prazo será a contar da exoneração do referido cargo.\n§ 3º ...................................................\n§ 4º A Promoção não interrompe o tempo de exercício, que é contado do novo posicionamento na classe da carreira, a partir da data da publicação do ato concessivo.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. ............................................. ..........................................................\nI - licenças, nos termos legais e nos termos definidos em Resolução do Conselho Superior; ..........................................................\nIV - trânsito, quando removido;\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. A apuração do tempo de serviço na classe, como na carreira, será feita em dias, convertidos em anos, à razão de 365 (trezentos e sessenta e cinco) dias por ano.\n§ 1º O Defensor Público Geral, anualmente, no mês de janeiro, publicará a lista dos membros da Defensoria Pública com a respectiva antiguidade na classe e na carreira, nos termos desta Lei.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. As promoções na carreira de Defensor Público consistem no acesso imediato dos Defensores Públicos efetivos de uma classe para a outra da carreira, obedecendo aos critérios de antiguidade e merecimento, alternadamente, após 3 (três) anos de efetivo exercício na classe inicial e 2 (dois) anos de efetivo exercício nas demais classes, sendo a primeira por antiguidade, dispensado o interstício se não houver quem preencha tal requisito ou se quem o preencher recusar a promoção.\nI - a antiguidade será apurada na classe e determinada pelo tempo de efetivo exercício na mesma; .........................................................\nParágrafo único - O concurso de promoção realizar-se-á quando o número de vagas exceder a 15% (quinze por cento) do total dos cargos da respectiva classe, e em caso de percentual menor, quando aprovado pelo Conselho Superior, observando-se, em ambos os casos, a conveniência administrativa e financeira.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. .............................................\nI - requerer sua inscrição no prazo de 15 (quinze) dias, a contar da publicação da vaga no Diário Oficial, devendo constar do requerimento relatório demonstrativo de estar com o serviço em dia; ...........................................................\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. A promoção por antiguidade, quando houver vaga, cairá no mais antigo da classe, determinada a posição pelo tempo de efetivo exercício na mesma, aplicando-se ao caso, no que couberem, as exigências constantes do artigo anterior, relativamente à conduta funcional.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. A remoção é o ato pelo qual o Defensor Público se desloca de uma Defensoria Pública para outra, por ato do Defensor Público Geral.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. A remoção do Defensor Público dar-se-á entre todos os membros da carreira e poderá ser feita:\n§ 1º Findo o prazo fixado no inciso I deste artigo, havendo mais de um candidato à remoção a pedido, será removido o mais antigo na carreira, e havendo empate, sucessivamente, o mais antigo no serviço público do Estado, no serviço público em geral, o mais idoso e o mais bem classificado no concurso para ingresso na Defensoria Pública, nos termos de resolução do Conselho Superior. ..........................................................\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. ............................................. ..........................................................\n§ 2º A diferença entre as diversas classes da carreira será de 10% (dez por cento) calculado sobre o vencimento base da classe imediatamente inferior, a partir da classe inicial, cujo vencimento base será igual ao de Defensor Substituto.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. ............................................. ..........................................................\n§ 3º (VETADO)\n§ 4º (VETADO)\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. .............................................\n§ 1º A reversão far-se-á no mesmo cargo que ocupava em vaga preenchível por merecimento na classe ou cargo a que pertencia o aposentado. ..........................................................\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. ............................................. ..........................................................\nIV - requisitar, de qualquer autoridade pública e de seus agentes ou de entidade privada, inclusive prestadora de serviços públicos e serviços suplementares, processos, exames, certidões, perícia, vistorias, diligências, documentos, informações e quaisquer esclarecimentos necessários ao exercício de suas atribuições;\nX - deixar de patrocinar ação, quando for manifestamente incabível ou inconveniente aos interesses da parte sob seu patrocínio, comunicando o fato ao Defensor Público Geral, caso requisitado, com as razões da recusa, ou ao gestor imediato, quando provocado pela parte interessada; ..............................................................\nXIII - ter nos edifícios dos fóruns, tribunais, delegacias de polícia e presídios do Estado, salas privativas, condignas e permanentes para entrevista reservada com o vulnerável, das quais somente poderá ser removido com a prévia anuência do Defensor Público Geral; ..............................................................\nXVI - requisitar a colaboração das autoridades federais, estaduais e municipais para desempenho de suas atribuições;\nXVII - ter garantido o direito de sigilo funcional e a inviolabilidade do seu gabinete ou local de trabalho e dos seus arquivos, bem como de seus instrumentos de trabalho, de sua correspondência escrita, eletrônica e telefônica, desde que relativas ao exercício de suas funções defensoriais;\nXVIII - retirar-se do recinto onde se encontre aguardando pregão para ato judicial, após trinta minutos do horário designado e ao qual ainda não tenha iniciado o ato por razão injustificada, mediante comunicação protocolizada em juízo.\n§ 1º Quando, no curso de investigação policial, houver indício de prática de infração penal por membro da Defensoria Pública, a autoridade policial, civil ou militar, comunicará, imediatamente, o fato ao Defensor Público Geral, que designará membro da Defensoria Pública para acompanhar a apuração.\n§ 2º No exercício das funções institucionais, o Defensor Público é inviolável por seus atos e manifestações, nos limites da legislação em vigor.\n§ 3º O Defensor Público tem imunidade profissional no exercício de sua atividade, judicial ou extrajudicialmente, sem prejuízo das sanções disciplinares perante a Corregedoria Geral, por eventuais excessos que cometer, nos termos da legislação em vigor.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57. ............................................. ..........................................................\nVI - interpor os recursos cabíveis para qualquer instância ou Tribunal e promover revisão criminal, sempre que encontrar fundamentos na lei, jurisprudência ou prova dos autos; ..............................................................\nVIII - receber, analisar, avaliar e encaminhar consultas, denúncias ou sugestões apresentadas por entidades representativas da sociedade civil, no âmbito de suas funções.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. .............................................. ..........................................................\nIII - a sindicância será processada na Corregedoria Geral, por Comissão composta por até 3 (três) membros de classe igual ou superior a do sindicado, constituída pelo Corregedor Geral, devendo por ele ser presidida, quando a integrar, resguardados os impedimentos e a suspeição.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74. No caso de revelia, o Presidente da comissão processante solicitará ao Defensor Público Geral a designação de Defensor Público de classe igual ou superior a do processado para acompanhar o procedimento e promover a defesa do indiciado.\"\nArt. 2º O art. 5º-A passa a vigorar acrescido do inciso VI com a seguinte redação:\n\"Art. 5º-A.......................................... ..........................................................\nVI - ser intimado pessoalmente pelo juízo quando o ato processual depender de providência ou informação que somente pelo assistido possa ser realizado ou prestado, nos termos da legislação em vigor.\"\nArt. 3º (VETADO)\nArt. 4º (VETADO)\nArt. 5º (VETADO)\nArt. 6º (VETADO)\nArt. 7º Fica criado o art. 89-A com a seguinte redação:\n\"Art. 89-A. Os enquadramentos decorrentes da mudança para classes serão sistematizados por meio de Resolução do Conselho Superior a ser editada no prazo de 60 (sessenta) dias a contar da publicação desta Lei, respeitados os atos jurídicos perfeitos, a titularidade na respectiva defensoria e suas atribuições.\"\nArt. 8º Fica criado o art. 93-A com a seguinte redação:\n\"Art. 93-A. Fica instituído, em janeiro de cada ano, o dia da Abertura do Ano Defensorial, com a participação da imprensa, autoridades e a sociedade civil, a fim de serem divulgadas as ações, os números de atendimentos e as realizações do ano anterior, bem como as projeções para o ano que se inicia, e, se necessário, sugerir providências, legislativas e administrativas, adequadas ao aperfeiçoamento da Instituição.\nParágrafo único. A data específica em cada ano será definida em portaria do Defensor Público Geral, com antecedência mínima de 30 (trinta) dias, a qual será dada ampla divulgação.\"\nArt. 9º (VETADO)\nArt. 10. Os atuais Defensores Públicos passam a ser posicionados na carreira da seguinte forma:\nI - Defensores Substitutos: Defensoria Pública Classe Inicial Substitutos;\nII - Defensores de 1ª Entrância: Defensoria Pública Classe Inicial Titularizados;\nIII - Defensores de 2ª Entrância: Defensoria Pública Classe Intermediária;\nIV - Defensores Públicos de 3ª Entrância: Defensoria Pública de Classe Final;\nV - Defensores Públicos de Entrância Especial: Defensoria Pública de Classe Especial.\nArt. 11. O disposto nos §§ 7º e 11 do art. 3º, dos §§ 7º e 8º do art. 10 e dos §§ 2º e 3º do art. 12 desta Lei terão eficácia a partir do ano de 2027.\n§ 1º Excepcionalmente o mandato do Defensor Público Geral imediatamente anterior à data estipulada no caput deste artigo se dará entre 25 de junho de 2024 e 28 de fevereiro de 2027.\n§ 2º Os mandatos de Defensor Público Geral anteriores aos mencionados no § 1º deste artigo serão de 2 (dois) anos, com termo inicial no dia 25 de junho dos anos pares.\n§ 3º Excepcionalmente o mandato de membro do Conselheiro Superior da Defensoria Pública imediatamente anterior à data estipulada no caput deste artigo se dará entre 22 de maio de 2024 e 28 de fevereiro de 2027.\n§ 4º O mandato de membro do Conselho Superior da Defensoria Pública anterior ao mencionado no parágrafo anterior será de 2 (dois) anos, com termo inicial no dia 22 de maio dos anos pares.\n§ 5º Excepcionalmente o mandato de Corregedor Geral imediatamente anterior à data estipulada no caput deste artigo se dará entre 24 de setembro de 2024 e 31 de março de 2027.\n§ 6º O mandato de Corregedor Geral eleito anteriormente ao mencionado no parágrafo anterior será de 2 (dois) anos, com termo inicial no dia 24 de setembro dos anos pares.\nArt. 12. Ficam revogados o inciso XXIV do art. 11; os incisos I, II, III e IV do parágrafo único do art. 14 e o art. 19 da Lei Complementar nº 054, de 7 de fevereiro de 2006.\nArt. 13. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 13 de janeiro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.460, DE 14/01/2021.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-01-14; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-136",
+   "short": "LC 136/2021",
+   "title": "Lei Complementar nº 136, de 2021 (Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei136_2021_16731.pdf",
+   "first_law": "lc-2021-136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-17",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei136_2021_16731.pdf",
+     "sha256": "39ac7a5ef968e66d10c946727989c8716d74f0845175bb0eb522a64bb23cbc71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLEIA LEGISLATIVA - ASSESORIA TÉCNICA\nLEI COMPLEMENTAR Nº 136, DE 17 DE MARÇO DE 2021.\nAltera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º O art. 3° da Lei Complementar nº 131, de 16 de abril de 2020, passa a vigorar com a seguinte redação:\n\"Art.3º Os contratos temporários de pessoal com fim de vigência a partir de 16 de março de 2020 podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de dezembro de 2021, excetuando-se os celebrados nos termos do art. 2º desta Lei Complementar Estadual.\"\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos a contar de 1º de janeiro de 2021.\nPALÁCIO DO GOVERNO, 17 de março de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.522, DE 17/03/2021 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-03-17; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-137",
+   "short": "LC 137/2021",
+   "title": "Lei Complementar nº 137, de 2021",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei137_2021_45426.pdf",
+   "first_law": "lc-2021-137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-10-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei137_2021_45426.pdf",
+     "sha256": "e56789f2c0fc7e22b84ec48a47f152bd1eb55f68069f31ab3283328e9b1bbf91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ASSEMBLEIA LEGISLATIVA - ASSESORIA TÉCNICA\nLEI COMPLEMENTAR N° 137, DE 28 DE OUTUBRO DE 2021.\nAltera a Lei Complementar Estadual n° 111, de 28 de dezembro de 2016, que instituiu o Regime de Previdência Complementar no âmbito do Estado do Pará e deu outras providências.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar Estadual n° 111, de 28 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 1° ..................................................................\n§ 1° O Regime de Previdência Complementar de que trata o caput deste artigo, de caráter facultativo, aplica-se aos servidores e membros que fizerem a opção de que trata o § 16 do art. 40 da Constituição Federal e aos que ingressarem no serviço público estadual a partir do início de sua vigência, observado o disposto no art. 26-A desta Lei.\n§ 2° ...................................................................... ..............................................................................\nV - os Conselheiros do Tribunal de Contas do Estado e os titulares de cargo de provimento efetivo ou vitalício do Tribunal de Contas do Estado, e os membros e os titulares de cargo de provimento efetivo do Ministério Público de Contas do Estado do Pará;\nVI - os Conselheiros do Tribunal de Contas dos Municípios e os titulares de cargo de provimento efetivo ou vitalício do Tribunal de Contas dos Municípios, e os membros e os titulares de cargo de provimento efetivo do Ministério Público de Contas dos Municípios;\nVII - os membros e os titulares de cargo de provimento efetivo da Defensoria Pública; ................................................................................. .................................................................................\n§ 9° No Regime de Previdência Complementar, os militares não terão direito à contrapartida do patrocinador.\"\n\"Art. 26. ................................................................... ..................................................................................\n§ 2° Os patrocinadores arcarão com as suas contribuições somente quando a cessão, o afastamento ou a licença do cargo efetivo implicar ônus para o respectivo ente, suas autarquias e fundações.\n§ 3° Havendo cessão com ônus para o cessionário que seja órgão ou entidade da administração pública direta ou indireta de outros entes, inclusive suas empresas públicas e sociedades de economia mista, este deverá repassar ao Estado do Pará os valores devidos à entidade fechada de previdência complementar referente à contribuição ao plano de benefícios, nos mesmos níveis e condições que seriam devidas pelo patrocinador, na forma definida no regulamento do plano.\"\n\"Art. 26-A. Fica o Poder Executivo autorizado a oferecer e patrocinar planos de benefícios previdenciários por meio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar, instituída em conformidade com as disposições das Leis Complementares Federais n° 108 e n° 109, ambas de 29 de maio de 2001.\n§ 1° O Estado do Pará poderá optar por se utilizar de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar, de natureza pública ou privada, já existente ou por criar entidade específica, a qual fica autorizada a implementá-la, observada a viabilidade atuarial e econômico-financeira. ................................................................................\"\n\"Art. 33-B. É assegurado aos servidores e membros que tiverem ingressado no serviço público até a data anterior ao início da vigência do Regime de Previdência Complementar de que trata esta Lei e nele tenham permanecido sem perda do vínculo efetivo, desde que exerçam a opção prevista no § 16 do art. 40 da Constituição Federal, o direito a um benefício especial calculado com base nas contribuições recolhidas ao regime de previdência da União, dos Estados, do Distrito Federal ou dos Municípios de que trata o art. 40 da Constituição Federal, observada a sistemática estabelecida nos §§ 2° a 3° deste artigo e o direito à compensação financeira de que trata o § 9° do art. 201 da Constituição Federal, nos termos da lei.\n§ 1° O benefício especial de que trata o caput deste artigo será equivalente à diferença entre o valor do salário de contribuição ou subsídio do mês de opção e o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social, multiplicada pelo fator de conversão.\n§ 2° O fator de conversão de que trata o § 1° deste artigo, cujo resultado é limitado ao máximo de 1 (um), será calculado mediante a aplicação da seguinte fórmula: FC = Tc/Tt Onde: FC = fator de conversão; Tc = quantidade de contribuições mensais efetuadas para o regime próprio de previdência da União, dos Estados, do Distrito Federal e dos Municípios, efetivamente pagas pelo segurado até a data da opção; Tt = 455, quando segurado, se homem; Tt = 390, quando segurado, se mulher, ou professor de educação infantil e do ensino fundamental e médio, se homem; Tt = 325, quando segurado professor de educação infantil e do ensino fundamental e médio, se mulher.\n§ 4° O benefício especial será pago pela entidade competente pela gestão do regime próprio de previdência social do Estado do Pará com a utilização de recursos oriundos do Tesouro Estadual e dos demais órgãos com autonomia orçamentária e financeira, sendo devido a partir da concessão de aposentadoria, inclusive por incapacidade permanente para o trabalho, ou de pensão, devendo perdurar até a cessação do respectivo benefício pago pelo Regime Próprio de Previdência Social do Estado do Pará, inclusive com a gratificação natalina.\n§ 5° O valor do benefício especial calculado e definido no momento da migração será reajustado, anualmente, desde a data da migração até a cessação do benefício, conforme o índice utilizado para correção dos benefícios previdenciários do Regime Geral de Previdência Social. ........................................................................\n§ 8° O segurado que fizer a opção de que trata o caput deste artigo somente terá direito à contrapartida do patrocinador no Regime de Previdência Complementar se aderir ao plano de benefícios instituído pelo Estado do Pará. ............................................................................\n§ 10. O benefício especial possui natureza compensatória, sem incidência de contribuição previdenciária.\n§ 11. O benefício especial de que trata este artigo será devido aos dependentes do segurado, sendo pago enquanto perdurar o recebimento de pensão previdenciária pelo Regime Próprio de Previdência Social do Estado do Pará, observados os percentuais de eventual rateio da pensão.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de outubro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.753, DE 29/10/2021.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-10-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-138",
+   "short": "LC 138/2021",
+   "title": "Lei Complementar nº 138, de 2021 (Altera a Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei138_2021_24626.pdf",
+   "first_law": "lc-2021-138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-19",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei138_2021_24626.pdf",
+     "sha256": "41e57a11e272fe40aec4d5d45058275dce064eaeebe84bd75f74373e199db09b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 138, DE 18 DE NOVEMBRO DE 2021.\nAltera a Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Os §§ 4° e 5° do art. 124 e os §§ 4° e 5° do art. 138 da Lei Complementar n° 057, de 06 de julho de 2006, passam a vigorar com a seguinte redação:\n\"Art. 124 ......................................................................................... ......................................................................................................\n§ 4° Fica permitida a conversão em pecúnia das férias do exercício atual já adquiridas e não gozadas pelos membros em atividade, limitada a um período por ano, respeitada a disponibilidade orçamentário-financeira da Instituição e a ordem cronológica dos pedidos para fins de pagamento.\n§ 5° Fica permitida a conversão em pecúnia das férias dos exercícios anteriores, já adquiridas e não gozadas pelos membros em atividade, respeitada a disponibilidade orçamentário-financeira da Instituição e a ordem cronológica dos pedidos para fins de pagamento.\"\n\"Art. 138 ......................................................................................... ......................................................................................................\n§ 4° Fica permitida a conversão em pecúnia das licenças-prêmio adquiridas e não gozadas pelos membros em atividade, respeitada a disponibilidade orçamentário- financeira da Instituição e a ordem cronológica dos pedidos para fins de pagamento.\n§ 5° Somente poderão ser objeto de conversão em pecúnia as licenças-prêmio cujo período aquisitivo tenha sido totalmente laborada no Ministério Público do Estado do Pará.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Fica revogado o § 6° do art. 138 da Lei Complementar Estadual n° 057, de 2006.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 18 de novembro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.770, DE 19/11/2021.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-11-19; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-139",
+   "short": "LC 139/2021",
+   "title": "Lei Complementar nº 139, de 2021",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei139_2021_78568.pdf",
+   "first_law": "lc-2021-139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-03",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei139_2021_78568.pdf",
+     "sha256": "56000510ec414f2f896aaae3cbe01b800e9710fc065314cd688c9a1e682f9017",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N° 139, DE 1º DE DEZEMBRO DE 2021.\nAltera a Lei Complementar Estadual n° 41, de 29 de agosto de 2002, que altera a organização da Procuradoria-Geral do Estado do Pará, define sua competência e dispõe sobre a carreira dos Procuradores do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Complementar n° 41, de 29 de agosto de 2002, passa a vigorar com as seguintes alterações:\n\"Art. 3° ................................................... ................................................................\nII - .......................................................... ................................................................\nc) Secretarias das Procuradorias Especializadas, Secretarias de Diretorias, Secretarias de Coordenadorias, Secretarias dos Órgãos Colegiados e Secretaria da Escola Superior de Advocacia Pública do Estado do Pará; ...............................................................\nIII - ........................................................ ...............................................................\nn) Escola Superior de Advocacia Pública do Estado do Pará. ...............................................................\"\n\"CAPÍTULO III ................................................................ ................................................................\n"
+      },
+      "art-0015-a": {
+       "label": "Art. 15-A",
+       "kind": "article",
+       "text": "## Seção I-A Da Escola Superior de Advocacia Pública do Estado do Pará\nArt. 15-A. À Escola Superior de Advocacia Pública do Estado do Pará, órgão de assessoramento, informação, condução do ensino, pesquisa e extensão, dotado de autonomia técnico-pedagógica, subordinado ao Procurador-Geral do Estado, dirigido por um Diretor nomeado em comissão dentre integrantes da carreira de Procurador do Estado ou servidores do Órgão, compete:\nI - elaborar o seu Regimento Interno;\nII - promover a realização de cursos, seminários, congressos, simpósios, palestras, treinamentos e demais atividades que visem ao aprimoramento intelectual e profissional dos Procuradores do Estado;\nIII - promover treinamentos e capacitações em matérias e assuntos jurídicos, de interesse da Administração Pública;\nIV - desenvolver, coordenar, promover e executar atividades de ensino, pesquisa e extensão, inclusive a oferta de cursos de pós-graduação para público interno e/ou externo, com ou sem a concessão de bolsas, em especial relacionadas à formação acadêmica e à atuação profissional de Advogados Públicos e dos serviços e funções que conferem suporte relevante a essa atuação;\nV - elaborar a Revista da Procuradoria-Geral do Estado e outras publicações de interesse do Órgão;\nVI - propor ao Procurador-Geral a celebração de convênios com entidades que promovam atividades de interesse da Procuradoria-Geral do Estado;\nVII - elaborar estudos e pesquisas por solicitação dos órgãos da Procuradoria-Geral do Estado;\nVIII - manter divulgação atualizada, aos Procuradores do Estado, sobre matérias doutrinária, legislativa e jurisprudencial;\nIX - indexar e manter sob sua guarda os trabalhos jurídicos produzidos pelos Procuradores do Estado;\nX - efetuar o registro, classificação, catalogação e indexação do acervo da Biblioteca;\nXI - manter atualizadas as bases de informatização do acervo da Biblioteca, disponibilizando a consulta e pesquisa por meios eletrônicos;\nXII - editar, mensalmente, ementário de jurisprudência, de matéria de interesse do Estado;\nXIII - fornecer pesquisa de jurisprudência e doutrina, quando solicitado pelos Procuradores;\nXIV - realizar o Atendimento ao Cidadão, articulando-se com as demais Procuradorias; e\nXV - executar outras atribuições previstas em seu Regimento Interno.\n§ 1° As atividades aludidas no caput serão voltadas, precipuamente, para atender aos integrantes da carreira de Procurador do Estado, aos servidores de atividade-meio da Procuradoria-Geral do Estado, demais agentes públicos da Administração Direta e Indireta do Estado do Pará, advocacia pública dos Municípios, bem como comunidade acadêmica, visando à criação de conhecimento jurídico no âmbito da advocacia pública.\n§ 2° As atividades docentes da Escola Superior de Advocacia Pública do Estado do Pará serão exercidas por Procuradores do Estado e professores renomados na comunidade acadêmica, que atendam requisitos previstos em resolução específica do Conselho Superior da Procuradoria-Geral do Estado.\n"
+      },
+      "art-0015-b": {
+       "label": "Art. 15-B",
+       "kind": "article",
+       "text": "Art. 15-B. O Procurador do Estado ou professor sem vínculo com a Administração Pública será contratado diretamente para ministrar treinamentos, capacitações, cursos, aulas ou afins, na Escola Superior de Advocacia Pública do Estado do Pará, conforme exigências legais.\nParágrafo único. A remuneração por hora-aula deverá ser definida em regulamento, observados os parâmetros do mercado.\n"
+      },
+      "art-0015-c": {
+       "label": "Art. 15-C",
+       "kind": "article",
+       "text": "Art. 15-C. A Escola Superior da Advocacia Pública do Estado do Pará terá suas atividades pedagógicas coordenadas e geridas por um Comitê Acadêmico, ao qual compete:\nI - homologar o Regimento Interno, pela maioria absoluta de seus membros, por meio de Resolução específica;\nII - opinar sobre os assuntos acadêmicos e demais temas administrativos relevantes, de interesse da Escola Superior de Advocacia Pública do Estado do Pará;\nIII - propor ao Procurador-Geral a edição de atos normativos;\nIV - deliberar, em primeira instância, sobre requerimentos dos alunos e demandas afetas exclusivamente ao âmbito acadêmico;\nV - promover e apoiar a publicação de livros e revistas para a difusão do conhecimento jurídico afetos às suas finalidades institucionais; e\nVI - realizar outras atividades previstas em Regimento Interno.\n§ 1° O Regimento Interno, devidamente homologado, será considerado vigente a contar de sua publicação no Diário Oficial do Estado.\n§ 2° A Escola Superior de Advocacia Pública do Estado do Pará terá suas atividades secretariadas por um Chefe de Secretaria, nomeado em comissão, a quem compete organizar os atos, documentos e arquivos correlatos, auxiliando a chefia imediata na consecução das atividades e no atendimento ao público, conforme definido em Regimento Interno.\n"
+      },
+      "art-0015-d": {
+       "label": "Art. 15-D",
+       "kind": "article",
+       "text": "Art. 15-D. O Comitê Acadêmico é integrado pelos seguintes membros:\nI - Diretor da Escola Superior de Advocacia Pública do Estado do Pará, que o presidirá;\nII - 02 (dois) representantes dentre os membros do Conselho Superior da Procuradoria- Geral do Estado do Pará, sendo um escolhido pelo Procurador-Geral do Estado e outro pelo Conselho Superior;\nIII - 02 (dois) representantes do Corpo Docente, necessariamente Procuradores do Estado, escolhidos por votação segundo critérios e procedimentos definidos em Regimento Interno;\nIV - 01 (um) representante dentre os Procuradores do Estado, escolhido por meio de votação direta; e\nV - 01 (um) representante dentre os discentes, escolhido por meio de votação direta.\n§ 1° O mandato dos representantes indicados nos incisos I e II coincide com o seu exercício no cargo ou função.\n§ 2° O mandato dos representantes indicados nos incisos III a V é de 02 (dois) anos, permitidas reconduções sucessivas.\n§ 3° Terão assento facultado junto ao Comitê Acadêmico, sem direito a voto, o Procurador-Geral do Estado, o membro mais antigo de cada classe do Conselho Superior, o Corregedor-Geral e o Presidente da Associação dos Procuradores do Estado do Pará.\n§ 4° As sessões do Comitê Acadêmico serão públicas, abertas à audiência de todos os interessados, nos termos do Regimento Interno.\n"
+      },
+      "art-0015-e": {
+       "label": "Art. 15-E",
+       "kind": "article",
+       "text": "Art. 15-E. O Corpo Docente será composto por profissionais contratados na forma do art. 15-B, por meio de competente processo prévio de habilitação, e convocados de acordo com o calendário acadêmico vigente.\n§ 1° O processo de habilitação prévia será regulamentado por ato do Procurador-Geral, mediante proposição do Comitê Acadêmico.\n§ 2° Para os fins da habilitação, dentre outros requisitos, é necessário ter, preferencialmente, concluído pós-graduação nas áreas que impliquem diretamente os cursos e programas ofertados pela Escola Superior da Advocacia Pública do Estado do Pará.\n§ 3° A habilitação prévia não obriga a Escola Superior da Advocacia Pública do Estado do Pará à contratação.\n§ 4° O membro do Corpo Docente que também for servidor público ou militar estadual deverá auto declarar, no ato da contratação, a compatibilidade de horários ou a autorização superior específica, com o consequente compromisso expresso de compensação de horários.\n"
+      },
+      "art-0015-f": {
+       "label": "Art. 15-F",
+       "kind": "article",
+       "text": "Art. 15-F. As receitas oriundas das atividades acadêmicas desenvolvidas pela Escola Superior da Advocacia Pública do Estado do Pará serão recolhidas integralmente ao Fundo Especial que trata o art. 41-A desta Lei, devendo ser aplicadas preferencialmente em fins acadêmicos.\"\n\"Art. 17. As Procuradorias Especializadas, em número de 14 (quatorze), serão dirigidas por seus respectivos Procuradores-Chefes, nomeados em comissão dentre os Procuradores do Estado. .................................................................\"\n\"Art. 24. ..................................................\n§ 1° Em cada sede regional, serão lotados no mínimo 03 (três) Procuradores de classe inicial, observada a necessidade do serviço. ................................................................\n§ 3° Havendo necessidade do serviço, os Procuradores de classe inicial lotados na capital ou em outras sedes regionais, na forma do disposto no § 2° deste artigo, poderão ser lotados temporariamente nas sedes regionais ou na capital, respeitada a ordem de antiguidade. ................................................................\n§ 5° A lotação prevista no § 4° deste artigo poderá ser feita por meio de trabalho remoto, observada a possibilidade tecnológica e a compatibilidade das atribuições da unidade de lotação.\"\n\"Art. 39. O quantitativo de cargos, por classe, obedecerá ao seguinte:\nI - Procurador do Estado de Classe Inicial - 53 (cinquenta e três) Procuradores; ....................................................................\"\n\"Art. 41-A .................................................. ...................................................................\nIII - de despesa com contribuição obrigatória profissional dos Procuradores do Estado e dos servidores efetivos da área-meio da Procuradoria-Geral do Estado; ....................................................................\nVI - das atividades da Escola Superior da Advocacia Pública do Estado do Pará.\n§ 1° O Fundo de que trata o caput deste artigo será composto das verbas referidas no art. 15-F e no § 5° do art. 27 e desta Lei. ................................................................\"\n\"Art. 41-B. .............................................. ................................................................\n§ 3° A parcela prevista neste artigo possui caráter remuneratório, de modo que sobre ela incide contribuição previdenciária, na forma do disposto na Lei Complementar Estadual n° 39, de 09 de janeiro de 2002, e integra os proventos reajustados de acordo com o art. 7° da Emenda à Constituição Federal n° 41, de 19 de dezembro de 2003.\"\nArt. 2° Fica transformado o cargo comissionado de Coordenador do Centro de Estudos, padrão GEP-DAS-011.5, em Diretor da Escola Superior de Advocacia Pública do Estado do Pará, padrão GEP-DAS-011.5.\nArt. 3° Fica criado 01 (um) cargo de Procurador-Chefe, padrão GEP-DAS-011.5, 01 (um) cargo de Chefe de Secretaria, padrão GEP-DAS-011.3, 06 (seis) cargos de Assessor III, padrão GEP-DAS-011.3, e 02 (dois) cargos de Assessor V, padrão GEP- DAS-011.5, que integrarão o quadro de cargos comissionados da Procuradoria-Geral do Estado contido no Anexo II desta Lei, que substituirá o Anexo VI da Lei Complementar Estadual n° 41, de 2002.\nArt. 4° Ficam extintos 02 (dois) cargos efetivos de Procurador do Estado do Pará, cuja consolidação consta no Anexo I desta Lei, que substituirá o Anexo IV da Lei Complementar Estadual n° 41, de 2002.\nArt. 5° Revogam-se:\nI - a alínea \"b\" do inciso III do art. 3° da Lei Complementar Estadual n° 41, de 2002; e\nII - o art. 15 da Lei Complementar Estadual n° 41, de 2002.\nArt. 6° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1º de dezembro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nANEXO I\nQUADRO DE CARGOS EFETIVOS CRIADOS NA ESTRUTURA DA\nPROCURADORIA-GERAL DO ESTADO\nQUANTIDADE\nCARGO EFETIVO\n193\nPROCURADOR DO ESTADO\nANEXO II\nQUADRO DE CARGOS COMISSIONADOS DA PROCURADORIA-GERAL\nDO ESTADO\nCARGO\nCÓDIGO\nQUANTIDADE\nProcurador-Geral\n-\n01\nProcurador-Geral Adjunto\n-\n02\nCorregedor-Geral\nGEP-DAS-011.5\n01\nChefe de Gabinete\nGEP-DAS-011.5\n01\nProcurador Assessor\nGEP-DAS-011.5\n04\nProcurador-Chefe\nGEP-DAS-011.5\n14 Diretor da Escola Superior de Advocacia\nPública do Estado do Pará\nGEP-DAS-011.5\n01\nCoordenador da Câmara de Conciliação\nGEP-DAS-011.5\n01\nDiretor\nGEP-DAS-011.5\n02\nCoordenador\nGEP-DAS-011.4\n06\nChefe de Secretaria\nGEP-DAS-011.3\n17\nGerente\nGEP-DAS-011.3\n13\nAssessor I\nGEP-DAS-011.1\n05\nAssessor II\nGEP-DAS-011.2\n12\nAssessor III\nGEP-DAS-011.3\n18\nAssessor IV\nGEP-DAS-011.4\n12\nAssessor V\nGEP-DAS-011.5\n14\nAssessor VI\nGEP-DAS-011.6\n01 TOTAL\n125\nDOE Nº 34.784, DE 03.12.2021.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-12-03; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-140",
+   "short": "LC 140/2021",
+   "title": "Lei Complementar nº 140, de 2021 (Altera o art. 3° da Lei Complementar Estadual n° 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei140_2021_22884.pdf",
+   "first_law": "lc-2021-140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-16",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei140_2021_22884.pdf",
+     "sha256": "879437d79ca197a6033ae808066b1fc62cded3e668d941382a2d74a3e29564d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 140, DE 16 DE DEZEMBRO DE 2021.\nAltera o art. 3° da Lei Complementar Estadual n° 131, de 16 de abril de 2020.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O art. 3° da Lei Complementar n° 131, de 16 de abril de 2020, passa a vigorar com a seguinte redação:\n\"........................\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Os contratos temporários de pessoal com fim de vigência a partir de 31 de dezembro de 2021 podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de março de 2023, excetuando-se os celebrados nos termos do art. 2° desta Lei Complementar Estadual.\nParágrafo único. Os servidores temporários cujos contratos forem prorrogados na forma do caput do art. 3° desta Lei Complementar podem ser distratados antes do término da prorrogação de seus contratos para serem substituídos por servidores ocupantes de cargos efetivos, a critério da Administração Pública Estadual. ........................\"\nArt. 2° Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 16 de dezembro de 2021.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 34.800, DE 16/12/2021 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2021-12-16; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

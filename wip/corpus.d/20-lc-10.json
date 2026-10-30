@@ -1,0 +1,1021 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2022-154": {
+   "label": "Lei Complementar nº 154, de 2022",
+   "title": "Altera as Leis Complementares Estaduais nº 039, de 9 de janeiro de 2002, e nº 142, de 16 de dezembro de 2021.",
+   "kind": "law",
+   "enacted": "2022-07-01",
+   "published": "2022-07-01",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei154_2022_18763.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-155": {
+   "label": "Lei Complementar nº 155, de 2022",
+   "title": "Altera a Lei Complementar Estadual nº 061, de 24 de julho de 2007, que institui a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA).",
+   "kind": "law",
+   "enacted": "2022-08-29",
+   "published": "2022-08-31",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei155_2022_22194.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-156": {
+   "label": "Lei Complementar nº 156, de 2022",
+   "title": "Dispõe sobre a alteração da Lei Complementar nº 109, de 27 de dezembro de 2016.",
+   "kind": "law",
+   "enacted": "2022-11-22",
+   "published": "2022-11-22",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei156_2022_29452.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-157": {
+   "label": "Lei Complementar nº 157, de 2022",
+   "title": "Altera a Lei Complementar Estadual nº 041, de 29 de agosto de 2002.",
+   "kind": "law",
+   "enacted": "2022-12-05",
+   "published": "2022-12-06",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei157_2022_26227.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-158": {
+   "label": "Lei Complementar nº 158, de 2023",
+   "title": "Dispõe sobre as vantagens funcionais dos Defensores Públicos do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2023-01-25",
+   "published": "2023-03-10",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei158_2023_94914.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-159": {
+   "label": "Lei Complementar nº 159, de 2023",
+   "title": "Altera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).",
+   "kind": "law",
+   "enacted": "2023-02-27",
+   "published": "2023-02-27",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei159_2023_42389.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-160": {
+   "label": "Lei Complementar nº 160, de 2023",
+   "title": "Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2023-03-14",
+   "published": "2023-03-15",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei160_2023_59881.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-161": {
+   "label": "Lei Complementar nº 161, de 2023",
+   "title": "Cria a Fundação Rádio e Televisão Assembleia Legislativa do Pará (FRTPA).",
+   "kind": "law",
+   "enacted": "2023-03-27",
+   "published": "2023-03-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei161_2023_69671.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-162": {
+   "label": "Lei Complementar nº 162, de 2023",
+   "title": "Cria a Fundação Escola do Poder Legislativo do Estado do Pará (FELEPA), nos termos do art. 37, inciso XIX, da Constituição Federal, com redação dada pela Emenda Constitucional nº 19/1998, nos arts. 21, caput, e 91, inciso IX, da Constituição do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2023-03-27",
+   "published": "2023-03-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei162_2023_53191.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-164": {
+   "label": "Lei Complementar nº 164, de 2023",
+   "title": "Altera a Lei Complementar nº 027, de 19 de outubro de 1995, que Instituiu a Região Metropolitana de Belém.",
+   "kind": "law",
+   "enacted": "2023-04-05",
+   "published": "2023-04-06",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei164_2023_92548.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2022-154",
+   "short": "LC 154/2022",
+   "title": "Lei Complementar nº 154, de 2022 (Altera as Leis Complementares Estaduais nº 039, de 9 de janeiro de 2002, e nº 142, de 16 de dezembro de 2021.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei154_2022_18763.pdf",
+   "first_law": "lc-2022-154",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-01",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei154_2022_18763.pdf",
+     "sha256": "99a28346e85973d5dd30526a4a7f48c7987604a5e890ae4e6d32d80953226ece",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 154, DE 1º DE JULHO DE 2022.\nAltera as Leis Complementares Estaduais nº 039, de 9 de janeiro de 2002, e nº 142, de 16 de dezembro de 2021.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 039, de 9 de janeiro de 2002, passa a vigorar com a seguinte redação:\n\"Art. 42. .............................. .............................................\n§ 1º Na hipótese do inciso VII do caput deste artigo, o desconto incidente sobre o benefício previdenciário não poderá ser superior a 40% (quarenta por cento) da remuneração bruta do beneficiário, assim entendida aquela anterior aos descontos previstos nos incisos I a V do caput deste artigo. .............................................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar Estadual nº 142, de 16 de dezembro de 2021, passa a vigorar com a seguinte redação:\n\"Art. 120. .............................. ................................................\n§ 1º Na hipótese do inciso VI do caput deste artigo, o desconto incidente sobre o benefício de proteção social não poderá ser superior a 40% (quarenta por cento) do seu valor bruto, assim entendido aquele anterior aos descontos previstos nos incisos I a V do caput deste artigo. ................................................\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1o de julho de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.031, DE 01/07/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-07-01; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-155",
+   "short": "LC 155/2022",
+   "title": "Lei Complementar nº 155, de 2022 (Altera a Lei Complementar Estadual nº 061, de 24 de julho de 2007, que institui a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei155_2022_22194.pdf",
+   "first_law": "lc-2022-155",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-31",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei155_2022_22194.pdf",
+     "sha256": "2fa06afe75723a43cd42ff38049190b7feae82f78bc342393eae8f4cf054aa1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 155, DE 29 DE AGOSTO DE 2022.\nAltera a Lei Complementar Estadual nº 061, de 24 de julho de 2007, que institui a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual no 061, de 24 de julho de 2007, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica criada a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA), com personalidade jurídica de direito público, dotada de autonomia administrativa e financeira, com sede em Belém, capital do Estado do Pará, vinculada à Secretaria de Estado de Ciência, Tecnologia, Educação Superior, Profissional e Tecnológica (SECTET), tendo como finalidade promover atividades de fomento, apoio e incentivo à pesquisa científica e tecnológica no Estado do Pará, para viabilizar a absorção e transferência de tecnologias externas e a capacitação institucional dos setores público e privado. ..................................................................\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º ......................................................\nI - apoiar pesquisas e demais atividades científicas e tecnológicas inseridas nas áreas consideradas relevantes e prioritárias pelo órgão colegiado responsável pela edição de normas e definição das diretrizes para implantação da Política de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica no Estado; ..................................................................\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º ......................................................\nParágrafo único. O detalhamento das competências, a organização e o funcionamento das unidades administrativas da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA) serão estabelecidos em Estatuto, aprovado por decreto do Chefe do Poder Executivo. .................................................................\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Conselho Superior da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA), órgão de deliberação colegiada, será composto de 26 (vinte e seis) membros titulares e respectivos suplentes, constituído da seguinte forma:\nI - Diretor-Presidente da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA), que exercerá o cargo de Presidente do Conselho;\nII - Secretário de Estado de Ciência, Tecnologia, Educação Superior, Profissional e Tecnológica, que exercerá a função de Vice-Presidente do Conselho;\nIII - Presidente da Empresa de Tecnologia da Informação e Comunicação do Estado do Pará;\nIV - Secretário de Estado de Desenvolvimento Econômico, Mineração e Energia;\nV - Secretário de Estado de Desenvolvimento Agropecuário e da Pesca;\nVI - Secretário de Estado de Turismo;\nVII - Reitor da Universidade do Estado do Pará;\nVIII - Reitor da Universidade Federal do Pará;\nIX - Reitor da Universidade Federal Rural da Amazônia;\nX - Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Pará;\nXI - Reitor da Universidade Federal do Oeste do Pará;\nXII - Reitor da Universidade Federal do Sul e Sudeste do Pará;\nXIII - 1 (um) representante da Empresa Brasileira de Pesquisa Agropecuária;\nXIV - 1 (um) representante do Museu Paraense Emílio Goeldi;\nXV - 1 (um) representante do Instituto Evandro Chagas;\nXVI - 1 (um) representante de associação científica;\nXVII - 1 (um) representante de instituição privada de ensino e pesquisa;\nXVIII - 1 (um) representante de instituto ou centro de pesquisa privado;\nXIX - 1 (um) representante de Parque de Ciência e Tecnologia localizado no Estado do Pará;\nXX - 1 (um) representante da Federação das Indústrias do Pará;\nXXI - 1 (um) representante da Federação da Agricultura e Pecuária do Pará;\nXXII - 1 (um) representante da Federação do Comércio de Bens, Serviços e Turismo no Estado do Pará;\nXXIII - 1 (um) representante do Serviço de Apoio às Micro e Pequenas Empresas no Estado do Pará;\nXXIV - 1 (um) representante de entidade da iniciativa privada ligada ao financiamento e desenvolvimento de programas de pesquisas científicas ou tecnológicas;\nXXV - 1 (um) representante da Assembleia Legislativa do Estado do Pará; e\nXXVI - 1 (um) representante da Federação das Associações dos Municípios do Estado do Pará.\n§ 1º Cada instituição que compõe o Conselho Superior deverá indicar um membro titular e um suplente, no prazo de 30 (trinta) dias, a contar da data da solicitação. .................................................................\n§ 3º Os membros de que tratam os incisos XIII a XXVI do caput deste artigo, bem como todos os suplentes, serão designados pelo Chefe do Poder Executivo para mandato de 2 (dois) anos, permitidas até 3 (três) reconduções sucessivas.\n§ 4º O Conselho Superior reunir-se-á, ordinariamente, 2 (duas) vezes por ano e, extraordinariamente, sempre que convocado pelo seu Presidente ou por 2/3 (dois terços) de seus membros.\n§ 5º Ocorrendo a vacância da função de Conselheiro, sua designação e do respectivo suplente, pelo Chefe do Poder Executivo, deverá ocorrer no prazo de até 60 (sessenta) dias, sendo que, em qualquer hipótese, a nova nomeação será para complementação do respectivo mandato.\n§ 6º O Presidente do Conselho, a seu critério ou em decorrência de proposição aprovada pelo Plenário, poderá convidar para participar das reuniões do Conselho, autoridades, personalidades, profissionais ou cidadãos que possam colaborar com as finalidades do colegiado. .................................................................\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ao Conselho Superior da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA) compete: .................................................................\nII - definir anualmente as políticas, diretrizes e estratégias de atuação da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA), em consonância com a Política de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica, estabelecida pelo Conselho Estadual de Ciência, Tecnologia e Educação Profissional e Tecnológica;\nIII - deliberar sobre o plano de ação da Fundação Amazônia de Amparo aEstudos e Pesquisas (FAPESPA), assim como, sobre as eventuais modificações deste;\nIV - opinar sobre a proposta orçamentária destinada à Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA);\nV - avaliar a execução das atividades de fomento e pesquisas financiadas e executadas com recursos da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA);\nVI - orientar a política patrimonial e financeira da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA); e\nVII - deliberar sobre os casos omissos.\nParágrafo único. Em caso de urgência e emergência, inclusive para manutenção da ordem administrativa ou inexistência de quorum para funcionamento do Conselho, o Diretor-Presidente poderá decidir ad referendum, submetendo a decisão ao Conselho Superior na primeira reunião, superveniente ao ato, que vier ocorrer, sob pena de responsabilidade. .................................................................\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º ......................................................\n§ 1º Compete ao Diretor-Presidente:\nI - apresentar ao Conselho Superior o plano de ação e orçamento anuais da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA);\nII - administrar a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA), exercer a coordenação de suas atividades, bem como zelar pelo cumprimento de seus objetivos básicos;\nIII - firmar termos de concessão de auxílios, contratos, convênios, ajustes e outros instrumentos legais com instituições públicas ou privadas, relacionadas com os interesses da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA);\nIV - cumprir e fazer cumprir as normas estatutárias e deliberações do Conselho Superior, bem como a legislação pertinente às fundações de direito público e as determinações do poder público relativamente à fiscalização institucional;\nVI - representar a Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA) em juízo ou fora dele;\nVII - apreciar e aprovar a composição das Câmaras de Assessoramento Científico, proposta pelo Diretor Científico;\nVIII - apreciar e homologar os resultados dos processos analisados pelos consultores e aprovados pela Diretoria Científica;\nIX - aprovar a lista dos consultores ad hoc; e\nX - exercer as demais atribuições definidas no Estatuto.\n§ 2º O Diretor-Presidente será substituído em suas ausências e impedimentos pelo Diretor Científico ou, nas ausências e impedimentos desse último, por qualquer outro dentre os Diretores, a ser designado pelo Diretor-Presidente. ..............................................................\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º À Diretoria Científica compete planejar, captar recursos, selecionar programas, projetos e atividades, ligados à área de fomento e de apoio à Secretaria de Estado de Ciência, Tecnologia, Educação Superior, Profissional e Tecnológica (SECTET) na formulação de políticas e no desenvolvimento de atividades de suporte à expansão da oferta do ensino superior, a partir das diretrizes e políticas públicas definidas pelo Conselho Superior e de acordo com as finalidades institucionais desta Fundação, bem como coordenar as atividades das Câmaras de Assessoramento, e ainda substituir o Diretor-Presidente em suas ausências ou impedimentos. ..............................................................\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. ................................................\n§ 1º As Câmaras de Assessoramento Científico, organizadas por áreas de conhecimento, definidas pelo Diretor-Presidente, serão integradas por pesquisadores de notório saber, com título de Doutor, livremente escolhidos pelo Diretor-Presidente, presididas por um coordenador cujas competências serão definidas no estatuto da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA). ....................................................................\n§ 3º A composição das Câmaras de que trata este artigo será alterada a cada período de 2 (dois) anos, conforme dispuser o estatuto da Fundação Amazônia de Amparo a Estudos e Pesquisas (FAPESPA).\n§ 4º A função dos membros da Câmara de Assessoramento Científico é honorífica, sendo considerada de relevância pública. ...................................................................\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Nos termos previamente estabelecidos em instrumento de concessão de financiamentos e outros estímulos à pesquisa, ao desenvolvimento e à inovação, os bens gerados ou adquiridos no âmbito de projetos de estímulo à ciência, à tecnologia e à inovação serão incorporados, desde sua aquisição, ao patrimônio da entidade recebedora dos recursos.\n§ 1º Na hipótese de instrumento celebrado com pessoa física, os bens serão incorporados ao patrimônio da Instituição Científica, Tecnológica e de Inovação (ICT) à qual o pesquisador beneficiado estiver vinculado.\n§ 2º Quando adquiridos com a participação de fundação de apoio, a titularidade sobre os bens observará o disposto em contrato ou convênio entre a Instituição Científica, Tecnológica e de Inovação (ICT) e a fundação de apoio. ...................................................................\"\nArt. 2º Revoga-se o parágrafo único do art. 7º da Lei Complementar Estadual nº 061, de 2007.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 29 de agosto de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.098, DE 31/08/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-08-31; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-156",
+   "short": "LC 156/2022",
+   "title": "Lei Complementar nº 156, de 2022 (Dispõe sobre a alteração da Lei Complementar nº 109, de 27 de dezembro de 2016.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei156_2022_29452.pdf",
+   "first_law": "lc-2022-156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-22",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei156_2022_29452.pdf",
+     "sha256": "207d92e8657298e6f16dbe42a66132f4cb44873787282277f2fdc66be1ffad79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 156, DE 22 DE NOVEMBRO DE 2022.\nDispõe sobre a alteração da Lei Complementar nº 109, de 27 de dezembro de 2016.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam alterados os incisos I, II, IV, XIII, XV, XVII, XVIII, XXII e os §§ 2º e 3º, do art. 1º, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 1º (...)\nI - apreciar as contas anuais do Chefe do Poder Executivo Municipal e sobre elas emitir parecer prévio, a fim de instrumentalizar o julgamento pela Câmara Municipal, nos termos dos §§ 1º e 2º, do art. 31, da Constituição Federal c/c §§ 2º, 3º e 4º, do art. 71, da Constituição do Estado do Pará, para os fins da Lei Complementar nº 64/1990.\nII - julgar as contas do Chefe do Poder Legislativo Municipal;\n(...)\nIV - fiscalizar os atos de gestão da receita e da despesa pública, no que se refere aos aspectos contábil, financeiro, orçamentário, operacional e patrimonial, quanto à legitimidade,\nlegalidade,\neconomicidade,\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## eficácia,\n## eficiência,\n## efetividade\n## e razoabilidade;\n## (...)\n## XIII - aplicar ao responsável, em caso de ilegalidade das despesas ou irregularidade das contas, bem como na hipótese de despesa ilegítima ou antieconômica, as sanções previstas em lei;\n## (...)\n## XV - decidir sobre Denúncias e Representações de qualquer natureza, na forma prevista no Regimento Interno;\n## (...)\n## XVII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal efetivo na administração direta e indireta, inclusive as fundações mantidas pelo Poder Público Municipal, bem como as concessões de aposentadorias e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessivo;\n## XVIII - promover ações de fiscalização, na forma do Regimento Interno;\n## (...)\n## XXII - representar, junto ao Ministério Público Estadual, contra o Presidente da Câmara Municipal, que não proceder com o julgamento do parecer prévio, exarado pelo TCMPA, vinculado à prestação de contas do Chefe do Executivo Municipal, no prazo de 90 (noventa) dias, a contar da notificação da decisão, nos termos do § 2º, do art. 71, da Constituição do Estado do Pará;\n## (...)\n## § 2º A decisão do Tribunal, da qual resulte imputação de débito ou cominação de multa, constitui dívida líquida e certa, tendo eficácia de título executivo, nos termos do art. 71,\n## §3º da Constituição Federal.\n## § 3º Para o exercício de sua competência, o Tribunal receberá das unidades sujeitas à sua jurisdição as prestações de contas, por meio informatizado e/ou documental, na forma e prazo estabelecidos pelo Regimento Interno ou ato próprio.\nArt. 2º Fica revogado o inciso XIX, do art. 1º, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam acrescidos os incisos XXIII, XXIV, XXV, XXVI, XXVII, XXVIII, XXIX e XXX, bem como os §§4º, 5º, 6º, 7º, 8º e 9º, no art. 1º, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\nArt. 1º (...) (...)\nXXIII - estabelecer valor de alçada para instauração dos processos de controle externo;\nXXIV - emitir pronunciamento sobre o valor do dano a ser ressarcido em acordo de não persecução civil, proposto pelo Ministério Público competente a investigados ou demandados por atos de improbidade administrativa, submetido a sua apreciação nos termos do § 3º do art. 17-B da Lei nº 8.429, de 02 de junho de 1992;\nXXV - determinar a instauração de tomadas de contas especial nos casos previstos em lei;\nXXVI - expedir recomendações para a correção das deficiências identificadas nas ações de controle externo, quando verificadas oportunidades de melhoria, a fim de contribuir no aprimoramento da gestão dos recursos públicos;\nXXVII - expedir determinações para a correção das irregularidades verificadas nas ações de controle externo, fixando prazo para a adoção de providências concretas e imediatas, obrigando ao seu cumprimento, sob pena de aplicação das sanções cabíveis;\nXXVIII - realizar o monitoramento do cumprimento de suas deliberações, quando oportuno;\nXXIX - atuar de maneira pedagógica, colaborativa e/ou fiscalizatória, no fortalecimento da transparência pública dos poderes públicos sob sua jurisdição, adotando idêntico procedimento quanto à instituição e atuação dos respectivos controles internos municipais;\nXXX - realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados.\n(...)\n§ 4º No exercício de sua competência e observada a sua jurisdição, o Tribunal terá acesso irrestrito a todas as fontes de informações disponíveis em órgãos e entidades jurisdicionados, inclusive as armazenadas em meio eletrônico, bem como àquelas que tratem de receitas e despesas vinculadas às unidades gestoras municipais, armazenadas em órgãos públicos e/ou instituições financeiras.\n§ 5º O parecer prévio previsto nos termos do inciso I, deste artigo, que fixar a imputação de débito (alcance) e/ou multa, em desfavor do Prefeito Municipal, independentemente da decisão fixada pelo julgamento da Câmara Municipal, dada sua limitação, revestir- se-á, após o referido julgamento, na forma de título executivo extrajudicial, conforme imperativo do disposto no §3º, do art. 71, da CF/88.\n§ 6º O disposto no §5º, deste artigo, não elide a possibilidade de adoção de medidas judiciais e/ou administrativas, sob alçada do Ministério Público Estadual ou Federal, na persecução de fatos tipificáveis junto ao Código Penal Brasileiro e Lei de Improbidade Administrativa, praticados pelo Chefe do Executivo Municipal, a partir de comunicação emitida pelo Tribunal.\n§ 7º Sem prejuízo do disposto no inciso I e §5o, deste artigo, o TCMPA, em processos de Tomada de Contas Especial, Denúncia e/ou Representação de qualquer natureza, disciplinados em seu Regimento Interno, realizará a apuração dos atos de gestão irregulares, constatados ou reportados a qualquer tempo, emitindo acórdão de julgamento com a imputação de débito e com a aplicação de penalidades, exceto para fins do previsto no art. 1º, inciso I, alínea \"g\", da Lei Complementar nº 64/1990.\n§ 8º As legislações municipais e demais atos que disciplinem renúncia de receita com o beneficiamento de particulares, bem como os processos administrativos delas decorrentes, serão fiscalizados segundo regulamentação em ato próprio do Tribunal.\n§ 9º O Tribunal poderá regulamentar, por intermédio de ato próprio, o planejamento de instrução e julgamento dos processos de prestação de contas e de registro de atos de pessoal, previstos nos incisos III e XVII, deste artigo, respectivamente, a partir da fixação de matrizes de riscos e, ainda, com observância dos princípios da seletividade, tempestividade, acompanhamento e amostragem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam alterados os incisos II e III, do art. 2º, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 2º (...)\n(...)\nII - expedir, no âmbito de suas competências e jurisdição, resoluções e instruções normativas sobre matérias de suas atribuições e sobre organização dos processos que devam ser submetidos à sua apreciação, obrigando ao seu cumprimento àqueles que lhe estão jurisdicionados, sob pena de responsabilidade;\nIII - eleger, dentre os Conselheiros, o Presidente, o Vice-Presidente, o Corregedor e o Ouvidor, e dar-lhes posse.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam acrescidos os incisos III-A, X e XI, no art. 2º, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 2º. (...)\n(...)\nIII-A - homologar as indicações, dentre os Conselheiros, do Diretor Geral da Escola de Contas Públicas do Tribunal e do Presidente e Vice-Presidente da(s) Câmara(s ) de Julgamento, realizadas pelo Presidente, na forma regimental, e dar-lhes posse;\n(...)\nX - organizar e submeter ao Governador lista tríplice para provimento de cargo de Conselheiro, com relação às vagas a serem preenchidas por Conselheiro Substituto e Procurador do Ministério Público de Contas dos Municípios do Estado do Pará;\nXI - regulamentar, em ato próprio, o funcionamento do Tribunal em regime de plantão, durante o período de recesso anual.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ficam acrescidos os incisos XII e XIII, bem como os §§ 1º, 2º, 3º e 4º, no art. 5º, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 5º (...)\n(...)\nXII - Gabinetes dos Conselheiros Substitutos;\nXIII - Gabinete Militar.\n§ 1º São órgãos deliberativos, o Tribunal Pleno e a Câmara Especial, integrados pelos Conselheiros e Conselheiros Substitutos.\n§ 2º São órgãos de Administração Superior, a Presidência, a Vice-Presidência, a Corregedoria e a Ouvidoria.\n§ 3º Os órgãos de que trata este artigo, terão suas atribuições, competências e funcionamento disciplinados em ato próprio do Tribunal, respeitadas as disposições desta Lei Complementar.\n§ 4º É facultado ao Tribunal mediante ato interno aprovado pela maioria qualificada de seus Conselheiros, a alteração da estrutura organizacional, prevista neste artigo, desde que a mesma não comporte implementações de aumento de quadro de pessoal.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica revogado o parágrafo único, do art. 5º, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica acrescido o § 3º, no art. 11, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 11. (...)\n(...)\n§ 3º A substituição temporária do Presidente, Vice-Presidente e Corregedor, em suas ausências e impedimentos, por motivo de licença, férias ou outro afastamento legal, será disciplinada pelo Regimento Interno do Tribunal.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Ficam alterados o caput e o § 2º, do art. 12, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 12. O Tribunal Pleno, órgão máximo de deliberação, é constituído pelos Conselheiros e Conselheiros Substitutos, quando em substituição a Conselheiro, devidamente designado, ou regularmente convocado, pela Presidência, para composição de quorum.\n(...)\n§ 2º Para funcionamento e validade das sessões do Tribunal Pleno é indispensável a presença do Presidente ou do seu substituto, do representante do Ministério Público de Contas dos Municípios do Estado do Pará e de mais 02 (dois) Conselheiros titulares, sendo computado, para esse efeito, a presença de Conselheiro Substituto, em substituição de Conselheiro, devidamente designado ou regularmente convocado, pela Presidência para composição do quorum, ressalvadas as hipóteses de sessão especial e de quorum qualificado.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Ficam acrescidos os §§ 3º e 4º, no art. 12, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 12. (...)\n(...)\n§ 3º Atua, permanentemente, perante o Tribunal Pleno, um Conselheiro Substituto, sendo-lhe assegurado debater e discutir em todos os processos, votando, exclusivamente, quando convocado para a composição de quorum mínimo.\n§ 4º Os demais procedimentos relacionados ao Tribunal Pleno serão regulamentados pelo Regimento Interno do Tribunal.\"\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Ficam alterados os incisos I, II, III, IX e X, do art. 13, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 13. (...)\nI - emitir parecer prévio, sobre as contas do Chefe do Poder Executivo Municipal, a qual só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal que deva apreciá-lo;\nII - julgar as contas dos Presidentes das Câmaras Municipais e das demais unidades gestoras dos municípios;\nIII - deliberar quanto à realização de fiscalizações e decidir sobre os processos delas resultantes;\n(...)\nIX - eleger, dentre os Conselheiros, o Presidente, o Vice-Presidente, o Corregedor e o Ouvidor, para o período de dois anos, proibida a reeleição para o mesmo cargo, bem como atestar-lhes o exercício nos respectivos cargos;\nX - homologar a indicação do Diretor Geral da Escola de Contas Públicas e o Presidente e Vice-Presidente da(s) Câmara(s) de Julgamento, realizada pelo Presidente, na forma regimental, e dar-lhes posse.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Ficam alterados os incisos III, IV, V e VI, bem como o parágrafo único, do art. 15, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 15. (...)\n(...)\nIII - conceder aposentadoria, licença, férias e outros afastamentos aos Conselheiros e Conselheiros Substitutos, dependendo de inspeção médica, quando para tratamento de saúde, em prazo superior a trinta dias;\nIV - expedir atos de nomeação, exoneração, promoção, licença, férias, aposentadoria e outros relativos aos servidores do seu quadro de pessoal, bem como praticar os demais atos concernentes à administração de pessoal, observadas as normas prescritas para os servidores públicos em geral;\nV - movimentar, diretamente ou por delegação, submetida à aprovação do Pleno, as dotações e os créditos orçamentários próprios e praticar atos de administração financeira, orçamentária e patrimonial necessários ao funcionamento do Tribunal;\nVI - indicar o Diretor Geral da Escola de Contas Públicas, bem como o Presidente e Vice- Presidente da(s) Câmara(s) Especial(ais) de Julgamento, dentre os Conselheiros que não exerçam os cargos de Vice-Presidente, Corregedor e Ouvidor, submetendo a indicação à homologação do Tribunal Pleno, na primeira Sessão Plenária subsequente ao referido ato;\n(...)\nParágrafo único. O Presidente poderá, de ofício ou mediante deliberação plenária, delegar, total ou parcialmente, as competências atribuídas neste artigo, conforme regulamentação a ser fixada no Regimento Interno do Tribunal.\"\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Ficam acrescidos os incisos VIII, IX, X, XI, XII, XIII, XIV e XV, no art. 15, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 15. (...)\n(...)\nVIII - representar o Tribunal, perante os Poderes da União, dos Estados e Municípios e demais autoridades, e em suas relações externas;\nIX - encaminhar, ao Tribunal de Contas do Estado, para os fins constitucionais, a prestação de contas anual do Tribunal de Contas dos Municípios e o relatório de suas atividades;\nX - apresentar ao Tribunal Pleno, para conhecimento, as contas anuais e os relatórios de suas atividades, na primeira Sessão Plenária subsequente à remessa das contas ao Tribunal de Contas do Estado do Pará;\nXI - expedir carteira de identificação funcional aos Conselheiros, Conselheiros Substitutos e servidores, regulamentada em ato próprio do Tribunal;\nXII - solicitar a cedência de servidores públicos de outros órgãos ou Tribunais congêneres, para prestar serviços a este Tribunal, nos termos da lei;\nXIII - encaminhar ao Governador do Estado os nomes dos Conselheiros Substitutos e Procuradores de Contas, para o fim previsto no art. 119, § 1º, inciso I, da Constituição do Estado, observados os critérios de antiguidade e merecimento, regulamentados em ato próprio do Tribunal;\nXIV - constituir comissão especial para a realização de concurso público;\nXV - nomear banca examinadora para a realização de concurso público para provimento de cargos do Tribunal e homologar o seu resultado.\"\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Ficam alterados os incisos II e III, do art. 16, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 16. (...) (...)\nII - exercer juízo monocrático de admissibilidade de recurso ordinário, na forma regimental;\nIII - auxiliar o Presidente no exercício de suas funções sempre que solicitado, exercendo outras atribuições que resultem da deliberação do Tribunal Pleno.\"\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Ficam alterados os incisos I, II, III e V, do art. 17, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 17 (...)\nI - realizar, por iniciativa própria ou por solicitação do Presidente, correições e visitas de inspeção às unidades administrativas do Tribunal, nas atividades dos órgãos da Controladoria, dos Conselheiros e Conselheiros Substitutos, a serem estabelecidas por Ato Normativo do Tribunal, a fim de assegurar o seu regular funcionamento;\nII - representar, perante o Conselho de Ética, com vistas à instauração de sindicância e/ou processo administrativo disciplinar contra Conselheiro e/ou Conselheiro Substituto, apresentando relatório expositivo e fundamentado dos fatos, atos e tipificações infringidas para deliberação do Relator;\nIII - instaurar e relatar sindicância ou processo administrativo disciplinar contra servidor do Tribunal, objetivando a apuração de faltas disciplinares e funcionais, nos termos do Código de Ética dos Servidores do TCMPA;\n(...)\nV - decidir sobre pedido de parcelamento e/ou pagamento de multas fixadas, no julgamento de processos submetidos ao TCMPA, ainda que vencidas, as quais não tenham sido objeto de inscrição, junto à Dívida Ativa Estadual e/ou de Execução Judicial, dando quitação aos responsáveis, pelo(s) recolhimento(s) apurado(s).\"\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Fica revogado o parágrafo único, do art. 17, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Ficam acrescidos os §§1º, 2º e 3º, no art. 17, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 17. (...)\n(...)\n§ 1º Nas sindicâncias e processos administrativos disciplinares contra Conselheiros e Conselheiros Substitutos do Tribunal de Contas, aplicam-se subsidiariamente as disposições referentes ao processo disciplinar de magistrados, contidas na Lei Orgânica da Magistratura Nacional (LOMAN), respeitadas, quando for o caso, as normas contidas em legislação específica.\n§ 2º Nas sindicâncias e processos administrativos disciplinares contra servidores do Tribunal de Contas, aplicam-se as disposições referentes aos servidores públicos civis do Estado do Pará, respeitadas, quando for o caso, as normas contidas em legislação específica.\n§ 3º A regulamentação do parcelamento, prevista nesta Lei Complementar, será disciplinada no Regimento Interno ou instrumento normativo próprio, aprovado pelo Tribunal.\"\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Fica alterado o §1º, do art. 19, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 19. (...)\n(...)\n§ 1º Quando em substituição a Conselheiro, o Conselheiro Substituto terá as mesmas garantias, impedimentos, vencimentos e vantagens do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Direito de última Entrância.\"\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Fica alterado o caput, do art. 21, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 21. A Ouvidoria é o órgão da administração superior encarregado de estabelecer um canal de comunicação entre o Tribunal de Contas e a sociedade, com as seguintes atribuições, para além de outras previstas regimentalmente:\"\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Ficam acrescidos os incisos I, II, III, IV, V e VI, no art. 21, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 21. (...)\nI - contribuir para melhoria da gestão do Tribunal e dos órgãos e entidades sob sua jurisdição;\nII - atuar na defesa da legalidade, legitimidade, economicidade, moralidade, impessoalidade, publicidade, eficiência dos atos administrativos praticados por autoridades, servidores e administradores públicos, bem como dos demais princípios constitucionais aplicáveis à Administração Pública;\nIII - promover a aproximação e participação da sociedade civil no exercício da atividade de controle da Administração Pública, por meio do Controle Social;\nIV - desenvolver mecanismos de divulgação à sociedade, quanto à missão da Ouvidoria, seus serviços e formas de acesso;\nV - receber as manifestações advindas de órgãos, cidadãos ou entidades, registrando-as em banco de dados informatizado próprio e tomando as providências que o caso exigir;\nVI - propor a adoção de melhorias técnicas e procedimentais, com o objetivo de aprimorar os serviços oferecidos pelo Tribunal e contribuir para a melhoria da gestão pública municipal.\"\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Fica alterado o caput, do art. 25, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 25. A Escola de Contas é o órgão da administração superior, destinada, precipuamente, à promoção da capacitação e desenvolvimento profissional dos membros e servidores públicos estaduais e dos servidores municipais, sob jurisdição desta Corte de Contas, para além de terceiros, integrantes do controle social, através de programas de formação, aperfeiçoamento e especialização.\"\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Fica alterado o inciso I, do art. 29, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 29. (...)\nI - admissão de pessoal efetivo, por órgão ou entidade das administrações direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público Municipal, excetuadas as nomeações para cargo de provimento em comissão.\"\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Fica acrescido o parágrafo único, no art. 29, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 29. (...)\nParágrafo único. Os atos de admissão de pessoal comissionado ou temporário serão objeto de fiscalização pelo Tribunal, mediante regulamentação em seu Regimento Interno e/ou ato próprio, destinado à aferição de constitucionalidade e legalidade dos mesmos.\"\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O Título III, da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## \"TÍTULO III\n## DA FISCALIZAÇÃO, DA PRESTAÇÃO E TOMADA DE CONTAS ESPECIAL\"\nArt. 25. Ficam alterados o inciso II e a alínea \"a\", do inciso III, do art. 32, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 32. (...)\n(...)\nII - realização de fiscalizações de natureza contábil, financeira, orçamentária, operacional e patrimonial;\nIII - (...)\na) licitações, contratos, convênios ou outros instrumentos congêneres;\"\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Fica acrescida a alínea \"d\", no inciso III, do art. 32, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 32. (...)\nIII - (...)\nd) atos de admissão de pessoal em geral.\"\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Fica alterado o inciso II, do art. 34, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 34. (...)\n(...)\nII - converterá o processo em tomada de contas especial, se configurada a ocorrência de desfalque, desvio de bens ou outra irregularidade de que resulte dano ao Erário;\"\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O Capítulo II e sua Seção I, vinculados ao Título III da Lei Complementar nº 109, de 27 de dezembro de 2016, passam a vigorar com as seguintes redações:\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## \"CAPÍTULO II\n## DA PRESTAÇÃO E TOMADA DE CONTAS ESPECIAL\n## Sessão I\n## Das Contas Anuais dos Chefes do Poder Executivo Municipal\"\nArt. 29. O art. 35, da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 35. Ao Tribunal de Contas dos Municípios dos Estado do Pará compete, na forma estabelecida em seu Regimento Interno, apreciar as contas anualmente prestadas pelos Chefes do Poder Executivo Municipal, mediante parecer prévio a ser elaborado em até 365 (trezentos e sessenta e cinco) dias, a contar de seu recebimento.\nParágrafo único. O termo inicial do prazo previsto no caput deste artigo corresponde ao primeiro dia útil subsequente à remessa do Balanço Geral do exercício financeiro.\"\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Fica revogado o art. 36, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Ficam alterados os incisos I e III do art. 37, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 37. (...)\nI - favorável à aprovação das contas, quando constatadas a execução de atos de governo e gestão, se aplicável, em conformidade com as normas constitucionais e legais pertinentes e que, de qualquer forma, não ofendam os princípios constitucionais, as normas legais, a moral e a ética na Administração Pública;\n(...)\nIII - contrário à aprovação das contas, quando constatadas a execução de atos de governo e gestão, se aplicável, em desconformidade com as normas constitucionais e legais pertinentes e que, de qualquer forma, ofendam os princípios constitucionais, as normas legais, a moral e a ética na Administração Pública.\"\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. A Seção III, do Capítulo II, vinculados ao Título III da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Seção III Da Tomada de Contas Especial\"\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. Fica alterado o caput do art. 40, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 40. Diante da omissão do dever de prestar contas, da não comprovação da aplicação dos recursos repassados pelo Município, da ocorrência de alcance ou desvio de dinheiro, bens ou valores públicos, ou ainda da prática de qualquer ato ilegal, ilegítimo ou antieconômico de que resulte dano ao Erário, a autoridade competente, sob pena de responsabilidade solidária, adotará providências com vistas à instauração de tomada de contas especial para apuração dos fatos, identifìcação dos responsáveis e quantifìcação do dano.\"\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Fica revogado o § 4º, do art. 40, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. O caput do art. 41, da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 41. 0s documentos que deverão integrar a prestação de contas e a tomada de contas especial serão estabelecidos em ato próprio do Tribunal de Contas.\"\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. A Seção IV, do Capítulo II, vinculados ao Título III da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Seção IV Da Decisão em Processo de Prestação ou Tomada de Contas Especial\"\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. O caput do art. 44, da Lei Complementar nº 109, de 27 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 44. A decisão em processo de prestação ou tomada de contas especial, pode ser preliminar, defìnitiva ou terminativa.\"\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Ficam acrescidos os incisos I, II e III, bem como o parágrafo único, no art. 44, da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações: \"Art. 44. (...)\nI - preliminar é a decisão pela qual o Relator ou o Tribunal decide questão incidental, antes de se pronunciar quanto ao mérito;\nII - definitiva é a decisão pela qual o Tribunal examina o mérito;\nIII - terminativa é a decisão pela qual o Tribunal ordena o trancamento das contas que forem consideradas iliquidáveis ou determina o seu arquivamento pela ausência de pressupostos de constituição e de desenvolvimento válido e regular do processo ou por racionalização administrativa e economia processual;\nParágrafo único. Aplica-se, no que couber, aos demais processos disciplinados de controle externo do Tribunal as formas de decisão previstas nos incisos I a III, deste artigo.\"\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. Ficam revogados os §§ 1º, 2º e 3º, do art. 44, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Ficam alterados a alínea \"a\", do inciso III; o inciso IV e o § 2º, do art. 45, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 45. (...)\nIII - (...)\na) omissão no dever de prestar contas, observados os prazos e formas estabelecidos nesta Lei Complementar, pelo Regimento Interno ou Ato próprio, salvo em casos fortuitos ou de força maior, devidamente justificado e comprovado;\nIV - iliquidáveis, quando materialmente impossível o julgamento ou apreciação do mérito, comprovadas quaisquer das seguintes ocorrências:\n(...)\n§ 2º Dentro do prazo de 05 (cinco) anos, contados da publicação da decisão terminativa, o Tribunal poderá, à vista de novos elementos que considere suficientes, autorizar o desarquivamento do processo e determinar que se ultime a respectiva prestação ou tomada de contas especial.\"\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Ficam acrescidas as alíneas \"c\" e \"d\", ao inciso IV e os §§5º, 6º e 7º, do art. 45 da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 45. (...)\nIV - (...)\nc) após o decurso de 10 (dez) anos, a contar do primeiro dia útil subsequente à apresentação da prestação de contas, sem que o responsável tenha sido notificado ou citado, pelo Tribunal de Contas, para apresentação de defesa;\nd) após o decurso de 10 (dez) anos, a contar do primeiro dia útil subsequente ao término do prazo para apresentação da prestação de contas, quando esta não foi encaminhada, sem que o responsável tenha sido citado pelo Tribunal de Contas, para regularização da omissão ou sofrido instauração de tomada de contas especial.\n(...)\n§ 5º Nas hipóteses de imputação de débito em virtude de dano ao erário, a responsabilidade será pessoal, podendo ser declarada a responsabilidade solidária do terceiro que, como contratante ou parte interessada na prática do mesmo ato, de qualquer modo haja concorrido para o cometimento do dano apurado, garantido o direito de ampla defesa e contraditório.\n§ 6º O responsável cuja defesa for rejeitada pelo Tribunal será cientificado para, em novo e improrrogável prazo estabelecido no Regimento Interno, recolher a importância devida.\n§ 7º Reconhecida pelo Tribunal a boa-fé, a liquidação tempestiva do débito atualizado monetariamente sanará o processo, se não houver sido observada outra irregularidade nas contas.\"\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Fica alterada a alínea \"a\", do inciso I do art. 49, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 49. (...)\nI - (...)\na) Julgamento de prestação de contas ou tomada de contas especial;\"\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Fica alterado o inciso II, do art. 57, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 57. (...)\n(...)\nII - alertar formalmente a autoridade administrativa competente, para que instaure procedimento de Tomada de Contas Especial, sempre que tiver conhecimento de qualquer ocorrência de irregularidade ou ilegalidade;\"\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. Fica acrescido o inciso VII, no § 1º, do art. 63 da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 63. (...)\n(...)\nVII - titulares das unidades técnicas de Controle Externo do Tribunal.\"\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. Fica alterado o caput do art. 64, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 64. Na instrução dos processos sob a jurisdição do Tribunal, quando constatadas irregularidades que possam lhes comprometer o mérito, o responsável ou interessado será citado para apresentar defesa ou defesa prévia, conforme disciplina fixada regimentalmente.\"\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. Fica revogado o parágrafo único, do art. 64, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. Ficam acrescidos os §§ 1º, 2º, 3º e 4º, ao art. 64 da Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 64. (...)\n§ 1º A citação terá prazo de resposta de 30 (trinta) dias, podendo ser prorrogado por igual período, por decisão do Conselheiro-Relator, mediante solicitação do responsável, devidamente justificada.\n§ 2º A notificação terá prazo de resposta de 10 (dez) dias, se outro não for fixado pelo Relator do processo, podendo ser prorrogado por igual período, por decisão do Conselheiro-Relator, mediante solicitação do responsável, devidamente justificada.\n§ 3º Considera-se citação o chamamento inicial do responsável e/ou interessado para o exercício do contraditório e da ampla defesa.\n§ 4º Considera-se notificação a comunicação à parte interessada dos demais atos e termos do processo.\"\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. Ficam alterados o caput e parágrafo único do art. 65, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 65. Na instrução dos processos de prestação de contas, quando constatadas irregularidades que não comprometam o mérito, o Tribunal, através do Relator, poderá designar audiência, para comparecimento do responsável ou interessado, para proceder com as correções necessárias.\nParágrafo único. O não comparecimento, sem justificativa, do responsável ou interessado, na data e prazo designados pelo Conselheiro-Relator, que resulte em obstáculo ao exercício do controle externo do Tribunal, importará na aplicação de sanção pecuniária, sem prejuízo de outras medidas, na forma desta Lei e do Regimento Interno.\"\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. Fica revogado o art. 66, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. Ficam alterados o caput e os incisos I, II, III e IV do art. 67, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passam a vigorar com as seguintes redações:\n\"Art. 67. As comunicações processuais, junto aos responsáveis e/ou interessados, para exercício do contraditório e da ampla defesa, observarão as regras prescritas no Regimento Interno ou ato próprio do Tribunal, far-se-ão:\nI - por meio eletrônico;\nII - diretamente ao interessado ou responsável;\nIII - pelo correio, com aviso de recebimento;\nIV - por edital, publicado no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará.\"\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. Ficam revogados os §§ 1º, 2º, 3º e 4º, do art. 67, da Lei Complementar nº 109, de 27 de dezembro de 2016.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. Fica acrescido parágrafo único, no art. 67, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 67. (...)\nParágrafo único. O responsável que não atender à comunicação determinada pelo Relator ou pelo Tribunal será considerado revel.\"\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. Ficam acrescidos os arts. 67-A, 67-B e 67-C, na Lei Complementar nº 109, de 27 de dezembro de 2016, com as seguintes redações:\n\"Art. 67-A. As citações e notificações consideram-se efetivadas com a:\nI - assinatura do citado, notificado ou de seu procurador, devidamente autorizado, em termo próprio lavrado pelo Gabinete do Relator ou Controladoria e juntado aos autos, quando do seu comparecimento espontâneo ou, ainda, quando realizada por ocasião de inspeção, visita técnica ou outra ocorrência que importe na presença de servidor, deste Tribunal, no respectivo município;\nII - da juntada aos autos do aviso de recebimento, quando a citação ou notificação for realizada via correios;\nIII - confirmação de recebimento do comunicado eletrônico, ou da ciência tácita, decorrido o prazo de 10 (dez) dias, sem a devida confirmação de recebimento no sistema, observadas as normas de certificação digital;\nIV - nos casos de citação, com a publicação 03 (três) vezes no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará, no período de 10 (dez) dias, quando o responsável se encontre em local ignorado, incerto, inacessível ou não tenha assinado o termo de adesão para recebimento de comunicações eletrônicas;\nV - nos casos de notificação, com a publicação una no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará, quando o responsável se encontre em local ignorado, incerto ou inacessível, caso não haja expressa determinação de sua publicação por 03 (três) vezes, a critério do Relator, indicada na primeira publicação.\n§ 1º Presumem-se válidas as citações e notificações dirigidas ao endereço declinado nas manifestações das partes e interessados e na ausência destas, àquelas dirigidas ao endereço do órgão municipal vinculado, cumprindo-lhes, em ambas as hipóteses, atualizar o respectivo endereço, sempre que houver modificação temporária ou definitiva.\n§ 2º Declarada de ofício, pelo Relator, a nulidade dos atos previstos neste artigo, a citação ou notificação serão novamente realizadas, atendendo as regras previstas no Regimento Interno do Tribunal.\n§ 3º Nos casos de nulidade arguida pelo responsável, interessado ou seu procurador, a publicação da decisão, que anular os atos processuais servirá como citação.\n§ 4º Nos casos em que houve solicitação de prorrogação de prazo para apresentação de defesa, antes da comprovação de efetivação da citação, considerar-se-á como efetivada a citação na data de protocolo do pedido de prorrogação.\n§ 5º Quando não realizadas por meio físico ou eletrônico, consideram-se feitas as notificações pela publicação do ato no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará.\n§ 6º Os jurisdicionados com processos em tramitação no Tribunal deverão informar, obrigatoriamente, os respectivos endereços, físico (residencial e profissional) e eletrônico (e-mail), pelos quais pretendem ser citados e/ou notificados pelo Tribunal, conforme regramento próprio.\n§ 7º Caberá ao gestor que possuir prestação de contas física ou eletrônica em tramitação neste Tribunal, a atualização anual de seu endereço, ou sempre que mudar de residência e/ou domicílio, sob pena de multa, na forma desta Lei.\n§ 8º Em caso de omissão na atualização de endereçamento, previsto nos §§6º e 7º, com a devolução do AR ou na ausência de endereço para citação e/ou notificação postal, proceder-se-á notificação por meio de edital.\n§ 9º Os chefes dos Poderes Executivo e Legislativo e demais ordenadores de despesas, em exercício, deverão, obrigatoriamente, informar nos sistemas informatizados do Tribunal, no prazo máximo de até 15 (quinze) dias, a contar da publicação do ato de nomeação, toda e qualquer alteração na titularidade das unidades gestores vinculadas aos Poderes Públicos Municipais.\n"
+      },
+      "art-0067-b": {
+       "label": "Art. 67-B",
+       "kind": "article",
+       "text": "Art. 67-B. Após a citação da parte e interessados, as demais comunicações processuais serão realizadas, exclusivamente:\nI - por meio eletrônico à parte ou ao seu procurador, se houver, e desde que regularmente credenciado;\nII - por publicação no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará, dos despachos e decisões do Relator ou dos órgãos colegiados;\nIII - por publicação no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará, da pauta de julgamento dos processos de controle externo, enumerados neste Regimento Interno.\nParágrafo único. A critério do Relator ou do Tribunal Pleno, outros meios de comunicações processuais eletrônicas poderão ser adotados de maneira complementar e/ou subsidiária, mediante adesão do jurisdicionado, a partir de regulamentação em ato próprio.\n"
+      },
+      "art-0067-c": {
+       "label": "Art. 67-C",
+       "kind": "article",
+       "text": "Art. 67-C. Caracterizada a revelia, as demais comunicações processuais do revel se darão mediante publicação no Diário Oficial Eletrônico do Tribunal de Contas dos Municípios do Estado do Pará, inclusive quanto aos despachos e decisões do Relator ou dos órgãos colegiados.\"\nArt. 54. Fica alterado o § 2º, do art. 68, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 68. (...)\n(...)\n§ 2º Os dias do começo e do vencimento do prazo serão protraídos para o primeiro dia útil seguinte, se coincidirem com dia em que o expediente do Tribunal for encerrado antes ou iniciado depois da hora normal, ou houver indisponibilidade da comunicação eletrônica.\"\nArt. 55. Fica acrescido o inciso XI, no art. 72, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 72. (...)\n(...)\nXI - por descumprimento de decisão do Tribunal, salvo motivo justificado e comprovado, vinculado a caso fortuito ou força maior.\"\nArt. 56. Fica acrescido ao TÍTULO III, da Lei Complementar nº 109, de 27 de dezembro de 2016, o Capítulo X, composto pelos arts. 78-A a 78-R, com as seguintes redações:\n"
+      },
+      "art-0078-a": {
+       "label": "Art. 78-A",
+       "kind": "article",
+       "text": "## \"CAPÍTULO X\n## DA PRESCRIÇÃO\n## Seção I\n## Disposições Gerais\nArt. 78-A. A prescrição é instituto de ordem pública, abrangendo, exclusivamente, o exercício das competências sancionatórias e ressarcitórias do Tribunal de Contas, sob o qual se fará observar o prazo comum de 05 (cinco) anos.\n§ 1º O reconhecimento da prescrição poderá se dar de ofício pelo Relator, mediante provocação do Ministério Público de Contas dos Municípios do Estado do Pará ou através de requerimento do interessado, sendo sempre submetida a julgamento por órgão colegiado do Tribunal.\n§ 2º O instituto da prescrição não se aplica aos processos de apreciação, para fins de registro, da legalidade dos atos de admissão de pessoal ou de concessão de aposentadorias e pensões, encaminhadas pelos Institutos Municipais de Previdência.\n§ 3º A determinação de inclusão dos ordenadores e/ou terceiros responsáveis, junto ao rol encaminhado à Justiça Eleitoral, por força do previsto na Lei Federal nº 9.504/97 e Lei Complementar nº 135/2010, observará, para fins de prescrição, o prazo de 08 (oito) anos, a contar da data do trânsito em julgado das respectivas contas, no âmbito do Tribunal de Contas.\n§ 4º Não estará sujeita à prescrição a obrigatoriedade de apreciação das contas anuais do Chefe do Poder Executivo Municipal, por este Tribunal e, consequentemente, o julgamento do parecer prévio exarado, pelo Poder Legislativo Municipal, nos termos do art. 71, § 2º da Constituição do Estado do Pará, no prazo de 90 (noventa) dias, após o seu encaminhamento.\n"
+      },
+      "art-0078-b": {
+       "label": "Art. 78-B",
+       "kind": "article",
+       "text": "Art. 78-B. Para fins de adoção dos procedimentos necessários ao reconhecimento da prescrição sancionatória e ressarcitória, no âmbito da jurisdição do Tribunal, devem ser observadas as seguintes regras:\nI - qualquer unidade de controle externo que, sob posse de processo submetido à sua análise, verificar a ocorrência, em tese, de prescrição sancionatória deve comunicar o fato ao Relator, mediante a indicação expressa do dispositivo em que se enquadra a hipótese de prescrição;\nII - quando do julgamento de processos que se enquadrem nas hipóteses de prescrição, a decisão do órgão colegiado reconhecerá a prescrição, afastando-se, por conseguinte, a imposição das sanções previstas nesta Lei e Regimento Interno do Tribunal.\n"
+      },
+      "art-0078-c": {
+       "label": "Art. 78-C",
+       "kind": "article",
+       "text": "## Sessão II\n## Do Prazo Prescricional\nArt. 78-C. Prescrevem em 05 (cinco) anos as pretensões punitivas e de ressarcimento, contados do termo inicial indicado no art. 78-E.\n§ 1º O reconhecimento da prescrição da pretensão punitiva ou da pretensão ressarcitória não impede o julgamento das contas, mas apenas a imposição de sanção e de reparação de dano.\n§ 2º Constatada a prescrição das pretensões punitivas e ressarcitória, pode o Tribunal deixar de prosseguir na análise das contas, como medida de racionalização administrativa e economia processual, extinguindo o feito, sem resolução de mérito.\n"
+      },
+      "art-0078-d": {
+       "label": "Art. 78-D",
+       "kind": "article",
+       "text": "Art. 78-D. Quando houver recebimento de denúncia na esfera criminal sobre os mesmos fatos, a prescrição reger-se-á pelo prazo previsto na lei penal.\nParágrafo único. Alterado o enquadramento típico na ação penal, reavaliar-se-á o prazo de prescrição definido anteriormente.\n"
+      },
+      "art-0078-e": {
+       "label": "Art. 78-E",
+       "kind": "article",
+       "text": "## Seção III\n## Do Termo Inicial\nArt. 78-E. O prazo prescricional será contado:\nI - da data em que as contas deveriam ter sido prestadas, no caso de omissão de prestação de contas;\nII - da data da apresentação da prestação de contas ao órgão competente para sua análise inicial;\nIII - do recebimento da denúncia ou da representação pelo Tribunal ou pelos órgãos de controle interno, quanto às apurações decorrentes de processos dessa natureza;\nIV - da data do conhecimento da irregularidade ou do dano, quando constatados em fiscalização realizada pelo Tribunal ou pelos órgãos de controle interno;\nV - no caso de irregularidade permanente ou continuada, do dia em que tiver cessado a permanência ou a continuidade.\nParágrafo único. Considera-se, para fins do disposto no inciso II, deste artigo, o primeiro dia útil subsequente à data de encerramento do prazo para encaminhamento da prestação de contas ao Tribunal, nos casos de contas de gestão, vinculada ao 3o Quadrimestre e do Chefe do Poder Executivo Municipal, vinculadas ao Balanço Geral.\n"
+      },
+      "art-0078-f": {
+       "label": "Art. 78-F",
+       "kind": "article",
+       "text": "## Seção IV\n## Das Causas que Impedem ou Suspendem a Prescrição\nArt. 78-F. Não corre o prazo prescricional:\nI - enquanto estiver vigente decisão judicial que determinar a suspensão do processo ou, de outro modo, paralisar a apuração do dano ou da irregularidade ou obstar a execução da condenação;\nII - durante o sobrestamento do processo, desde que não tenha sido provocada pelo próprio Tribunal de Contas dos Municípios do Estado do Pará, mas sim por fatos alheios à sua vontade, fundamentalmente demonstrados na decisão que determinar o sobrestamento;\nIII - durante o prazo conferido pelo Tribunal, visando o ressarcimento do débito apurado, com a devida atualização monetária;\nIV - enquanto estiver ocorrendo o recolhimento parcelado da importância devida ou o desconto parcelado da dívida nos vencimentos, salários ou proventos do responsável;\nV - no período em que, a juízo do Tribunal, justificar-se a suspensão das apurações ou da exigibilidade da condenação, quanto a fatos abrangidos em Termo de Ajustamento de Gestão ou instrumento análogo, celebrado na forma da legislação pertinente;\nVI - sempre que delongado o processo por razão imputável unicamente ao responsável, a exemplo da submissão extemporânea de elementos adicionais, pedidos de dilação de prazos ou realização de diligências necessárias causadas por conta de algum fato novo trazido pelo jurisdicionado não suficientemente documentado nas manifestações processuais.\nParágrafo único. Cessada a causa suspensiva da prescrição, retoma-se a contagem do prazo do ponto em que tiver parado.\n"
+      },
+      "art-0078-g": {
+       "label": "Art. 78-G",
+       "kind": "article",
+       "text": "## Seção V\n## Das Causas Interruptivas da Prescrição\nArt. 78-G. A prescrição se interrompe:\nI - pela notificação, oitiva, citação ou audiência do responsável, inclusive por edital;\nII - por qualquer ato inequívoco de apuração do fato;\nIII - por qualquer ato inequívoco de tentativa de solução conciliatória;\nIV - pela decisão condenatória recorrível.\n§ 1º A prescrição pode se interromper mais de uma vez por causa que, por sua natureza, seja repetível no curso do processo.\n§ 2º Interrompida a prescrição, começa a correr novo prazo a partir do ato interruptivo.\n§ 3º Não interrompem a prescrição o pedido e concessão de vista dos autos, emissão de certidões, prestação de informações, juntada de procuração ou subestabelecimento e outros atos de instrução processual de mero seguimento do curso das apurações.\n"
+      },
+      "art-0078-h": {
+       "label": "Art. 78-H",
+       "kind": "article",
+       "text": "Art. 78-H. Aproveitam-se as causas interruptivas ocorridas em processo diverso, quando se tratar de fato coincidente ou que esteja na linha de desdobramento causal da irregularidade ou do dano em apuração.\nParágrafo único. Aplica-se o disposto no caput deste artigo aos atos praticados pelos jurisdicionados do Tribunal de Contas dos Municípios do Estado do Pará, tais como os órgãos repassadores de recursos mediante transferências voluntárias e os órgãos de controle interno, entre outros, em processo diverso, quando se tratar de fato coincidente ou que esteja na linha de desdobramento causal da irregularidade ou do dano em apuração.\n"
+      },
+      "art-0078-i": {
+       "label": "Art. 78-I",
+       "kind": "article",
+       "text": "## Seção VI\n## Da Prescrição Intercorrente\nArt. 78-I. Incide a prescrição intercorrente se o processo ficar paralisado por mais de 03 (três) anos, pendente de julgamento ou despacho, sem prejuízo da responsabilidade funcional decorrente da paralisação, se for o caso.\n§ 1º A prescrição intercorrente interrompe-se por qualquer ato que evidencie o andamento regular do processo, excetuando-se pedido e concessão de vista dos autos, emissão de certidões, prestação de informações, juntada de procuração ou subestabelecimento e outros atos que não interfiram de modo relevante no curso das apurações.\n§ 2º As causas suspensivas e interruptivas da prescrição principal também suspendem ou interrompem a prescrição intercorrente.\n"
+      },
+      "art-0078-j": {
+       "label": "Art. 78-J",
+       "kind": "article",
+       "text": "## Seção VII\n## Do Pedido de Revisão\nArt. 78-J. A interposição de pedido de revisão, previsto no art. 84 desta Lei Complementar, dá origem a um novo processo de controle externo para fins de apuração da prescrição.\n"
+      },
+      "art-0078-k": {
+       "label": "Art. 78-K",
+       "kind": "article",
+       "text": "## Seção VIII\n## Dos Efeitos da Prescrição\nArt. 78-K. A ocorrência de prescrição será aferida, de ofício ou por provocação do interessado, em qualquer fase do processo, ressalvado o disposto no parágrafo único.\nParágrafo único. No caso de dívidas sujeitas à cobrança judicial, o Tribunal não se manifestará sobre a prescrição caso já tenha sido remetida a documentação pertinente aos órgãos ou entidades executores.\n"
+      },
+      "art-0078-l": {
+       "label": "Art. 78-L",
+       "kind": "article",
+       "text": "Art. 78-L. A desconsideração dos fatos prescritos, no juízo de mérito, não impede a adoção de determinações, recomendações ou outras providências motivadas por esses fatos, destinadas a reorientar a atuação administrativa.\n"
+      },
+      "art-0078-m": {
+       "label": "Art. 78-M",
+       "kind": "article",
+       "text": "Art. 78-M. Nos processos de tomadas de contas especial, o processo será arquivado se a prescrição alcançar a totalidade das irregularidades ou do dano em apuração, sem prejuízo da prévia adoção das providências indicadas no artigo anterior, quando for o caso.\n"
+      },
+      "art-0078-n": {
+       "label": "Art. 78-N",
+       "kind": "article",
+       "text": "Art. 78-N. Ainda que verificada a prescrição, o Tribunal providenciará a remessa de cópia da documentação pertinente ao Ministério Público, para a ajuizamento das ações cabíveis, se houver indícios de crime ou da prática do ato de improbidade administrativa.\n§ 1º Identificada a incidência da prescrição causada por omissão da autoridade administrativa competente ou do agente público no exercício da atividade de controle interno, o órgão de controle interno ou a autoridade superior competente deverá, ao ter ciência da irregularidade, promover a imediata apuração desse ilícito, sem prejuízo de dar a imediata ciência da falha ao Tribunal de Contas dos Municípios do Estado do Pará, sob pena de responsabilidade solidária.\n§ 2º O Tribunal de Contas dos Municípios do Estado do Pará poderá promover a apuração administrativa sobre a responsabilidade pela prescrição causada por omissão da autoridade administrativa competente ou do agente público no exercício da atividade de controle interno, sem prejuízo do envio do processo às instâncias judiciais competentes.\n"
+      },
+      "art-0078-o": {
+       "label": "Art. 78-O",
+       "kind": "article",
+       "text": "## Seção IX\n## Disposições Finais e Transitórias\nArt. 78-O. Os processos com maior risco de prescrição das pretensões punitivas, de ressarcimento ou executória terão andamento urgente e tratamento prioritário pelas unidades técnicas e pelos respectivos Conselheiros-Relatores.\n"
+      },
+      "art-0078-p": {
+       "label": "Art. 78-P",
+       "kind": "article",
+       "text": "Art. 78-P. Compete ao Tribunal de Contas dos Municípios do Estado do Pará a expedição de atos necessário à regulamentação do disposto no Capítulo X, desta Lei Complementar.\n"
+      },
+      "art-0078-q": {
+       "label": "Art. 78-Q",
+       "kind": "article",
+       "text": "Art. 78-Q. A proposta e/ou decisão que fixar o apensamento de processo deve apresentar a correspondente análise sobre o efeito da prescrição no processo a ser apensado.\n"
+      },
+      "art-0078-r": {
+       "label": "Art. 78-R",
+       "kind": "article",
+       "text": "Art. 78-R. Para os fatos ocorridos antes de 31 de dezembro de 2020 aplica-se a regra de direito intertemporal prevista no art. 4º da Lei nº 9.873/99.\"\nArt. 57. Fica alterado o inciso I, do art. 95, da Lei Complementar nº 109, de 27 de dezembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 95. (...)\nI - retardar ou dificultar a realização de fiscalização;\"\nArt. 58. Ficam acrescidos os incisos V e VI, no art. 96, da Lei Complementar nº 109, de 27 de dezembro de 2016, com a seguinte redação:\n\"Art. 96. (...)\n(...)\nV - afastamento temporário de servidor público e/ou titular de órgão ou entidade;\nVI - outras medidas inominadas de caráter urgente.\"\nArt. 59. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 22 de novembro de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.196, DE 22/11/2022 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-11-22; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-157",
+   "short": "LC 157/2022",
+   "title": "Lei Complementar nº 157, de 2022 (Altera a Lei Complementar Estadual nº 041, de 29 de agosto de 2002.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei157_2022_26227.pdf",
+   "first_law": "lc-2022-157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei157_2022_26227.pdf",
+     "sha256": "cc665cf0957ebc194d79d42847c2632fac5aaaac900b596e75413ca6e0fa76d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 157, DE 5 DE DEZEMBRO DE 2022.\nAltera a Lei Complementar Estadual nº 041, de 29 de agosto de 2002.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 041, de 29 de agosto de 2002, passa a vigorar com a seguinte redação:\n\"Art. 8º ......................................................... .......................................................................\n§ 4º Os membros eleitos do Conselho serão nomeados pelo Procurador-Geral do Estado e farão jus à representação mensal equivalente a 400 (quatrocentas) UPF-PA, por sua participação, que é devida também aos membros natos. .......................................................................\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º ............................................................ ........................................................................\nXXII - estabelecer, por meio de resolução, verbas de natureza indenizatória aos Procuradores do Estado, observados os termos do art. 41-A desta Lei Complementar e a dotação orçamentária correspondente;\nXXIII - exercer outras atribuições previstas em lei ou regulamento. ..........................................................................\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. ............................................................. ..........................................................................\n§ 2º Aos Procuradores do Estado de Classe Intermediária, Superior e Especial compete o acompanhamento dos processos distribuídos na forma do regulamento, vedada sua lotação de ofício nas sedes regionais.\n"
+      },
+      "art-0027": {
+       "label": "Art 27",
+       "kind": "article",
+       "text": "Art 27. ............................................................. .........................................................................\n§ 3º Serão devidos honorários desde a inscrição do crédito na Dívida Ativa da Fazenda Pública Estadual, devendo ser recolhidos no mesmo ato do pagamento do crédito, em rubrica própria, à razão de 10% (dez por cento) do valor.\n§ 3º-A O pagamento indicado no § 3º deste artigo não afasta a cobrança de honorários relativos às defesas opostas pelo executado, nos termos da legislação processual.\n§ 4º O valor total dos honorários devidos na forma do § 3º deste artigo será reduzido pela metade, caso o débito seja pago antes do ajuizamento da respectiva ação de execução fiscal. .........................................................................\n"
+      },
+      "art-0041-a": {
+       "label": "Art. 41-A",
+       "kind": "article",
+       "text": "Art. 41-A. ......................................................... .........................................................................\nVI - de atividades, cursos, programas, eventos e capacitação de servidores de natureza cultural;\nVII - pagamento destinado aos procuradores, em caráter indenizatório, de auxílio-saúde, na forma do regulamento previsto no inciso XXII do art. 9º desta Lei Complementar e valor a ser fixado conforme disponibilidade financeira e orçamentária do fundo;\nVIII - pagamento destinado aos procuradores, em caráter indenizatório, de complementação ao auxílio-alimentação previsto na Lei Estadual nº 7.197, de 09 de setembro de 2008, na forma do regulamento previsto no inciso XXII, do art. 9º desta Lei Complementar e valor a ser fixado conforme disponibilidade financeira e orçamentária do fundo;\n§ 1º O Fundo de que trata o caput deste artigo será composto das verbas referidas no art. 15-F e no § 5º do art. 27 desta Lei Complementar, bem como de dotações orçamentárias do tesouro estadual, recursos resultantes de doações, contribuições em dinheiro, valores e bens móveis e imóveis que venha a receber de pessoas físicas e jurídicas. .........................................................................\".\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 5 de dezembro de 2022.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.210, DE 06/12/2022.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2022-12-06; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-158",
+   "short": "LC 158/2023",
+   "title": "Lei Complementar nº 158, de 2023 (Dispõe sobre as vantagens funcionais dos Defensores Públicos do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei158_2023_94914.pdf",
+   "first_law": "lc-2023-158",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-10",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei158_2023_94914.pdf",
+     "sha256": "01232993c0dcac5d5cc73b52a053e29a4b4a417e52fabaec32260c760dedad7b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 158, DE 25 DE JANEIRO DE 2023.\nDispõe sobre as vantagens funcionais dos Defensores Públicos do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e seu Presidente, nos termos dos §§ 3º e 7º do art. 108, da Constituição do Estado do Pará, promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Após cada triênio ininterrupto de exercício, o Defensor Público fará jus à licença-prêmio de 60 (sessenta) dias, sem prejuízo da remuneração e outras vantagens.\n§ 1º Fica permitida a conversão em pecúnia da licença-prêmio de que trata o caput, adquirida e não gozada pelos membros em atividade, respeitada a disponibilidade orçamentária e financeira da Instituição, observando-se o seguinte:\nI - haverá conversão em pecúnia a partir do afastamento do Defensor Público decorrente do pedido de aposentadoria, da concessão da aposentadoria ou do falecimento, de todo o período de licença-prêmio não gozado, bem como da fração de tempo igual ou superior a um terço do período exigido para o gozo da licença-prêmio, que será contada como integralmente adquirida para fins de conversão;\nII - o pagamento dos pedidos de conversão em pecúnia para os diversos membros da instituição será regulamentado por ato do Defensor Público-Geral.\n§ 2º Somente poderão ser objeto de conversão as licenças-prêmio cujo período aquisitivo tenha sido totalmente laborado na Defensoria Pública do Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Defensor Público terá direito a férias de 60 (sessenta) dias, a cada exercício.\n§ 1º As férias serão remuneradas, assegurado o adicional previsto no art. 7º, inciso XVII, da Constituição Federal, a cada período de 30 (trinta) dias, cujo pagamento será feito de forma antecipada, independentemente de solicitação.\n§ 2º Após completarem 01 (um) ano de efetivo exercício na carreira, a aquisição do direito ao gozo de férias pelos Defensores Públicos ocorrerá anualmente, em ciclos iniciados no primeiro dia de cada ano.\n§ 3º Aos Defensores Públicos fica permitida a conversão em pecúnia, respeitada a disponibilidade orçamentário-financeira da Instituição:\nI - de um terço de cada período de 30 (trinta) dias de férias, nele considerado o adicional previsto no § 1º deste artigo, pago antecipadamente, desde que requerida a conversão com antecedência mínima de 60 (sessenta) dias do efetivo gozo;\nII - das férias dos exercícios anteriores, já adquiridas e não gozadas pelos membros em atividade.\n§ 4º A contagem do período aquisitivo a que se refere o caput deste artigo terá início em 1º de janeiro de 2024, não se aplicando aos períodos aquisitivos anteriores.\n§ 5º Apenas será admitida a conversão em pecúnia de férias cujos períodos aquisitivos iniciem em 1o de janeiro de 2024.\n§ 6º O pagamento dos pedidos de conversão em pecúnia para os diversos membros da Instituição será regulamentado por ato do Defensor Público-Geral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A possibilidade de conversão em pecúnia prevista nos dispositivos anteriores dependerá de disponibilidade orçamentária e financeira da Defensoria Pública do Estado do Pará, observadas as disposições contidas nos arts. 16, 17, 19 e 20 da Lei Complementar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO CABANAGEM, PLENÁRIO NEWTON MIRANDA, EM 25 DE JANEIRO DE 2023.\nDEPUTADO FRANCISCO MELO (CHICÃO)\nPresidente da Assembleia Legislativa do Estado do Pará\nDOE Nº 35.320, DE 10/03/2023 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-03-10; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-159",
+   "short": "LC 159/2023",
+   "title": "Lei Complementar nº 159, de 2023 (Altera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei159_2023_42389.pdf",
+   "first_law": "lc-2023-159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-27",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei159_2023_42389.pdf",
+     "sha256": "e322373c8382c7c22973bec3580e36f838ce75a56449db0f9a326252c249c207",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 159, DE 27 DE FEVEREIRO DE 2023.\nAltera dispositivos da Lei Complementar nº 057, de 6 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso I do art. 8º da Lei Complementar Estadual nº 057, de 6 de julho de 2006 passa a vigorar com a seguinte redação:\n\"Art. 8º ........................................................\nI - as Subprocuradorias-Gerais de Justiça\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O título da Seção I do CAPÍTULO V - DOS ÓRGÃOS AUXILIARES DO MINISTÉRIO PÚBLICO, passa a vigorar com a seguinte redação:\n\"Seção I Das Subprocuradorias-Gerais de Justiça\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O caput do art. 61 da Lei Complementar Estadual nº 057, de 6 de julho de 2006 passa a vigorar com a seguinte redação:\n\"Art. 61. O Procurador-Geral de Justiça designará, dentre os integrantes do Colégio de Procuradores de Justiça, um Subprocurador-Geral de Justiça para cada Subprocuradoria- Geral de Justiça nas áreas Jurídico-Institucional, Técnico-Administrativa e Gestão- Planejamento Estratégico.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei Complementar correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará, respeitado o limite total da despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal) e do disposto no art. 169 da Constituição Federal, observado o provimento progressivo dos cargos criados por esta Lei, em conformidade com a disponibilidade orçamentário-financeira.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 27 de fevereiro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.303, DE 27/02/2023 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-02-27; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-160",
+   "short": "LC 160/2023",
+   "title": "Lei Complementar nº 160, de 2023 (Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei160_2023_59881.pdf",
+   "first_law": "lc-2023-160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-15",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei160_2023_59881.pdf",
+     "sha256": "2d543d2d5d785f7a76fceb40b2a4c0becc576cfb4be696cb7b5f1eaccf371e2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 160, DE 14 DE MARÇO DE 2023.\nAltera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ, estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 3º da Lei Complementar nº 131, de 16 de abril de 2020, passa a vigorar com a seguinte redação:\n\"Art. 3º Os contratos temporários de pessoal com fim de vigência entre 1º de março de 2023 e 30 de junho de 2023, podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de janeiro de 2024\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 14 de março de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.325, DE 15/03/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-03-15; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-161",
+   "short": "LC 161/2023",
+   "title": "Lei Complementar nº 161, de 2023 (Cria a Fundação Rádio e Televisão Assembleia Legislativa do Pará (FRTPA).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei161_2023_69671.pdf",
+   "first_law": "lc-2023-161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei161_2023_69671.pdf",
+     "sha256": "32c24d4d98fbfb7ed8e03febe4e3c72d29f85611090a88ea06846df15f181e5d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 161, DE 27 DE MARÇO DE 2023.\nCria a Fundação Rádio e Televisão Assembleia Legislativa do Pará (FRTPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Fundação Rádio e Televisão Assembleia Legislativa do Pará (FRTPA), com personalidade jurídica de direito público, autonomia administrativa, financeira e orçamentária, plena gestão de seus bens e recursos, sem fins lucrativos e vinculados à Assembleia Legislativa do Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem finalidades básicas da FRTPA a exploração e execução dos serviços de comunicação, assim como a produção e veiculação de programas de cunho informativo, cultural e educativo.\nParágrafo único. Para a consecução de seus objetivos, a FRTPA pode:\nI - servir como meio de divulgação das atividades legislativas;\nII - operar emissoras de rádio e televisão sem finalidade comercial, com objetivos exclusivamente informativos, culturais e educativos;\nIII - colaborar com as emissoras de rádio e televisão em geral no limite dos interesses comuns;\nIV - articular-se com outros órgãos e entidades públicas ou privadas, objetivando maior integração no âmbito de sua competência;\nV - promover o treinamento e desenvolvimento de pessoal qualificado nas atividades de rádio e televisão;\nVI - celebrar convênios, contratos, acordos e ajustes com entidades públicas e privadas, pessoas físicas ou jurídicas no país e no exterior, mantendo com o mesmo permanente intercâmbio;\nVII - comprar, alugar e permutar programas de áudio e vídeo educativos, científicos, culturais, artísticos e jornalísticos;\nVIII - permutar serviços de divulgação, produção, gravação, edição e distribuição de áudio e vídeo;\nIX - promover e apoiar o intercâmbio e a realização de eventos relacionados em estatuto próprio;\nX - criar e manter canais de divulgação em sítios eletrônicos, redes sociais e plataformas digitais na rede mundial de computadores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Além dos órgãos previstos em estatuto próprio, a FRTPA terá as seguintes funções:\nI - Presidência da Fundação;\nII - Presidência do Conselho Deliberativo;\nIII - Coordenadoria Administrativa e Financeira;\nIV - Procuradoria Jurídica;\nV - Coordenadoria de Rádio;\nVI - Coordenadoria de Televisão;\nVII - Assessoria de Comunicação Social;\nVIII - Coordenadoria de Tecnologia da Informação;\nIX - Coordenadoria de Mídias Sociais.\n§ 1º Cada setor referido acima deverá contar com uma chefia, nos termos do Anexo Único desta Lei Complementar, cuja competência para nomeação e exoneração será da Presidência da Assembleia Legislativa do Estado do Pará.\n§ 2º O provimento dos cargos criados por esta Lei Complementar deverá obedecer aos requisitos previstos na Constituição Federal e na legislação federal sobre os serviços de radiodifusão sonora e de imagens.\n§ 3º A FRTPA disporá mediante ato normativo sobre a organização, o funcionamento e a competência dos órgãos e cargos criados por esta Lei Complementar, respeitados a legislação e os regulamentos federais sobre os serviços de radiodifusão sonora e de imagens.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O patrimônio da FRTPA será constituído pelos bens, direitos, doações, subvenções e auxílios recebidos pela União, pelo Estado, pelos Municípios e por outras pessoas físicas ou jurídicas de direito público ou privado, nacionais ou internacionais.\n§ 1º A FRTPA só receberá em doação bens livres e desembaraçados de quaisquer ônus, inclusive dos decorrentes de demandas judiciais.\n§ 2º Os bens, direitos e valores da FRTPA serão utilizados exclusivamente na consecução de suas finalidades.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Constituem receitas da FRTPA:\nI - as dotações orçamentárias ou concedidas em créditos adicionais ou extra orçamentários que vierem a ser consignados pela Assembleia Legislativa;\nII - os recursos oriundos de convênios, acordos e contratos;\nIII - as rendas patrimoniais de qualquer natureza;\nIV - os recursos provenientes de operação de crédito;\nV - outras receitas que vier a adquirir no exercício de suas finalidades.\nParágrafo único. Para o cumprimento de sua finalidade, poderá a FRTPA efetuar operações de crédito com quaisquer entidades públicas ou privadas, nacionais ou estrangeiras, mediante autorização do Presidente da Assembleia Legislativa do Estado do Pará.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Em caso de extinção da FRTPA, todos os seus bens e direitos reverterão ao patrimônio da Assembleia Legislativa do Estado do Pará.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Enquanto não dispuser de quadro de pessoal permanente, a FRTPA poderá requisitar servidores da Assembleia Legislativa do Estado do Pará, devendo haver anuência do Presidente do Poder Legislativo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Presidente da Assembleia Legislativa do Estado do Pará nomeará os cargos da Diretoria Executiva da FRTPA, bem como dos Conselhos Editorial, Fiscal e Deliberativo, na forma abaixo:\n§ 1º Fica criado na FRTPA, o Conselho Editorial, composto por 05 (cinco) membros titulares e 05 (cinco) suplentes, indicados pelo Presidente da Assembleia Legislativa do Estado do Pará.\n§ 2º Fica criado na FRTPA, o Conselho Fiscal, composto por 03 (três) membros titulares e 03 (três) suplentes, indicados pelo Presidente da Assembleia Legislativa do Estado do Pará.\n§ 3º Fica criado na FRTPA, o Conselho Deliberativo, composto por 05 (cinco) membros titulares e 05 (cinco) suplentes, indicados pelo Presidente da Assembleia Legislativa do Estado do Pará.\n§ 4º Os membros titulares e suplentes do Conselho Editorial, do Conselho Fiscal e do Conselho Deliberativo serão escolhidos pelo Presidente da Assembleia Legislativa do Estado do Pará.\n§ 5º Os membros do Conselho Editorial, do Conselho Fiscal e do Conselho Deliberativo serão remunerados através de jetons, fixados no valor de 200 (duzentas) Unidades Padrão Fiscal do Estado do Pará (UPF-PA) por cada sessão, limitando-se a 12 (doze) sessões por exercício financeiro, conforme a Lei Estadual nº 6.340, de 28 de dezembro de 2000.\n§ 6º As competências e atribuições do Conselho Editorial, do Conselho Fiscal e do Conselho Deliberativo serão definidas em estatuto próprio.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A nomenclatura dos códigos, referente aos cargos, terão como parâmetro os valores praticados pela Assembleia Legislativa do Estado do Pará, conforme suas devidas modificações.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Fica o Conselho Deliberativo autorizado a elaborar e aprovar o estatuto da FRTPA, no prazo de 60 (sessenta) dias após a publicação desta Lei Complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Para atender as despesas decorrentes desta Lei Complementar, a Assembleia Legislativa do Pará usará seus recursos comprometidos com outras despesas.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei Complementar entra em vigor na data de sua publicação, gerando efeitos a partir de 1º de fevereiro de 2023.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica revogada a Lei Complementar Estadual nº 062, de 23 de novembro de 2007.\nPALÁCIO DO GOVERNO, 27 de março de 2023.\nHELDER BARBALHO\nGovernador do Estado\nANEXO ÚNICO\nCARGOS\nQUANTIDADE\nCÓDIGO Presidente da Fundação\n01\nPL-DAS.201.05\nCoordenador-Geral\n01\nPL-DAS.201.04\nCoordenador\nAdministrativo e\nFinanceiro\n01\nPL-DAS.201.03\nProcurador Jurídico\n01\nPL-DAS.201.03 Coordenador de Rádio\n01\nPL-DAS.201.03 Coordenador de Televisão\n01\nPL-DAS.201.03 Assessor de Comunicação\nSocial\n01\nPL-DAS.201.03\nCoordenador de Tecnologia\nda Informação\n01\nPL-DAS.201.03\nCoordenador de Mídias\nSociais\n01\nPL-DAS.201.03\nDOE Nº 35.341, DE 28/03/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-03-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-162",
+   "short": "LC 162/2023",
+   "title": "Lei Complementar nº 162, de 2023",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei162_2023_53191.pdf",
+   "first_law": "lc-2023-162",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei162_2023_53191.pdf",
+     "sha256": "bc9823be13540e347628dbeb29344866a7c1d5174bf7bff7c796a0ddcc4cb240",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 162, DE 27 DE MARÇO DE 2023.\nCria a Fundação Escola do Poder Legislativo do Estado do Pará (FELEPA), nos termos do art. 37, inciso XIX, da Constituição Federal, com redação dada pela Emenda Constitucional nº 19/1998, nos arts. 21, caput, e 91, inciso IX, da Constituição do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Fundação Escola do Poder Legislativo do Estado do Pará (FELEPA), com personalidade jurídica de direito público, autonomia administrativa, financeira e orçamentária, plena gestão de seus bens e recursos, sem fins lucrativos e vinculados à Assembleia Legislativa com sede na cidade de Belém, no Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A FELEPA possui como objetivo manter cursos de educação básica, profissional e tecnológica, compreendendo todos os níveis e formas legalmente admitidos, assim como cursos superiores de graduação e pós-graduação, com possibilidade de oferta presencial e à distância, com vistas ao atendimento das demandas de formação oriundas do Poder Legislativo do Estado do Pará, bem como de seus municípios, abrangendo parlamentares e servidores dos respectivos órgãos legislativos, admitida a participação de demais interessados.\nParágrafo único. A FELEPA poderá celebrar convênios e parcerias com outros órgãos públicos, incluindo Câmaras Municipais, Prefeituras, Secretarias de Estado, Tribunais de Contas, instituições de ensino e entidades de fomento ao ensino, à pesquisa e à extensão, com o objetivo de ampliar a sua oferta de curso, incluindo aqueles destinados à cessão de professores e servidores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Além dos órgãos previstos em seu estatuto, a FELEPA terá a seguinte estrutura básica:\nI - Presidência da Fundação;\nII - Conselho Deliberativo;\nIII - Conselho Fiscal;\nIV - Presidência do Conselho Deliberativo;\nV - Coordenadoria Administrativa e Financeira;\nVI - Coordenadoria Pedagógica;\nVII - Coordenadoria de Ensino à Distância;\nVIII - Secretaria Escolar;\nIX - Procuradoria Jurídica.\n§ 1º O padrão remuneratório dos ocupantes dos cargos em comissão pertencente à estrutura disposta nos incisos do art. 30, da Constituição do Estado do Pará, assim como os jetons por participação dos Presidentes e membros do Conselho Deliberativo e Fiscal, deverão obedecer à forma consignada no art. 11 desta Lei Complementar, sendo a nomeação de competência do Presidente da Assembleia Legislativa do Estado do Pará.\n§ 2º Os cargos de direção prevista na estrutura disposta no art. 3º desta Lei Complementar serão nomeados pelo Presidente da ALEPA.\n§ 3º A organização, funcionamento, competência e atribuições dos órgãos e cargos criados por esta Lei Complementar serão definidas pela FELEPA em estatuto próprio.\n§ 4º A FELEPA possuirá quadro de cargos de provimento efetivo, a serem criados por instrumento legal específico.\n§ 5º Além de servidores efetivos e comissionados, para o desenvolvimento de suas atividades e cumprimento da sua missão, a FELEPA poderá contratar profissionais, inclusive docentes, com a formação exigida, dependendo da necessidade, por meio de contrato específico, nos termos da lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O patrimônio da FELEPA será constituído pelos bens e direitos que essa entidade venha a adquirir, incluindo os bens que lhe venham a ser doados pela União, pelo Estado, pelos Municípios e por outras entidades públicas e particulares.\nParágrafo único. A FELEPA só receberá em doação bens livres e desembaraçados de quaisquer ônus, inclusive dos decorrentes de demandas judiciais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os recursos financeiros da FELEPA serão provenientes de:\nI - dotação consignada anualmente no orçamento da Assembleia Legislativa;\nII - auxílios e subvenções que lhe venham a ser concedidos por quaisquer entidades públicas ou particulares;\nIII - remuneração por serviços prestados a entidades públicas ou particulares;\nIV - operações de crédito e juros bancários;\nV - receitas eventuais.\nParágrafo único. A implantação da FELEPA fica sujeita à existência de dotação específica no orçamento da Assembleia Legislativa do Estado do Pará.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Em caso de extinção da FELEPA, todos os seus bens e direitos reverterão ao patrimônio da Assembleia Legislativa do Estado do Pará.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Enquanto não dispuser de quadro de pessoal efetivo, a FELEPA poderá contar com servidores da Assembleia Legislativa do Estado do Pará, legalmente cedidos, devendo haver anuência do Presidente do Poder Legislativo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Conselho Deliberativo será composto de 07 (sete) membros, pelo Presidente da Fundação, que o presidirá, tendo como demais membros a Coordenadoria Administrativa e Financeira; Coordenadoria Pedagógica; Coordenadoria de Ensino à Distância; Procuradoria Jurídica e 02 (dois) membros designados pela Presidência da Assembleia Legislativa, estes na qualidade de representantes do mantenedor da Fundação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Estatuto da FELEPA será aprovado pelo Conselho Deliberativo por maioria de 2/3 (dois terços) de seus membros.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Conselho Fiscal deverá ser composto de 03 (três) membros escolhidos pelo Presidente da Assembleia Legislativa do Estado do Pará, dentre nomes que atendam aos requisitos de idoneidade moral e reputação ilibada bem como notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os membros do Conselho Deliberativo e Fiscal serão remunerados através de jetons com base na Unidade Padrão Fiscal do Estado do Pará, que fica estabelecida neste ato em 200 (duzentas) UPF-PA, conforme Lei Estadual nº 6.340/2000, art. 1º, § 2º, por cada sessão, limitando-se a 12 sessões por exercício financeiro.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de fevereiro de 2023.\nPALÁCIO DO GOVERNO, 27 de março de 2023.\nHELDER BARBALHO\nGovernador do Estado\nANEXO ÚNICO\nCARGOS\nQUANTIDADE\nCÓDIGO Presidente da Fundação\n01\nPL-DAS.201.05 Presidente do Conselho\nFiscal\n01\nPL-DAS.201.04\nCoordenador-Geral\n01\nPL-DAS.201.04\nCoordenador\nAdministrativo e\nFinanceiro\n01\nPL-DAS.201.03\nCoordenador Pedagógico\n01\nPL-DAS.201.03 Coordenador de Ensino à\nDistância\n01\nPL-DAS.201.03\nProcurador Jurídico\n01\nPL-DAS.201.03\nDOE Nº 35.341, DE 28/03/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-03-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-164",
+   "short": "LC 164/2023",
+   "title": "Lei Complementar nº 164, de 2023 (Altera a Lei Complementar nº 027, de 19 de outubro de 1995, que Instituiu a Região Metropolitana de Belém.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei164_2023_92548.pdf",
+   "first_law": "lc-2023-164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-06",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei164_2023_92548.pdf",
+     "sha256": "3e13acdaa80bfad9fa6a2439be3917911ad365a8cdf957a8b7b9130a2f1825ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 164, DE 5 DE ABRIL DE 2023.\nAltera a Lei Complementar nº 027, de 19 de outubro de 1995, que Instituiu a Região Metropolitana de Belém.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Acrescenta o inciso VIII ao art. 1º da Lei Complementar nº 027, de 19 de outubro de 1995, na forma que segue:\n\"Art. 1º ........................... .....................................\nVIII - Barcarena.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 5 de abril de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.354, DE 06/04/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-04-06; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

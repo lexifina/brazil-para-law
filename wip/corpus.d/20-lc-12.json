@@ -1,0 +1,726 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2024-175": {
+   "label": "Lei Complementar nº 175, de 2024",
+   "title": "Altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2024-07-03",
+   "published": "2024-07-04",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei175_2024_34757.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-177": {
+   "label": "Lei Complementar nº 177, de 2024",
+   "title": "Altera a Lei Complementar nº 171, de 21 de dezembro de 2023, que institui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua respectiva estrutura de governança.",
+   "kind": "law",
+   "enacted": "2024-08-27",
+   "published": "2024-08-28",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei177_2024_57157.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-178": {
+   "label": "Lei Complementar nº 178, de 2024",
+   "title": "Altera dispositivos da Lei Complementar Estadual nº 57, de 06 de julho de 2006.",
+   "kind": "law",
+   "enacted": "2024-08-28",
+   "published": "2024-08-29",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei178_2024_58767.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-179": {
+   "label": "Lei Complementar nº 179, de 2024",
+   "title": "Dispõe sobre a elevação à terceira entrância das comarcas de Ananindeua, Marabá e Santarém, no âmbito do Poder Judiciário do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2024-10-24",
+   "published": "2024-10-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113604_554d3e29.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-180": {
+   "label": "Lei Complementar nº 180, de 2024",
+   "title": "Altera a redação do caput e dos §§ 1º, 2º e 3º do art. 189 da Lei Estadual nº 5.008, de 10 de dezembro de 1981, que dispõe sobre o Código de Organização Judiciária do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-06",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei180_2024_61739.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-181": {
+   "label": "Lei Complementar nº 181, de 2024",
+   "title": "Altera a Lei Complementar Estadual nº 094, de 4 de abril de 2014.",
+   "kind": "law",
+   "enacted": "2024-11-06",
+   "published": "2024-11-07",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei181_2024_33714.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-182": {
+   "label": "Lei Complementar nº 182, de 2024",
+   "title": "Altera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.",
+   "kind": "law",
+   "enacted": "2024-11-18",
+   "published": "2024-11-19",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei182_2024_81665.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-184": {
+   "label": "Lei Complementar nº 184, de 2025",
+   "title": "Cria 10 (dez) cargos de Desembargador(a) na estrutura funcional do Poder Judiciário do Estado do Pará, altera o caput do art. 17 da Lei Estadual nº 5.008, de 10 de dezembro de 1981, para fixar o número de Desembargadores(as) que compõem o Tribunal de Justiça, na forma do art. 155 da Constituição do Estado do Pará.",
+   "kind": "law",
+   "enacted": "2025-01-31",
+   "published": "2025-02-03",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei184_2025_58374.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-185": {
+   "label": "Lei Complementar nº 185, de 2025",
+   "title": "Dispõe sobre a criação de cargos de Procurador de Justiça.",
+   "kind": "law",
+   "enacted": "2025-02-04",
+   "published": "2025-02-25",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei185_2025_32364.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-186": {
+   "label": "Lei Complementar nº 186, de 2025",
+   "title": "Altera dispositivos da Lei Complementar Estadual nº 78, de 28 de dezembro de 2011, que institui a Lei Orgânica da Administração Tributária do Estado do Pará e disciplina as carreiras que a integram.",
+   "kind": "law",
+   "enacted": "2025-03-19",
+   "published": "2025-03-20",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei186_2025_39492.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2024-175",
+   "short": "LC 175/2024",
+   "title": "Lei Complementar nº 175, de 2024",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei175_2024_34757.pdf",
+   "first_law": "lc-2024-175",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-04",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei175_2024_34757.pdf",
+     "sha256": "58f0980b6e44a352323dafa4555f3adbd9097ed51ae1495a95437a0a200dec47",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 175, DE 3 DE JULHO DE 2024.\nAltera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 07, de 25 de setembro de 1991, passa a vigorar com a seguinte redação:\n\"Art. 1º ............................................\nParágrafo único. ............................. ..........................................................\nV - ................................................... ..........................................................\nf) de educação escolar indígena, incluindo profissionais de apoio à educação, e assistência à saúde para comunidades indígenas; …………………..............................\nVI - greve de servidores públicos, quando declarada ilegal pelo órgão judicial competente ou quando não houver acordo quanto à manutenção de atividades necessárias, para evitar prejuízo irreparável; ..........................................................\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º-A A contratação temporária de docentes da Secretaria de Estado de Educação (SEDUC) terá o prazo máximo de 3 (três) anos, e poderá ser prorrogada até o último dia escolar do ano em que findar esse prazo.\"\nArt. 2º Os servidores temporários da Secretaria de Estado de Educação (SEDUC) poderão celebrar novo contrato de trabalho temporário, desde que seja observado o decurso do prazo de 30 (trinta) dias, contados do término do contrato temporário anteriormente celebrado.\nParágrafo único. Durante o decurso do prazo a que se refere o caput deste artigo, poderão ser assinados novos contratos temporários, cujas vigências somente terão início após o encerramento do interstício de 30 (trinta) dias entre os vínculos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 3 de julho de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.881, DE 04/07/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-07-04; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-177",
+   "short": "LC 177/2024",
+   "title": "Lei Complementar nº 177, de 2024",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei177_2024_57157.pdf",
+   "first_law": "lc-2024-177",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei177_2024_57157.pdf",
+     "sha256": "e7f36c1cf141e47fd5a9eacbc03a957845f9b8f054e5406e63508d5420078b80",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 177, DE 27 DE AGOSTO DE 2024.\nAltera a Lei Complementar nº 171, de 21 de dezembro de 2023, que institui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua respectiva estrutura de governança.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 171, de 21 de dezembro de 2023, passa a vigorar com a seguinte redação:\n\"Art. 5º ..................................................... ..................................................................\nV - Câmaras Temáticas.\nParágrafo único. ...................................... ..................................................................\nIII - a criação e o funcionamento das Câmaras Temáticas, permanentes ou temporárias, aos quais poderão ser delegados, pelo Colegiado Microrregional, poderes deliberativos sobre temas específicos a subgrupo de Municípios. ..................................................................\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º ...................................................... .................................................................\nXIV - aprovar a criação e o funcionamento de Câmaras Temáticas, permanentes ou temporários, aos quais poderão ser delegados poderes deliberativos sobre temas específicos a subgrupo de Municípios, nos termos inciso III do parágrafo único do art. 5º desta Lei Complementar. .................................................................\n"
+      },
+      "art-0013-a": {
+       "label": "Art. 13-A",
+       "kind": "article",
+       "text": "## Seção VI\n## Das Câmaras Temáticas\nArt. 13-A. As Câmaras Temáticas integram a estrutura de governança da Microrregião de Águas e Esgoto do Pará (MRAE), com poderes deliberativos sobre temas específicos ao\nsubgrupo\nde\nMunicípios\n"
+      },
+      "art-0022-a": {
+       "label": "Art. 22-A",
+       "kind": "article",
+       "text": "## integrantes,\n## com\n## a\n## finalidade\n## de\n## exercer descentralizadamente as atribuições do Colegiado Microrregional.\n## § 1º O Município que exerce influência econômica, social e administrativa predominantemente no subgrupo será denominado de Município Metrópole e terá reserva de voto de desempate nas deliberações da respectiva Câmara Temática.\n## § 2º O ato de criação da respectiva Câmara Temática deve dispor, no mínimo, sobre as atribuições delegadas, os Municípios integrantes, o Município Metrópole, o prazo de funcionamento, o número total de votos e o voto equivalente de cada integrante.\n## § 3º O Estado do Pará deve ter entre 30% (trinta por cento) e 35% (trinta e cinco por cento) do número total de votos, sendo que cada Município terá direito a, no mínimo, 1 (um) voto na Câmara Temática, e o Município Metrópole terá o voto de qualidade.\n## § 4º O funcionamento das Câmaras Temáticas será disciplinado em resolução específica, aprovada pelos seus integrantes, aplicando-se, no que couber, as demais disposições relativas ao Colegiado Microrregional, constantes desta Lei Complementar e do Regimento Interno da Microrregião de Águas e Esgoto do Pará (MRAE). ..................................................................\nArt. 22-A. Fica criada a Câmara Temática Metropolitana de Belém e Região, com atribuição deliberativa, em caráter permanente, sendo a Capital considerada como Município Metrópole, a ser regulamentada, no prazo de até 180 (cento e oitenta) dias, nos termos do art. 13-A desta Lei Complementar.\n§ 1º As atribuições previstas no art. 7º desta Lei Complementar serão exercidas exclusivamente pela Câmara Temática Metropolitana de Belém e Região em relação aos interesses comuns dos Municípios que a integram.\n§ 2º Nos Municípios integrantes da Câmara Temática Metropolitana de Belém e Região, onde haja Agência Reguladora Municipal criada e instalada nos 12 (doze) meses anteriores à vigência desta Lei Complementar, a regulação e a fiscalização dos serviços serão exercidas dentro da área de sua jurisdição, em regime de cooperação com a Agência de Regulação e Controle de Serviços Públicos do Estado do Pará (ARCONPA), mediante acordo ou convênio de cooperação técnica que disponha sobre a atuação conjunta. ................................................................\"\nArt. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 27 de agosto de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.941, DE 28/08/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-08-28; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-178",
+   "short": "LC 178/2024",
+   "title": "Lei Complementar nº 178, de 2024 (Altera dispositivos da Lei Complementar Estadual nº 57, de 06 de julho de 2006.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei178_2024_58767.pdf",
+   "first_law": "lc-2024-178",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei178_2024_58767.pdf",
+     "sha256": "9a25aa5f1a8afae79a20e4a7000f52e9d15b10ac3f8804b7c84b227d15dbd7dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 178, DE 28 DE AGOSTO DE 2024.\nAltera dispositivos da Lei Complementar Estadual nº 57, de 06 de julho de 2006.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso III do art. 75 da Lei Complementar Estadual nº 57, de 06 de julho de 2006, passa a vigorar com a seguinte Redação:\n\"Art. 75. ........................................................ ......................................................................\nIII - terceira entrância, que constitui a entrância mais elevada, correspondente às Promotorias de Justiça de Belém, Ananindeua, Santarém e Marabá.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 223 da Lei Complementar Estadual nº 57, de 06 de julho de 2006, passa a vigorar com a seguinte Redação:\n\"Art. 223. As Promotorias de Justiça do interior são classificadas em primeira e segunda entrâncias de acordo com os Anexos II, III e IV desta Lei Complementar, e, as de Belém, Ananindeua, Santarém e Marabá, são classificadas em terceira entrância ou entrância final.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam excluídas as Promotorias de Justiça de Ananindeua, Santarém e Marabá da relação de Promotorias de Justiça de Segunda Entrância constantes do Anexo II da Lei Complementar Estadual nº 57, de 06 de julho de 2006, cujos quantitativos de cargos passam a integrar o Anexo I da referida Lei Complementar vinculados às Promotorias de Justiça de Terceira Entrância.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de agosto de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.942, DE 29/08/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-08-29; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-179",
+   "short": "LC 179/2024",
+   "title": "Lei Complementar nº 179, de 2024 (Dispõe sobre a elevação à terceira entrância das comarcas de Ananindeua, Marabá e Santarém, no âmbito do Poder Judiciário do Estado do Pará.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113604_554d3e29.pdf",
+   "first_law": "lc-2024-179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260929113604_554d3e29.pdf",
+     "sha256": "1437ae1b8fa9007e6f80c540a1f25e97b2b5e89478ba3ee636564d3fd6c255d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 179, DE 24 DE OUTUBRO DE 2024.\nDispõe sobre a elevação à terceira entrância das comarcas de Ananindeua, Marabá e Santarém, no âmbito do Poder Judiciário do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a elevação à terceira entrância das comarcas de Ananindeua, Marabá e Santarém, no âmbito do Poder Judiciário do Estado do Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DA COMARCA DE ANANINDEUA\nArt. 2º A Comarca de Ananindeua fica elevada à terceira entrância, no âmbito do Poder Judiciário do Estado do Pará.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam criadas as seguintes unidades administrativas no Fórum da Comarca de Ananindeua:\nI - de apoio indireto à atividade judicante:\na) Secretaria do Fórum;\nII - de apoio direto à atividade judicante:\na) Central de Mandados; e\nb) Serviço de Bens Apreendidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para atender à elevação da Comarca de Ananindeua à terceira entrância, ficam transformados 18 (dezoito) cargos de Juiz(a) de Direito de 2ª Entrância em Juiz(a) de Direito de 3ª Entrância.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para atender ao funcionamento das unidades administrativas mencionadas no art. 3º desta Lei, ficam criados:\nI - um cargo em comissão de Secretário(a) de Fórum, referência CJS-3, ocupado, preferencialmente, por servidor(a) efetivo(a);\nII - um cargo em comissão de Coordenador(a) da Central de Mandados, referência CJS- 3, privativo de servidor(a) efetivo(a); e\nIII - uma função gratificada de Chefe do Serviço de Bens Apreendidos, referência FG-2.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA COMARCA DE MARABÁ\nArt. 6º A Comarca de Marabá fica elevada à terceira entrância, no âmbito do Poder Judiciário do Estado do Pará.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Ficam criadas as seguintes unidades administrativas no Fórum da Comarca de Marabá:\nI - de apoio indireto à atividade judicante:\na) Secretaria do Fórum;\nII - de apoio direto à atividade judicante:\na) Central de Mandados; e\nb) Serviço de Bens Apreendidos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Para atender à elevação da Comarca de Marabá à terceira entrância, ficam transformados 11 (onze) cargos de Juiz(a) de Direito de 2ª Entrância em Juiz(a) de Direito de 3ª Entrância.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Para atender ao funcionamento das unidades administrativas mencionadas no art. 7º desta Lei, ficam criados:\nI - um cargo em comissão de Secretário(a) de Fórum, referência CJS-3, ocupado, preferencialmente, por servidor(a) efetivo(a);\nII - um cargo em comissão de Coordenador(a) da Central de Mandados, referência CJS- 3, privativo de servidor(a) efetivo(a); e\nIII - uma função gratificada de Chefe do Serviço de Bens Apreendidos, referência FG-2.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA COMARCA DE SANTARÉM\nArt. 10. A Comarca de Santarém fica elevada à terceira entrância no âmbito do Poder Judiciário do Estado do Pará.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Ficam criadas as seguintes unidades administrativas no Fórum da Comarca de Santarém:\nI - de apoio indireto à atividade judicante:\na) Secretaria do Fórum;\nII - de apoio direto à atividade judicante:\na) Central de Mandados; e\nb) Serviço de Bens Apreendidos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Para atender à elevação da Comarca de Santarém à terceira entrância, ficam transformados 14 (quatorze) cargos de Juiz(a) de Direito de 2ª Entrância em Juiz(a) de Direito de 3ª Entrância.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Para atender ao funcionamento das unidades administrativas mencionadas no art. 11 desta Lei, ficam criados:\nI - um cargo em comissão de Secretário(a) de Fórum, referência CJS-3, ocupado, preferencialmente, por servidor(a) efetivo(a);\nII - um cargo em comissão de Coordenador(a) da Central de Mandados, referência CJS- 3, privativo de servidor(a) efetivo(a); e\nIII - uma função gratificada de Chefe do Serviço de Bens Apreendidos, referência FG-2.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DISPOSIÇÕES FINAIS\nArt. 14. Os cargos de Juiz(a) de Direito de 3ª Entrância previstos na presente Lei, a partir da conversão de cargos de Juiz(a) de Direito de 2ª Entrância em virtude da elevação das respectivas comarcas, permanecerão com seus ocupantes até a vacância, ocasião em que deverão ser preenchidos observando os critérios de provimento em vigor no TJPA.\nParágrafo único. Os(As) ocupantes dos cargos de Juiz de Direito elevados pela presente Lei permanecerão como Juízes(as) de Direito de 2ª Entrância até a respectiva promoção, fazendo jus ao recebimento de diferença de entrância enquanto perdurar a situação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. As despesas oriundas da execução desta Lei correrão por conta das dotações orçamentárias do Poder Judiciário do Estado do Pará, com observância do disposto no art. 169 da Constituição Federal de 1988 e na Lei Complementar nº 101, de 4 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei Complementar entra em vigor na data de sua publicação e seus efeitos não se aplicam às vagas referentes aos editais em curso, ainda que revogados ou republicados por qualquer motivo.\nPALÁCIO DO GOVERNO, 24 de outubro de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.008, DE 25/10/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-10-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-180",
+   "short": "LC 180/2024",
+   "title": "Lei Complementar nº 180, de 2024",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei180_2024_61739.pdf",
+   "first_law": "lc-2024-180",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-06",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei180_2024_61739.pdf",
+     "sha256": "186d4f5d3960750d8c5e3c5426331175709e908ec76dbd91d3cbd3f351998fdc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 180, DE 5 DE NOVEMBRO DE 2024.\nAltera a redação do caput e dos §§ 1º, 2º e 3º do art. 189 da Lei Estadual nº 5.008, de 10 de dezembro de 1981, que dispõe sobre o Código de Organização Judiciária do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a redação do caput e dos §§ 1º, 2º e 3º do art. 189, da Lei Estadual nº 5.008, de 10 de dezembro de 1981, que dispõe sobre o Código de Organização Judiciária do Estado do Pará, passando a vigorar com a seguinte redação:\n\"Art. 189. Ao provimento inicial de Comarca ou Vara e à promoção precederá a remoção, providenciando-se os anúncios previstos no § 2º deste artigo.\n§ 1º Havendo mais de um interessado na remoção, terá preferência o mais antigo, salvo motivo de interesse público, declarado por voto da maioria absoluta dos membros do Pleno do Tribunal, exigindo o prazo mínimo de 06 (seis) meses de efetivo exercício na Vara de origem.\n§ 2º Os pedidos de remoção deverão ser dirigidos ao Presidente do Tribunal, dentro do prazo improrrogável de 10 (dez) dias, contados da data da publicação no Diário de Justiça do ato que deu causa à vaga.\n§ 3º Encerrado o prazo, a relação dos candidatos será remetida ao Corregedor-Geral de Justiça e, com as informações deste aos Desembargadores, o Tribunal, na primeira sessão, fará a votação. .................................................................... .\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 5 de novembro de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.020, DE 06/11/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-11-06; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-181",
+   "short": "LC 181/2024",
+   "title": "Lei Complementar nº 181, de 2024 (Altera a Lei Complementar Estadual nº 094, de 4 de abril de 2014.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei181_2024_33714.pdf",
+   "first_law": "lc-2024-181",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-07",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei181_2024_33714.pdf",
+     "sha256": "2f802e94bc9f1d32708b0c60b1ca2eee2e3425c833a2959cec0dc9f079de08b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 181, DE 6 DE NOVEMBRO DE 2024.\nAltera a Lei Complementar Estadual nº 094, de 4 de abril de 2014.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 094, de 4 de abril de 2014, passa a vigorar com a seguinte redação:\n\"Art. 3º ..............................\nParágrafo único. A Gratificação de que trata o caput deste artigo integrará a remuneração e proventos dos Delegados de Polícia ativos e inativos para todos os efeitos legais e será paga à razão de 20% (vinte por cento) do vencimento-base do respectivo cargo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução da presente Lei Complementar correrão por conta de dotação orçamentária própria.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 6 de novembro de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.022, 07/11/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-11-07; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-182",
+   "short": "LC 182/2024",
+   "title": "Lei Complementar nº 182, de 2024 (Altera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei182_2024_81665.pdf",
+   "first_law": "lc-2024-182",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-19",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei182_2024_81665.pdf",
+     "sha256": "17f2d61b40142f403cad3a6ba27c4a348b5efe013a1e9af4214c2e53b7a2e172",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 182, DE 18 DE NOVEMBRO DE 2024.\nAltera dispositivos da Lei Complementar Estadual nº 057, de 6 de julho de 2006.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 24 e o inciso I do art. 25, da Lei Complementar Estadual nº 057, de 6 de julho de 2006, passam a vigorar com a seguinte redação:\n\"Art. 24. O Conselho Superior, órgão da Administração Superior e de Execução do Ministério Público, é constituído pelo Procurador-Geral de Justiça e pelo Corregedor Geral do Ministério Público, como membros natos, e por mais um quinto dos Procuradores de Justiça, como membros efetivos, eleitos na forma desta Lei Complementar.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. ....................................................\nI - para a determinação do número de vagas correspondente a um quinto do total dos Procuradores de Justiça, qualquer fração resultante será sempre arredondada para o número inteiro imediatamente superior.\"\nArt. 2º A implementação dos cargos de membros efetivos criados por esta Lei, será efetivada a partir do mandato a iniciar em 2025, não afetando os atuais mandatos.\nArt. 3º As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará (MPP), respeitado o limite total da despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o disposto no art. 169 da Constituição Federal, em conformidade com a disponibilidade orçamentário-financeira.\nArt. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 18 de novembro de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.037, DE 19/11/2024 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-11-19; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-184",
+   "short": "LC 184/2025",
+   "title": "Lei Complementar nº 184, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei184_2025_58374.pdf",
+   "first_law": "lc-2025-184",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-03",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei184_2025_58374.pdf",
+     "sha256": "a60f33d37163ebdb4f6048b4416cdc9ce41ed2b803e5f4e6c4b2eca3c1686671",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 184, DE 31 DE JANEIRO DE 2025.\nCria 10 (dez) cargos de Desembargador(a) na estrutura funcional do Poder Judiciário do Estado do Pará, altera o caput do art. 17 da Lei Estadual nº 5.008, de 10 de dezembro de 1981, para fixar o número de Desembargadores(as) que compõem o Tribunal de Justiça, na forma do art. 155 da Constituição do Estado do Pará.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados na estrutura funcional do Poder Judiciário do Estado do Pará 10 (dez) cargos adicionais de Desembargador(a), cujo provimento se dará na forma prevista nesta Lei Complementar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O provimento dos cargos de Desembargador(a) criados na presente Lei se dará da seguinte forma:\nI - 06 (seis) cargos de Desembargador(a) deverão ser providos de forma imediata, incluídos, dentre estes, os dois lugares destinados ao quinto constitucional previsto no art. 156 da Constituição do Estado do Pará; e\nII - os 04 (quatro) cargos de Desembargador(a) remanescentes serão providos a critério do Tribunal de Justiça do Estado do Pará, mediante prévia autorização por meio de Resolução do Tribunal Pleno, observados os pressupostos constitucionais e legais vigentes, bem como a disponibilidade financeira e orçamentária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cada cargo de Desembargador(a) criado na presente Lei contará com um gabinete com a seguinte estrutura funcional:\nI - 01 (um) Coordenador(a) de Gabinete, referência CJS-6;\nII - 03 (três) Assessores(as) de Desembargador(a), referência CJS-6;\nIII - 01 (um) Assessor(a) de Desembargador(a), referência CJS-6, privativo de ocupante do cargo efetivo de Analista Judiciário - Área/Especialidade: Direito; e\nIV - 02 (dois) Assistentes de Desembargador(a), referência CJI.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para atender à composição dos Gabinetes dos Desembargadores(as), indicada no art. 4º desta Lei, ficam criados, na estrutura funcional do Poder Judiciário do Estado do Pará:\nI - 10 (dez) cargos em comissão de Coordenador(a) de Gabinete, referência CJS-6, tendo como requisito para provimento a graduação em curso de nível superior;\nII - 30 (trinta) cargos em comissão de Assessor(a) de Desembargador(a), referência CJS-6, tendo como requisito para provimento a formação de Bacharel em Direito;\nIII - 10 (dez) cargos em comissão de Assessor(a) de Desembargador(a), referência CJS- 6, privativos de ocupantes do cargo efetivo de Analista Judiciário - Área/Especialidade: Direito; e\nIV - 20 (vinte) cargos em comissão de Assistente de Desembargador(a), referência CJI.\n§ 1º O provimento dos cargos em comissão criados neste artigo será imediato no quantitativo necessário para atender ao funcionamento dos gabinetes dos 06 (seis) cargos de Desembargador(a) providos na forma do inciso I do art. 2º desta Lei.\n§ 2º O provimento dos cargos em comissão restantes dependerá do provimento dos 04 (quatro) cargos de Desembargador(a) remanescentes, na forma do inciso II do art. 2º desta Lei, bem como de disponibilidade financeira e orçamentária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Lei Estadual nº 5.008, de 10 de dezembro de 1981, que dispõe sobre o Código de Organização Judiciária do Estado do Pará, passa a vigorar com as seguintes alterações:\n\"Art. 17. O Tribunal de Justiça, com jurisdição em todo o Estado e sede na Capital, compõe-se de 36 (trinta e seis) Desembargadores(as), elevando-se o número sucessivamente até 40 (quarenta), por meio de Resolução própria, observados os pressupostos constitucionais e legais vigentes. ....................................................................... ...................................................................... .\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Poder Judiciário do Estado do Pará, condicionada a prévia verificação da disponibilidade orçamentária e financeira anual do Tribunal de Justiça, com observância do disposto no art. 169 da Constituição Federal e na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 31 de janeiro de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.122, DE 03/02/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-02-03; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-185",
+   "short": "LC 185/2025",
+   "title": "Lei Complementar nº 185, de 2025 (Dispõe sobre a criação de cargos de Procurador de Justiça.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei185_2025_32364.pdf",
+   "first_law": "lc-2025-185",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-25",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei185_2025_32364.pdf",
+     "sha256": "390a1ef1365b9c2fa7f3c40a7898a724e0a3c9a4c7772cffdd67af9cd34ebc14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 185, DE 04 DE FEVEREIRO DE 2025.\nDispõe sobre a criação de cargos de Procurador de Justiça.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e seu Presidente, nos termos dos §§ 3º e 7º do art. 108, da Constituição do Estado do Pará, promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados, no âmbito do Ministério Público do Estado do Pará (MPPA), no segundo grau de jurisdição, o quantitativo de 10 (dez) cargos de Procurador de Justiça, cujo provimento se dará na forma prevista nesta Lei.\nParágrafo único. O provimento dos cargos de Procurador de Justiça, criados na presente Lei, se dará da seguinte forma:\nI - 6 (seis) cargos de Procurador de Justiça serão distribuídos e providos de forma imediata, por ato do Colégio de Procuradores de Justiça, por proposta do Procurador Geral de Justiça, no âmbito das Procuradorias de Justiça, de acordo com as necessidades da Instituição, observada a demanda de serviços e a relação proporcional cargo/população, prevista no art. 224 da Lei Complementar Estadual nº 057, de 6 de julho de 2006; e\nII - 4 (quatro) cargos de Procurador de Justiça remanescentes, serão distribuídos e providos de forma progressiva, por ato do Colégio de Procuradores de Justiça, por proposta do Procurador-Geral de Justiça, no âmbito das Procuradorias de Justiça, de acordo com as necessidades da Instituição, observada a demanda de serviços e a relação proporcional cargo/população, prevista no art. 224 da Lei Complementar Estadual nº 057, de 2006.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Anexo I - Quadro Geral de Cargos do Ministério Público\" da Lei Complementar Estadual nº 057, de 2006, com suas alterações posteriores, fica acrescido dos cargos ora criados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os cargos de Procurador de Justiça de que trata o art. 1º desta Lei, terão as mesmas atribuições e competências já definidas na Lei nº 8.625, de 12 de fevereiro de 1993, e Lei Complementar Estadual nº 057, de 2006, com suas alterações posteriores.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias do MPPA, respeitado o limite total da despesa com pessoal estabelecido na Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o disposto no art. 169 da Constituição Federal, observado o provimento progressivo dos cargos criados por esta Lei, em conformidade com a disponibilidade orçamentário- financeira.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO CABANAGEM,\nGABINETE\nDA PRESIDÊNCIA, EM 04 DE FEVEREIRO DE 2025.\nDEPUTADO FRANCISCO MELO (CHICÃO)\nPresidente da Assembleia Legislativa do Estado do Pará\nDOE Nº 36.145, DE 25/02/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-02-25; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-186",
+   "short": "LC 186/2025",
+   "title": "Lei Complementar nº 186, de 2025",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei186_2025_39492.pdf",
+   "first_law": "lc-2025-186",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-20",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei186_2025_39492.pdf",
+     "sha256": "61c7ee4b7f37592334ae85f09a5e7c6fff4b2901498d50562085953af9ba78c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 186, DE 19 DE MARÇO DE 2025.\nAltera dispositivos da Lei Complementar Estadual nº 78, de 28 de dezembro de 2011, que institui a Lei Orgânica da Administração Tributária do Estado do Pará e disciplina as carreiras que a integram.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 78, de 28 de dezembro de 2011, passa a vigorar com a seguinte redação:\n\"Art. 2º A Administração Tributária, instituição de caráter permanente e vinculada ao interesse público, como atividade essencial ao funcionamento do Estado, será exercida pela Secretaria de Estado da Fazenda (SEFA), responsável pela administração tributária estadual, e executada por servidores de carreiras específicas e exclusivas, nos termos do inciso XXII do caput do art. 37 da Constituição Federal. ..................................................................\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS COMPETÊNCIAS DA ADMINISTRAÇÃO TRIBUTÁRIA\nArt. 5º-A A administração tributária exerce, com exclusividade, o poder de polícia fiscal, que consiste na capacidade de disciplinar ou limitar o exercício de direitos, visando proteger os interesses coletivos.\n§ 1º O poder de polícia se exterioriza mediante a expedição de normas regulamentares, pela atividade de fiscalização e controle das atividades econômicas e sociais, bem como pela aplicação de sanções no âmbito dos processos administrativos tributários.\n§ 2º No desempenho do poder de polícia fiscal é assegurada à administração tributária ampla capacidade investigatória, podendo ter acesso às informações em relação aos bens, negócios ou atividades de terceiros, a serem prestadas pelos sujeitos elencados no art. 197 da Lei Federal nº 5.172, de 25 de outubro de 1966, respeitadas a proteção de dados sensíveis e o sigilo das informações, nos termos das legislações específicas. .................................................................\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Administração Tributária, exceto no que se refere o inciso VI do art. 6º desta Lei Complementar, será dirigida pelo Subsecretário da Administração Tributária, nomeado pelo Chefe do Poder Executivo Estadual. ................................................................\n§ 5º Poderá ocupar o cargo de Subsecretário da Administração Tributária o Auditor Fiscal de Receitas Estaduais que cumprir os seguintes requisitos obrigatórios:\nI - ter mais de 10 (dez) anos de efetivo exercício no cargo; e\nII - ter ocupado, por 4 (quatro) anos, contínuos ou não, cargo em comissão e funções gratificadas inerentes aos órgãos de administração tributária. ................................................................\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. ................................................... ................................................................\nVII - pagamento das verbas previstas no art. 35-A desta Lei Complementar, conforme disponibilidade financeira e orçamentária do fundo.\n§ 1º Os recursos do Fundo de Investimento Permanente da Administração Tributária do Estado do Pará (FIPAT) poderão ser destinados a despesas de custeio da Secretaria de Estado da Fazenda, inclusive para o pagamento das verbas previstas no inciso VII do caput deste artigo, excetuadas as despesas referentes a pagamento de pessoal e encargos sociais.\n§ 2º Fica assegurado o mínimo de 30% (trinta por cento) dos recursos do Fundo de Investimento Permanente da Administração Tributária do Estado do Pará (FIPAT), para as despesas de investimentos, desenvolvimento e aperfeiçoamento dos servidores das carreiras previstas nesta Lei Complementar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. .................................................... .................................................................\nVIII - 5% (cinco por cento) do produto da arrecadação anual da Taxa de Controle, Acompanhamento e Fiscalização das Atividades de Pesquisa, Lavra, Exploração e Aproveitamento de Recursos Minerários (TFRM), prevista na Lei Estadual nº 7.591, de 28 de dezembro de 2011. ..................................................................\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. ..................................................... ..................................................................\nVIII - 3 (três) Auditores Fiscais de Receitas Estaduais, com tempo de efetivo exercício no cargo igual ou superior a 5 (cinco) anos; e IX - 3 (três) Fiscais de Receitas Estaduais, com tempo de efetivo exercício no cargo igual ou superior a 5 (cinco) anos. ...................................................................\n§ 4º É vedado aos titulares das diretorias executivas das entidades de classes concorrerem a eleição para membro do Conselho Superior da Administração Tributária do Estado do Pará (CONSAT).\n§ 5º É vedado aos ocupantes dos cargos de Secretário de Estado da Fazenda, de Subsecretário da Administração Tributária e de cargos em comissão de direção e coordenação concorrerem a eleição para membro do Conselho Superior da Administração Tributária do Estado do Pará (CONSAT). .................................................................\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. .................................................... .................................................................\nVI - manter monitoramento permanente sobre o quantitativo do quadro de pessoal ativo na Administração Tributária, e realizar estudo sobre lotação mínima e ideal; .................................................................\nXI - acompanhar o ingresso das receitas e a execução das despesas do Fundo de Investimento Permanente da Administração Tributária Estadual (FIPAT);\nXII - regulamentar os termos, os critérios e as condições sobre a remoção dos servidores da Administração Tributária prevista no art. 54 desta Lei Complementar;\nXIII - apreciar os recursos de que trata os §§ 3º e 5º do art. 54 desta Lei Complementar.\nParágrafo único. Incumbirá ao Conselho Superior da Administração Tributária do Estado do Pará (CONSAT), com base no estudo de que trata o inciso VI do caput deste artigo, solicitar ao Secretário de Estado da Fazenda a realização de concurso público para ingresso nos cargos das carreiras da administração tributária.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. ..................................................... ..................................................................\n§ 2º .......................................................... .................................................................\nI - acima de 7 (sete) anos para direção do Tribunal Administrativo de Recursos Fazendários (TARF);\nII - acima de 5 (cinco) anos para os cargos em comissão de diretoria; .................................................................\n§ 5º Os ocupantes dos cargos em comissão previstos no inciso I do caput deste artigo, exceto o de Subsecretário de Administração Tributária, serão escolhidos pelo Secretário de Estado da Fazenda e encaminhados ao Chefe do Poder Executivo para nomeação.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Compete ao Subsecretário da Administração Tributária:\nI - dirigir a Administração Tributária, exceto no que se refere às competências previstas no inciso VI do art. 6º desta Lei Complementar; .................................................................\n"
+      },
+      "art-0023-a": {
+       "label": "Art. 23-A",
+       "kind": "article",
+       "text": "Art. 23-A. As atividades dos servidores da administração tributária do Estado do Pará poderão ser executadas à distância, em local diverso das dependências físicas da unidade de trabalho de lotação do servidor, de forma remota, na modalidade de trabalho híbrido.\nParágrafo único. As atividades executadas na modalidade de trabalho híbrido de que trata o caput deste artigo serão regulamentadas em ato do Secretário da Fazenda.\n"
+      },
+      "art-0023-b": {
+       "label": "Art. 23-B",
+       "kind": "article",
+       "text": "Art. 23-B. As atividades dos servidores da Administração Tributária do Estado do Pará em unidades de funcionamento ininterrupto (24 horas por dia, 7 dias por semana), executadas em escalas de revezamento, cumprirão, no somatório dos plantões trabalhados, carga horária equivalente à estabelecida para atividades desenvolvidas em regime regular.\nParágrafo único. As atividades executadas na modalidade de escalas de revezamento de que trata o caput deste artigo serão regulamentadas em ato do Secretário da Fazenda.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. .................................................... .................................................................\nVII - progressão funcional: deslocamento funcional de servidor, entre referências na mesma classe;\nVII-A - promoção funcional: deslocamento funcional de servidor, entre classes no mesmo cargo; .................................................................\n"
+      },
+      "art-0035-a": {
+       "label": "Art. 35-A",
+       "kind": "article",
+       "text": "Art. 35-A. Em razão da demanda extraordinária de trabalho exigida para o cumprimento de metas de incremento na arrecadação tributária superiores ao previsto na Lei Orçamentária Anual, os servidores ativos das carreiras de que trata esta Lei Complementar perceberão verba compensatória, de natureza indenizatória, para fazer face aos gastos complementares com alimentação, uso de veículo próprio ou deslocamento.\n§ 1º O pagamento da vantagem a que se refere este artigo será em cotas cujo valor unitário será auferido na forma do § 1º do art. 36 desta Lei Complementar, com valor máximo de 900 (novecentas) cotas por trimestre, observada a disponibilidade financeira e orçamentária do Fundo de Investimento Permanente da Administração Tributária do Estado do Pará (FIPAT).\n§ 2º As metas de que trata o caput serão fixadas em ato do Secretário da Fazenda, observados critérios estatísticos e externalidades de ordem legal, judicial, econômica e outras, além das reavaliações de meta realizadas ao decorrer do ano.\n§ 3º Para a percepção da verba compensatória no montante máximo previsto no § 1º deste artigo, será exigido o incremento da arrecadação tributária em percentual mínimo de 8% (oito por cento) acima da estimativa fixada na Lei Orçamentária Anual.\n§ 4º A verba a que se refere este artigo será paga trimestralmente a todos os servidores ativos, exceto aqueles que se encontrem afastados voluntariamente aguardando aposentadoria.\n§ 5º O cumprimento das metas previstas no caput deste artigo será avaliado trimestralmente e embasará o pagamento da verba compensatória subsequente.\n§ 6º A verba de que trata o caput deste artigo será regulamentada em ato do Poder Executivo, com efeitos financeiros a partir de 1º de janeiro de 2025. .................................................................\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. O desenvolvimento nas carreiras é a evolução nas classes e referências salariais, por meio dos mecanismos de progressão ou promoção, a partir do efetivo exercício no cargo. ................................................................\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. A progressão e a promoção funcionais visam incentivar a melhoria de desempenho de servidores estáveis no exercício das suas atribuições, a mobilidade nas respectivas carreiras e a decorrente melhoria salarial, observados os critérios definidos nesta Lei Complementar e em regulamento próprio.\n§ 1º As progressões e promoções obedecerão, alternadamente, aos critérios de antiguidade e merecimento.\n§ 2º As progressões e promoções por antiguidade e merecimento serão apreciadas pelo Conselho Superior da Administração Tributária, que atuará quando provocado.\n§ 3º As progressões e promoções por antiguidade dependem unicamente do decurso do tempo de efetivo exercício de 2 (dois) anos para avançar à referência ou classe imediatamente superior àquela a qual pertence.\n§ 4º A progressão e promoção por merecimento obedecerão a critérios de ordem objetiva, considerando-se a conduta, desempenho no exercício do cargo, presteza, frequência, experiência e aproveitamento em eventos de capacitação e de aperfeiçoamento oferecidos ou reconhecidos pela Administração Tributária, sem prejuízo de outros critérios previstos em lei.\n§ 5º Nas progressões ou promoção por merecimento o servidor deverá atingir a pontuação mínima estabelecida no Sistema de Avaliação de Desempenho para avançar à referência ou classe imediatamente superior àquela a qual pertence.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. O servidor que não estiver no exercício do cargo não concorrerá à promoção e progressão, salvo as hipóteses de efetivo exercício.\n§ 1º São hipóteses de efetivo exercício, para efeito do que dispõe este artigo aquelas dispostas no art. 8º da Lei Estadual nº 9.156, de 23 de dezembro de 2020.\n§ 2º O servidor em qualquer das hipóteses listadas como efetivo exercício será habilitado à progressão e promoção:\nI - pelo critério antiguidade, desde que cumprido o interstício definido no § 3º do art. 39 desta Lei Complementar;\nII - pelo critério merecimento, aplicando-se a média geral do cargo, na hipótese em que o servidor não possa ser individualmente avaliado ou não tenha completado o tempo mínimo definido em regulamento para efeito de avaliação de desempenho.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Para efeito de promoção e progressão por antiguidade considera-se o tempo de efetivo exercício no cargo, na forma da lei.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Por ocasião da primeira progressão por merecimento serão consideradas as avaliações de desempenho realizadas no estágio probatório.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Os procedimentos para a avaliação de desempenho, necessários à progressão e promoção por merecimento, serão estabelecidos por ato do Chefe do Poder Executivo Estadual. .................................................................\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. ....................................................\nI - comissão específica de avaliação funcional, que emitirá parecer conclusivo nos processos de avaliação, garantidos a ampla defesa e o contraditório; ................................................................\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. ...................................................\nI - ........................................................... ................................................................\nb) mediante permuta, por meio do banco de permuta previsto no art. 56-A desta Lei complementar; ................................................................\n§ 4º Não poderá solicitar permuta o servidor lotado na unidade em período inferior a 2 (dois) anos.\n§ 5º A permuta de que trata a alínea \"b\" do inciso I do caput deste artigo poderá ser indeferida pelo titular da Secretaria da Fazenda mediante demonstração de prejuízo ao serviço público, com direito de recurso ao Conselho Superior da Administração Tributária do Estado do Pará (CONSAT).\n§ 6º Antes de nomear novos concursados, a Secretaria de Estado da Fazenda promoverá concurso de remoção entre os servidores das Carreiras da Administração Tributária do Estado Pará. .................................................................\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. A remoção que trata o art. 54 desta Lei Complementar dar-se-á por intermédio de ato do Secretário de Estado da Fazenda, cabendo ao Conselho Superior da Administração Tributária do Estado do Pará (CONSAT), a sua regulamentação, observadas as regras estabelecidas nesta Lei Complementar e na Lei Estadual nº 5.810, de 1994.\n"
+      },
+      "art-0056-a": {
+       "label": "Art. 56-A",
+       "kind": "article",
+       "text": "Art. 56-A. Fica instituído o Banco de Permuta para os servidores estáveis das Carreiras da Administração Tributária, cabendo ao Conselho Superior da Administração Tributária do Estado do Pará (CONSAT) a sua regulamentação. ................................................................. .\"\nArt. 2º Revogam-se os dispositivos:\nI - da Lei Complementar Estadual nº 78, de 28 de dezembro de 2011, relacionados a seguir:\na) parágrafo único do art. 2º;\nb) os §§ 1º a 4º do art. 7º;\nc) o parágrafo único do art. 14;\nd) os §§ 3º e 6º do art. 18;\ne) os incisos IV, V e VII do art. 19;\nf) o § 6º do art. 39;\ng) o parágrafo único do art. 42;\nh) o parágrafo único do art. 57.\nII - a Lei Estadual nº 8.333, de 29 de dezembro de 2015.\nArt. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 19 de março de 2025.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 36.165, DE 20/03/2025.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2025-03-20; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}

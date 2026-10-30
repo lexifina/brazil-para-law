@@ -1,0 +1,713 @@
+{
+ "country": {
+  "code": "BR-PA",
+  "name": "Pará",
+  "slug": "brazil-para",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado do Pará (Banco de Leis)",
+   "email": "bancodeleis@alepa.pa.gov.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. Pará laws almost always say \"Esta Lei entra em vigor na data de sua publicação\"; this record dates the Constituição's text in force by the latest alteration its notes cite.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Banco de Leis da Assembleia Legislativa do Estado do Pará (ALEPA): the PDF of each act",
+   "url": "https://bancodeleis.alepa.pa.gov.br/index.php",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Banco de Leis, Assembleia Legislativa do Estado do Pará, bancodeleis.alepa.pa.gov.br. Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2023-165": {
+   "label": "Lei Complementar nº 165, de 2023",
+   "title": "Altera a Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, que dispõe sobre a organização básica e fixa o efetivo da Polícia Militar do Pará (PMPA); altera a Lei Complementar Estadual nº 142, de 16 de dezembro de 2021, que institui o Sistema de Proteção Social dos Militares do Estado do Pará; e cria e extingue cargos na estrutura da Polícia Militar do Pará (PMPA).",
+   "kind": "law",
+   "enacted": "2023-04-28",
+   "published": "2023-05-02",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei165_2023_54342.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-166": {
+   "label": "Lei Complementar nº 166, de 2023",
+   "title": "Revoga a Lei Complementar Estadual nº 06, de 27 de fevereiro de 1991.",
+   "kind": "law",
+   "enacted": "2023-07-06",
+   "published": "2023-07-07",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei166_2023_82991.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-167": {
+   "label": "Lei Complementar nº 167, de 2023",
+   "title": "Altera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-04",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei167_2023_13661.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-168": {
+   "label": "Lei Complementar nº 168, de 2023",
+   "title": "Dispõe sobre a concessão de reajuste do vencimento base dos cargos de provimento efetivo que compõem os quadros de Agente da Autoridade e de Técnicos de Polícia e os cargos mencionados no art. 106 da Lei Complementar Estadual nº 22, de 15 de março de 1994.",
+   "kind": "law",
+   "enacted": "2023-09-04",
+   "published": "2023-09-05",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei168_2023_71365.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-169": {
+   "label": "Lei Complementar nº 169, de 2023",
+   "title": "Altera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus membros.",
+   "kind": "law",
+   "enacted": "2023-10-02",
+   "published": "2023-10-03",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei169_2023_49292.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-170": {
+   "label": "Lei Complementar nº 170, de 2023",
+   "title": "Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2023-12-18",
+   "published": "2023-12-19",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei170_2023_13539.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-171": {
+   "label": "Lei Complementar nº 171, de 2023",
+   "title": "Institui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua estrutura de governança.",
+   "kind": "law",
+   "enacted": "2023-12-21",
+   "published": "2023-12-21",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei171_2023_51275.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-172": {
+   "label": "Lei Complementar nº 172, de 2024",
+   "title": "Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.",
+   "kind": "law",
+   "enacted": "2024-01-05",
+   "published": "2024-01-08",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei172_2024_42136.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-173": {
+   "label": "Lei Complementar nº 173, de 2024",
+   "title": "Altera dispositivos da Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).",
+   "kind": "law",
+   "enacted": "2024-04-08",
+   "published": "2024-04-09",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei173_2024_42316.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-174": {
+   "label": "Lei Complementar nº 174, de 2024",
+   "title": "Dispõe sobre a elevação de Entrância das Promotorias de Justiça de Ananindeua, Santarém e Marabá.",
+   "kind": "law",
+   "enacted": "2024-06-25",
+   "published": "2024-06-26",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei174_2024_64914.pdf",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2023-165",
+   "short": "LC 165/2023",
+   "title": "Lei Complementar nº 165, de 2023",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei165_2023_54342.pdf",
+   "first_law": "lc-2023-165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-02",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei165_2023_54342.pdf",
+     "sha256": "eccc06b0e99e1fae30604bfb6bfae561658f2bb09179088955e612fbe3f4d448",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 165, DE 28 DE ABRIL DE 2023.\nAltera a Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, que dispõe sobre a organização básica e fixa o efetivo da Polícia Militar do Pará (PMPA); altera a Lei Complementar Estadual nº 142, de 16 de dezembro de 2021, que institui o Sistema de Proteção Social dos Militares do Estado do Pará; e cria e extingue cargos na estrutura da Polícia Militar do Pará (PMPA).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 053, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 43. O efetivo da Polícia Militar do Estado do Pará (PMPA) é fixado em 32.500 (trinta e dois mil e quinhentos) policiais militares, distribuídos nos Quadros, categorias, postos e graduações constantes no Anexo I desta Lei Complementar. ................................................................\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar Estadual nº 142, de 16 de dezembro de 2021, passa a vigorar com a seguinte redação:\n\"Art. 78. ................................................... .................................................................\nIX - assessoria militar e guarda na sede e unidades escolares da Secretaria de Estado de Educação (SEDUC); ou\nX - atuação em órgão da Administração direta e indireta que promovam políticas e ações de inclusão social, prevenção e enfrentamento à violência em territórios vulneráveis. ................................................................\n"
+      },
+      "art-0083": {
+       "label": "Art. 83",
+       "kind": "article",
+       "text": "Art. 83. O número máximo de militares convocados, nos termos do art. 78 desta Lei Complementar, não poderá exceder 10% (dez por cento) do efetivo fixado em lei. ...................................................................\"\nArt. 3º A Companhia Independente de Policiamento Escolar fica transformada em Batalhão de Policiamento Escolar, na forma do Anexo I desta Lei.\nParágrafo único. A unidade transformada na forma do caput deste artigo fica imediatamente ativada.\nArt. 4º Ficam criados 372 (trezentos e setenta e dois) cargos no âmbito da Polícia Militar do Pará (PMPA), na forma do Anexo II desta Lei Complementar, divididos nos seguintes postos:\nI - 1 (um) no posto de Tenente-Coronel QOPM;\nII - 1 (um) no posto de Major QOPM;\nIII - 4 (quatro) no posto de Capitão QOPM;\nIV - 5 (cinco) no posto de 1º Tenente QOPM;\nV - 6 (seis) no posto de 2º Tenente QOPM;\nVI - 1 (um) na graduação de Subtenente (QPMP-0);\nVII - 6 (seis) na graduação de 1º Sargento (QPMP-0);\nVIII - 19 (dezenove) na graduação de 2º Sargento (QPMP-0);\nIX - 67 (sessenta e sete) na graduação de 3º Sargento (QPMP-0);\nX - 109 (cento e nove) na graduação de Cabo (QPMP-0); e\nXI - 153 (cento e cinquenta e três) na graduação de Soldado (QPMP-0).\nArt. 5º Ficam criados 2 (dois) cargos comissionados no âmbito da Polícia Militar do Estado do Pará (PMPA), na forma do Anexo III desta Lei Complementar, conforme o seguinte:\nI - 1 (um) de Comandante de Batalhão (código GEP-DAS-011.4); e\nII - 1 (um) de Subcomandante de Batalhão (código GEP-DAS-011.3).\nArt. 6º Ficam extintos 2 (dois) cargos comissionados no âmbito da Polícia Militar do Pará (PMPA), na forma Anexo IV desta Lei Complementar, conforme o seguinte:\nI - 1 (um) de Comandante de Companhia Independente (código GEP-DAS-011.3); e\nII - 1 (um) de Subcomandante de Companhia Independente (código GEP-DAS-011.2).\nArt. 7º Ficam extintos 2 (dois) cargos no âmbito da Polícia Militar do Pará (PMPA), na forma do Anexo V desta Lei Complementar, divididos nos seguintes postos:\nI - 1 (um) no posto de Major QOPM; e\nII - 1 (um) no posto de Capitão QOPM.\nArt. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 28 de abril de 2023.\nHELDER BARBALHO\nGovernador do Estado\nANEXO I\nALTERA O ANEXO III DA LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006 UNIDADE TRANSFORMADA\nUNIDADE ANTERIOR\nUNIDADE POSTERIOR Companhia Independente de Policiamento Escolar\nBatalhão de Policiamento Escolar\nANEXO II\nALTERA O ANEXO I, ITEM 1, DA LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006 QUADRO DE POSTOS CRIADOS\nPOSTO/GRADUAÇÃO\nQUANTIDADE\nTenente-Coronel QOPM\n1\nMajor QOPM\n1\nCapitão QOPM\n4\n1º Tenente QOPM\n5\n2º Tenente QOPM\n6\nSubtenente (QPMP-0)\n1\n1º Sargento (QPMP-0)\n6\n2º Sargento (QPMP-0)\n19\n3º Sargento (QPMP-0)\n67\nCabo (QPMP-0)\n109\nSoldado (QPMP-0)\n153\nANEXO III\nALTERA O ANEXO II DA LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006 QUADRO DE CARGOS COMISSIONADOS CRIADOS\nCARGO\nPADRÃO\nQTD\nComandante de Batalhão\nGEP-DAS-011.4\n1\nSubcomandante de Batalhão\nGEP-DAS-011.3\n1\nANEXO IV\nALTERA O ANEXO II DA LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006 QUADRO DE CARGOS COMISSIONADOS EXTINTOS\nCARGO\nPADRÃO\nQTD\nComandante de Companhia Independente\nGEP-DAS-011.3\n1 Subcomandante de Companhia Independente\nGEP-DAS-011.2\n1\nANEXO V\nALTERA O ANEXO I, ITEM 1, DA LEI COMPLEMENTAR ESTADUAL Nº 053, DE 2006 QUADRO DE POSTOS EXTINTOS\nCARGO\nQUANTIDADE\nMajor QOPM\n1\nCapitão QOPM\n1\nDOE Nº 35.382, DE 02/05/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-05-02; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-166",
+   "short": "LC 166/2023",
+   "title": "Lei Complementar nº 166, de 2023 (Revoga a Lei Complementar Estadual nº 06, de 27 de fevereiro de 1991.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei166_2023_82991.pdf",
+   "first_law": "lc-2023-166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-07",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei166_2023_82991.pdf",
+     "sha256": "ea82886cb60f2394ea15cd4af82fe9828d26b23d631ae0f867576aded9f39729",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 166, DE 6 DE JULHO DE 2023*\nRevoga a Lei Complementar Estadual nº 06, de 27 de fevereiro de 1991.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Revoga-se a Lei Complementar Estadual nº 06, de 27 de fevereiro de 1991.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 6 de julho de 2023.\nHELDER BARBALHO\nGovernador do Estado\nde julho de 2023.\nDOE Nº 35.464, DE 07/07/2023 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-07-07; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-167",
+   "short": "LC 167/2023",
+   "title": "Lei Complementar nº 167, de 2023",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei167_2023_13661.pdf",
+   "first_law": "lc-2023-167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-04",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei167_2023_13661.pdf",
+     "sha256": "5821116185efb9663b04ed63471f8d1f9ae1e83e736d324b056de96fa828c864",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 167, DE 1º DE SETEMBRO DE 2023.\nAltera a Lei Complementar Estadual nº 07, de 25 de setembro de 1991, que regula o art. 36 da Constituição do Estado do Pará, dispondo sobre contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 07, de 25 de setembro de 1991, passa a vigorar com a seguinte redação:\n\"Art. 8º-A Os critérios de seleção e o prazo de contratação de servidores públicos temporários para atender necessidade de pessoal da educação escolar indígena serão objetos de legislação específica. ..................................................................\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 1o de setembro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.530, DE 04/09/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-09-04; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-168",
+   "short": "LC 168/2023",
+   "title": "Lei Complementar nº 168, de 2023",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei168_2023_71365.pdf",
+   "first_law": "lc-2023-168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-05",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei168_2023_71365.pdf",
+     "sha256": "d2209a2fa0b1e70165f28a78866507313677662bd059b87a134980bd12447576",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 168, DE 4 DE SETEMBRO DE 2023.\nDispõe sobre a concessão de reajuste do vencimento base dos cargos de provimento efetivo que compõem os quadros de Agente da Autoridade e de Técnicos de Polícia e os cargos mencionados no art. 106 da Lei Complementar Estadual nº 22, de 15 de março de 1994.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido reajuste de 15% (quinze por cento) sobre o vencimento base dos cargos de provimento efetivo de Investigador de Polícia e Escrivão de Polícia, que compõem o quadro de Agente da Autoridade Policial, de Papiloscopista, que compõe o quadro de Técnicos de Polícia e os previstos no art. 106 da Lei Complementar Estadual nº 22, de 15 de março de 1994, conforme Anexo Único desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As disposições desta Lei aplicam-se aos inativos e pensionistas, conforme as regras e forma de cálculo dos benefícios previdenciários abrangidos pela paridade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O reajuste concedido por esta Lei será compensado por ocasião de eventual revisão geral que venha a ser concedida aos servidores públicos estaduais no ano de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da aplicação desta Lei correrão por conta da dotação orçamentária prevista no Orçamento Fiscal e de Seguridade Social e observarão os limites impostos pela Lei Complementar Federal nº 101, de 4 de maio de 2000 e a capacidade orçamentária e financeira do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de agosto de 2023.\nPALÁCIO DO GOVERNO, 4 de setembro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nANEXO ÚNICO\nPOLÍCIA CIVIL DO ESTADO DO PARÁ - PC GRUPO POLÍCIA CIVIL CH: 30H\nCARGOS\nCL\nVENC.\nBASE\nG.E.\n(80%)\nGRAT.\nR.\nVIDA\n(100%)\nPOL.JUDIC.\n(70%)\nGRAT.\nEX.\n(70%)\nGRAT. T.\nINT.\n(70%)\nREM.\nTOTAL\nESCRIVÃO\nDE POLÍCIA\nINVESTIGADOR DE POLÍCIA\nPAPILOSCOPISTA\nA\n1.814,56 1.451,65 1.814,56 1.270,19\n1.270,19 1.270,19 8.891,35\nB\n1.905,30 1.524,24 1.905,30 1.333,71\n1.333,71 1.333,71 9.335,96\nC\n2.000,56 1.600,45 2.000,56 1.400,39\n1.400,39 1.400,39 9.802,76\nD\n2.100,59 1.680,47 2.100,59 1.470,41\n1.470,41 1.470,41 10.292,89\nCARGOS\nCL\nVENC.\nBASE\nGRAT.\nT. INT.\n(70%)\nGRAT.\nR. VIDA\n(100%)\nPOL.\nJUDIC.\n(70%)\nDED.\nEXC.\n(70%)\nREM.\nTOTAL\nESCRIVÃO\nDE POLÍCIA\nINVESTIGADOR\nDE POLÍCIA\nPAPILOSCOPISTA\nPERITO POLICIAL\nA\n1.814,56\n1.270,19\nB\n1.905,30\n1.333,71\nC\n2.000,56\n1.400,39\nD\n2.100,59\n1.470,41\nCARGOS\nREF.\nVENC.\nBASE\nCOMISSÁRIO DO INTERIOR (SEDE) S/S DELEGADO DISTRITAL S/S ESCRIVÃO DO INTERIOR S/S\n1\n1.761,34\nDOE Nº 35.531, DE 05/09/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-09-05; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-169",
+   "short": "LC 169/2023",
+   "title": "Lei Complementar nº 169, de 2023",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei169_2023_49292.pdf",
+   "first_law": "lc-2023-169",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-03",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei169_2023_49292.pdf",
+     "sha256": "798c0386329c0e6fd036206600eb411c83751a883ac65f01100939756744bae3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 169, DE 2 DE OUTUBRO DE 2023.\nAltera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus membros.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 11, inciso XXVI da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 11. .......................................................................\nXXVI - aprovar as normas de transparência dos dados públicos e de acesso à informação no âmbito da instituição;\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogado o inciso I do art. 27 da Lei Complementar nº 054, de 7 de fevereiro de 2006, com a consequente renumeração dos demais incisos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogado o § 2º do art. 27 da Lei Complementar nº 054, de 7 de fevereiro de 2006, passando o § 1º do mesmo dispositivo a ser denominado \"Parágrafo único\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogados os incisos II e III do § 2º do art. 39 da Lei Complementar nº 054, de 7 de fevereiro de 2006, com a consequente renumeração dos demais incisos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O § 1º do art. 45 da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 45. .......................................................................\n§ 1º Findo o prazo fixado no inciso I deste artigo e, havendo mais de um candidato à remoção a pedido, será removido o mais antigo na categoria e, ocorrendo empate, sucessivamente, o mais antigo na carreira, o mais idoso e o mais bem classificado no concurso para ingresso na Defensoria Pública, nos termos de resolução do Conselho Superior.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O art. 46 da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 46. ..............................................................\n§ 8º O membro da Defensoria Pública, quando exercer a acumulação em Defensorias Públicas distintas, perceberá indenização não excedente a 10% (dez por cento) de seu vencimento-base por cada unidade acumulada, conforme Resolução do Conselho Superior da Defensoria Pública.\n§ 9º O membro da Defensoria Pública fará jus à indenização, não excedente a 10% (dez por cento) de seu vencimento-base, a ser concedida quando desempenhar atividade extraordinária que exceda suas atribuições funcionais e sem prejuízo de sua atuação funcional, tais como a participação em grupo de trabalho, grupo de estudo, atuação perante a Justiça Eleitoral, conforme Resolução do Conselho Superior da Defensoria Pública.\n§ 9º-A O membro da Defensoria Pública fará jus à licença compensatória por acúmulo de acervo processual, procedimental ou administrativo, conforme Resolução a ser expedida pelo Conselho Superior da Defensoria Pública, que definirá a proporção e a forma de compensação.\n§ 9º-B Ao membro em efetivo exercício em Defensoria Pública de difícil provimento será atribuída indenização não excedente a 10% (dez por cento) de seu vencimento- base, conforme Resolução a ser expedida pelo Conselho Superior da Defensoria Pública.\n§ 9º-C O membro da Defensoria Pública faz jus a auxílio-saúde, destinado ao custeio de despesas com saúde, planos e/ou seguros de assistência médica e odontológica do beneficiário, nos limites estabelecidos em Resolução do Conselho Superior da Defensoria Pública.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A regulamentação do Conselho Superior a que se refere o art. 6º desta Lei observará disponibilidade orçamentária e financeira.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 2 de outubro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.562, DE 03/10/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-10-03; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-170",
+   "short": "LC 170/2023",
+   "title": "Lei Complementar nº 170, de 2023 (Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei170_2023_13539.pdf",
+   "first_law": "lc-2023-170",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-19",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei170_2023_13539.pdf",
+     "sha256": "014e9b5ce9b71349522dce0a38628388ba7c31bf420b962c2e6fd1ad3ade9f54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 170, DE 18 DE DEZEMBRO DE 2023.\nAltera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 131, de 16 de abril de 2020, passa a vigorar com a seguinte redação:\n\"Art. 3º Os contratos temporários de pessoal com fim de vigência entre 1º de dezembro de 2023 a 31 de janeiro de 2024, podem, a critério da Administração Pública Estadual, ser prorrogados excepcionalmente até 31 de janeiro de 2025.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 18 de dezembro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.650, DE 19/12/2023.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2023-12-19; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-171",
+   "short": "LC 171/2023",
+   "title": "Lei Complementar nº 171, de 2023 (Institui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua estrutura de governança.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei171_2023_51275.pdf",
+   "first_law": null,
+   "earlier_laws": [
+    "lc-2023-171"
+   ],
+   "versions": [
+    {
+     "from": "2024-08-28",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei171_2023_51275.pdf",
+     "sha256": "d90bac110828654324b647f5ddab204b12018c78051bcd2ae020c6cee7bbbe3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 171, DE 21 DE DEZEMBRO DE 2023.\nInstitui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua estrutura de governança.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DO OBJETO E DO ÂMBITO DE APLICAÇÃO\nArt. 1º Esta Lei Complementar institui a Microrregião de Águas e Esgoto do Pará (MRAE) e sua estrutura de governança.\n§ 1º O disposto nesta Lei Complementar aplica-se ao Estado do Pará e aos Municípios que integram a Microrregião de Águas e Esgoto do Pará (MRAE), bem como às pessoas físicas ou jurídicas, de direito público ou privado, que com ela se relacionem no que concerne às funções públicas de interesse comum previstas no art. 3º desta Lei Complementar.\n§ 2º Fica a Microrregião de Águas e Esgoto do Pará (MRAE) autorizada a celebrar convênio de cooperação de forma que a estrutura de regionalização possa beneficiar também os Municípios localizados em outros Estados, os quais terão prerrogativa de participação, voto e outros direitos e deveres equivalentes aos dos Municípios paraenses que integram a Microrregião de Águas e Esgoto do Pará (MRAE).\n§ 3º Para sua eficácia, o convênio de cooperação entre entes federados previsto no § 2º deste artigo deverá ser subscrito tanto pelos Municípios beneficiados como pelo Estado em cujo território se situem.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA MICRORREGIÃO DE ÁGUAS E ESGOTO (MRAE)\n## SEÇÃO I\n## DA INSTITUIÇÃO\nArt. 2º Fica a Microrregião de Águas e Esgoto do Pará (MRAE) constituída pelo Estado do Pará e pelos 144 (cento e quarenta e quatro) Municípios nele localizados.\n§ 1º A Microrregião de Águas e Esgoto do Pará (MRAE) possui natureza jurídica de autarquia intergovernamental de regime especial, com atribuições deliberativas, inclusive normativas, e personalidade jurídica de direito público.\n§ 2º A autarquia de que trata este artigo não possui estrutura administrativa ou orçamentária própria e exercerá sua atividade por meio derivado, mediante o auxílio da estrutura administrativa e orçamentária dos entes federativos que a integram ou com ela conveniados.\n§ 3º Integrarão a Microrregião de Águas e Esgoto do Pará (MRAE) os Municípios originados de incorporação, fusão ou desmembramento de Municípios que já a integram.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DAS FUNÇÕES PÚBLICAS DE INTERESSE COMUM\nArt. 3º São funções públicas de interesse comum da Microrregião de Águas e Esgoto do Pará (MRAE) o planejamento, a regulação, a fiscalização e a prestação, direta ou contratada, dos serviços públicos de abastecimento de água e de esgotamento sanitário.\nParágrafo único. No exercício das funções públicas de interesse comum mencionadas no caput deste artigo, a Microrregião de Águas e Esgoto do Pará (MRAE) deve assegurar:\nI - a manutenção e a instituição de mecanismos que garantam o atendimento da população dos Municípios com menores indicadores de renda;\nII - o cumprimento das metas de universalização previstas no Plano Nacional de Saneamento Básico (PLANSAB), especialmente as incorporadas pela legislação federal; e\nIII - tanto quanto possível, política de subsídios mediante a manutenção de tarifa uniforme para todos os Municípios que atualmente a praticam.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## DAS FINALIDADES\nArt. 4º A Microrregião de Águas e Esgoto do Pará (MRAE) tem por finalidade exercer as competências relativas à integração da organização, do planejamento e da execução de funções públicas previstas no art. 3º desta Lei Complementar em relação aos Municípios que a integram e a ela conveniados, dentre elas:\nI - aprovar objetivos, metas e prioridades de interesse regional, compatibilizando-os com os objetivos do Estado do Pará e dos Municípios, bem como fiscalizar e avaliar sua execução;\nII - apreciar planos, programas e projetos, públicos ou privados, relativos à realização de obras, empreendimentos e atividades que tenham impacto no território microrregional;\nIII - aprovar e encaminhar, em tempo útil, propostas para planos plurianuais, leis de diretrizes orçamentárias e leis orçamentárias anuais do Estado do Pará ou da União;\nIV - comunicar aos órgãos ou entidades federais que atuem no território da Microrregião de Águas e Esgoto do Pará (MRAE) as deliberações sobre os planos relacionados com os serviços por eles realizados.\nParágrafo único. A prestação de serviços públicos de abastecimento de água e de esgotamento sanitário deve observar plano elaborado pela Microrregião de Águas e Esgoto do Pará (MRAE) para o conjunto de Municípios atendidos, podendo haver plano para apenas uma parte do território microrregional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA GOVERNANÇA\n## SEÇÃO I\n## DA ESTRUTURA DE GOVERNANÇA\nArt. 5º Integram a estrutura de governança da Microrregião de Águas e Esgoto do Pará (MRAE):\nI - VETADO;\nII - o Comitê Técnico, composto por 8 (oito) representantes dos Municípios, eleitos pelos Municípios em assembleia do Colegiado Microrregional, e por 3 (três) representantes do Estado do Pará, designados pelo Governador;\nIII - o Conselho Participativo, composto por representantes da sociedade civil, sendo:\na) 5 (cinco) escolhidos pela Assembleia Legislativa;\nb) 7 (sete) eleitos pelos Municípios integrantes de cada Microrregião em assembleia do Colegiado Microrregional;\nc) 1 (um) escolhido pela Defensoria Pública do Estado do Pará;\nd) 1 (um) da Secretaria das Cidades e Integração Regional;\ne) 1 (um) representante da Universidade do Estado do Pará;\nf) VETADO;\ng) 1 (um) representante do Conselho Regional de Engenharia e Arquitetura (CREA/PA); e\nh) 1 (um) representante da Ordem dos Advogados do Brasil - Seção Pará (OAB/PA).\nIV - o Secretário-Geral, eleito na forma do § 2º do art. 13 desta Lei Complementar.\nV - Câmaras Temáticas.\nParágrafo único. O Regimento Interno da Microrregião de Águas e Esgoto do Pará (MRAE) disporá, dentre outras matérias, sobre:\nI - o funcionamento dos órgãos mencionados no caput deste artigo;\nII - a forma de eleição dos membros do Comitê Técnico e do Conselho Participativo, observando-se, quanto a este último, tanto quanto possível, o disposto no art. 47 da Lei Federal nº 11.445, de 5 de janeiro de 2007; e\nIII - a criação e o funcionamento das câmaras temáticas ou de outros órgãos, permanentes ou temporários, aos quais poderão ser delegados, pelo Colegiado Microrregional, poderes deliberativos sobre temas específicos a subgrupo de Municípios.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DO COLEGIADO MICRORREGIONAL\n## SUBSEÇÃO I\n## DAS DISPOSIÇÕES GERAIS\nArt. 6º O Colegiado Microrregional é a instância máxima da entidade intergovernamental e deliberará com a presença de representantes de entes da Federação que, somados, detenham pelo menos mais da metade do número total de votos do Colegiado, sendo que:\nI - o Estado do Pará terá número de votos equivalente a 40% (quarenta por cento) do número total de votos;\nII - cada Município terá, dentre os 60% (sessenta por cento) de votos restantes, número de votos proporcional à sua população; e\nIII - o número total de votos no Colegiado Microrregional é de 300 (trezentos).\n§ 1º No Colegiado Microrregional:\nI - os Municípios são representados pelos seus respectivos prefeitos ou, em suas ausências ou impedimentos, pela autoridade municipal por ele indicada, na forma e antecedência previstas no Regimento Interno; e\nII - o Estado do Pará é representado pelo Governador do Estado e, em suas ausências ou impedimentos, por agente público por ele designado.\n§ 2º Cada Município terá direito a, no mínimo, 1 (um) voto no Colegiado Microrregional.\n§ 3º As deliberações exigirão número de votos superior à metade do total de votos do Colegiado Microrregional, com exceção das matérias de que tratam os incisos IX, X e XII do caput do art. 7º desta Lei Complementar, cujas deliberações exigem número de votos equivalente a 3/5 (três quintos) do total de votos do Colegiado Microrregional.\n§ 4º O Regimento Interno poderá prever outras hipóteses de quórum qualificado.\n§ 5º Presidirá o Colegiado Microrregional o Governador do Estado ou, em suas ausências ou impedimentos, o agente público por ele designado, que passará automaticamente a representar o Estado do Pará no Colegiado Microrregional.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## SUBSEÇÃO II\n## DAS ATRIBUIÇÕES\nArt. 7º São atribuições do Colegiado Microrregional:\nI - instituir diretrizes sobre o planejamento, a organização e a execução de funções públicas de interesse comum, a serem observadas pelas administrações direta e indireta da própria autarquia microrregional ou de entes da Federação integrantes da Microrregião de Águas e Esgoto do Pará (MRAE) ou com ela conveniados;\nII - definir, mediante resolução, a forma da gestão administrativa da Microrregião de Águas e Esgoto do Pará (MRAE), podendo, por prazo certo, delegar o exercício de atribuições ou a execução de determinadas tarefas para órgãos ou entidades da estrutura administrativa do Estado do Pará ou de Municípios integrantes da Microrregião de Águas e Esgoto do Pará (MRAE) ou com ela conveniados;\nIII - autorizar Município integrante da Microrregião de Águas e Esgoto do Pará (MRAE) a participar, como convenente, de estruturas de prestação regionalizada de serviços públicos de abastecimento de água e de esgotamento sanitário de Estado limítrofe;\nIV - deliberar sobre assuntos de interesse regional, em matérias de maior relevância, nos termos do Regimento Interno;\nV - propor critérios de compensação financeira aos Municípios da Microrregião de Águas e Esgoto do Pará (MRAE) que suportem ônus decorrentes da execução de funções ou serviços públicos de interesse comum;\nVI - aprovar os planos microrregionais e, quando couber, os planos inter-municipais ou locais;\nVII - definir a entidade reguladora dos serviços públicos que integram funções públicas de interesse comum mencionadas no art. 3º desta Lei Complementar, a qual será responsável, inclusive, pelo cálculo de eventuais indenizações decorrentes de término de contratos;\nVIII - autorizar a prestação de serviços públicos de abastecimento de água e de esgotamento sanitário em áreas rurais, ou a elas assemelhadas, por entidade sem fins lucrativos;\nIX - autorizar Município a prestar isoladamente os serviços públicos de abastecimento de água e de esgotamento sanitário, ou atividade deles integrante, inclusive mediante a criação de órgão ou entidade de sua administração ou a celebração de contrato de concessão ou de ajuste vinculado à gestão associada de serviços públicos;\nX - delegar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, ou atividade deles integrante, em áreas urbanas ou rurais, inclusive mediante contrato originado de procedimento licitatório promovido, em cumprimento à deliberação do Colegiado Microrregional, por órgão ou entidade do Estado do Pará ou de Município integrado à Microrregião de Águas e Esgoto do Pará (MRAE);\nXI - aprovar as minutas de edital de licitação ou de contrato, previamente a processo licitatório para delegação da prestação de serviço público de abastecimento de água ou de esgotamento sanitário, ou de atividade dele integrante, nas hipóteses dos incisos IX e X do caput deste artigo;\nXII - elaborar e alterar o Regimento Interno da Microrregião de Águas e Esgoto do Pará (MRAE); e\nXIII - eleger e destituir o Secretário-Geral.\nXIV - aprovar a criação e o funcionamento de Câmaras Temáticas, permanentes ou temporários, aos quais poderão ser delegados poderes deliberativos sobre temas específicos a subgrupo de Municípios, nos termos inciso III do parágrafo único do art. 5º desta Lei Complementar.\n§ 1º A delegação da prestação dos serviços públicos será formalizada:\nI - na hipótese do inciso VIII do caput deste artigo, mediante ato administrativo do Secretário-Geral ou, se assim deliberado pelo Colegiado Microrregional, por autoridade municipal;\nII - na hipótese do inciso IX do caput deste artigo, mediante lei ou ato administrativo municipal, no caso de prestação direta isolada, ou por contrato subscrito por autoridade municipal nos demais casos; e\nIII - na hipótese do inciso X do caput deste artigo, mediante resolução do Colegiado Microrregional, no caso de prestação direta regionalizada, ou mediante contrato subscrito pelo Secretário-Geral nas demais hipóteses.\n§ 2º A delegação prevista no inciso X do caput deste artigo poderá se realizar mediante procedimento licitatório promovido pela estrutura administrativa definida na resolução prevista no inciso II do caput deste artigo ou mediante delegação à estrutura de ente federativo integrante da Microrregião de Águas e Esgoto do Pará (MRAE) nos termos de convênio de cooperação.\n§ 3º A autorização prevista no inciso IX do caput deste artigo perderá a eficácia caso o Município interessado não submeta as minutas de edital e de contrato à apreciação do Colegiado Microrregional em até 24 (vinte e quatro) meses, contados da data da referida autorização, as quais deverão estar acompanhadas da documentação da audiência e da consulta pública.\n§ 4º As competências atribuídas ao Colegiado Microrregional previstas neste artigo não poderão ser exercidas para prejudicar o direito adquirido ou o ato jurídico perfeito.\n§ 5º Não se concederá a autorização prevista no inciso IX do caput deste artigo ou se procederá à delegação prevista no inciso XI do caput deste artigo no caso de projetos que estejam em desacordo com o prescrito em legislação, em especial os que considerados prejudiciais à viabilidade econômico-financeira, modicidade tarifária ou universalização de acesso aos serviços.\n§ 6º Na hipótese prevista no inciso XI do caput deste artigo, o Colegiado Microrregional deverá aprovar as minutas de editais e contratos que tenham por objeto a delegação de serviços, podendo dispor complementarmente sobre:\nI - a manutenção ou a alteração dos contratos atualmente existentes, sem prejuízo do pagamento das indenizações eventualmente devidas aos atuais operadores; e/ou\nII - os critérios de repartição dos valores obtidos a título de outorga pela delegação dos serviços.\n§ 7º Havendo serviços interdependentes, deve ser celebrado o respectivo contrato entre os prestadores, na forma prevista no art. 12 da Lei Federal nº 11.445, de 2007.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## DO COMITÊ TÉCNICO\nArt. 8º O Comitê Técnico tem por finalidade:\nI - apreciar previamente as matérias que integram a pauta das reuniões do Colegiado Microrregional, providenciando estudos técnicos que a fundamentem;\nII - assegurar, nos assuntos relevantes, a prévia manifestação do Conselho Participativo; e\nIII - exercer as competências necessárias à gestão da Microrregião de Águas e Esgoto do Pará (MRAE), com exceção das previstas no art. 7º desta Lei Complementar, salvo se lhes tenham sido delegadas pelo Colegiado Microrregional.\n§ 1º O Secretário-Geral será o presidente do Comitê Técnico.\n§ 2º O Comitê Técnico poderá criar Câmaras Temáticas, nas quais poderá haver a participação de técnicos de entidades públicas ou privadas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## SEÇÃO IV\n## DO CONSELHO PARTICIPATIVO E DO CONTROLE SOCIAL\nArt. 9º A participação popular e o controle social serão exercidos por meio do Conselho Participativo, de que dispõe o art. 10 desta Lei Complementar, e das audiências públicas, previstas no art. 12 desta Lei Complementar.\nParágrafo único. São objetivos da participação popular e do controle social na prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário:\nI - garantir à sociedade a participação nos processos de formulação das políticas públicas, de planejamento e avaliação;\nII - assegurar o direito à informação e à transparência; e\nIII - consolidar a participação popular e o controle social como método de gestão e desenvolvimento no ciclo de planejamento e execução da prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São atribuições do Conselho Participativo:\nI - elaborar propostas para apreciação das demais instâncias da Microrregião de Águas e Esgoto do Pará (MRAE);\nII - apreciar matérias relevantes previamente à deliberação do Colegiado Microrregional, em especial às referentes ao planejamento, à escolha do regulador e à prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário;\nIII - propor a constituição de grupos de trabalho;\nIV - convocar audiências e consultas públicas sobre matérias sob sua apreciação; e\nV - escolher, por mais da metade dos votos, 1 (um) de seus membros para coordená-lo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A Microrregião de Águas e Esgoto do Pará (MRAE) estabelecerá em seu Regimento Interno os procedimentos adequados à participação popular, observadas as seguintes regras:\nI - a divulgação dos planos, programas, projetos e propostas, com antecedência mínima de 15 (quinze) dias úteis;\nII - o acesso aos estudos de viabilidade técnica, econômica, financeira e ambiental que fundamentem matérias sob a apreciação da Microrregião de Águas e Esgoto do Pará (MRAE);\nIII - a possibilidade de representação por discordância e de comparecimento à reunião do Comitê Técnico para sustentação; e\nIV - o uso de audiências e de consultas públicas como forma de se assegurar o pluralismo e a transparência.\nParágrafo único. O acesso mencionado no inciso II do caput deste artigo não poderá prejudicar o sigilo ou o acesso restrito a informações em razão de disposição legal ou regulamentar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A Microrregião de Águas e Esgoto do Pará (MRAE), por meio dos órgãos integrantes da sua estrutura de governança, convocará audiências públicas sempre que a relevância da matéria assim o exigir para:\nI - expor suas deliberações;\nII - debater os estudos e planos em desenvolvimento; e/ou\nIII - prestar contas de sua gestão e resultados.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## SEÇÃO V\n## DO SECRETÁRIO-GERAL\nArt. 13. O Secretário-Geral é o representante legal da Microrregião de Águas e Esgoto do Pará (MRAE), cumprindo-lhe dar execução às deliberações do Colegiado Microrregional.\n§ 1º O Secretário-Geral participa, sem direito a voto, de todas as reuniões do Colegiado Microrregional, sendo responsável pelo registro e publicidade de suas atas.\n§ 2º O Secretário-Geral será eleito pelo Colegiado Microrregional dentre os membros do Comitê Técnico.\n§ 3º Vago o cargo de Secretário-Geral ou impedido o seu titular, exercerá interinamente as suas funções servidor designado pelo Secretário de Estado das Cidades e Integração Regional.\n"
+      },
+      "art-0013-a": {
+       "label": "Art. 13-A",
+       "kind": "article",
+       "text": "## Seção VI\n## Das Câmaras Temáticas\nArt. 13-A. As Câmaras Temáticas integram a estrutura de governança da Microrregião de Águas e Esgoto do Pará (MRAE), com poderes deliberativos sobre temas específicos ao\nsubgrupo\nde\nMunicípios\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## integrantes,\n## com\n## a\n## finalidade\n## de\n## exercer descentralizadamente as atribuições do Colegiado Microrregional.\n## § 1º O Município que exerce influência econômica, social e administrativa predominantemente no subgrupo será denominado de Município Metrópole e terá reserva de voto de desempate nas deliberações da respectiva Câmara Temática.\n## § 2º O ato de criação da respectiva Câmara Temática deve dispor, no mínimo, sobre as atribuições delegadas, os Municípios integrantes, o Município Metrópole, o prazo de funcionamento, o número total de votos e o voto equivalente de cada integrante.\n## § 3º O Estado do Pará deve ter entre 30% (trinta por cento) e 35% (trinta e cinco por cento) do número total de votos, sendo que cada Município terá direito a, no mínimo, 1 (um) voto na Câmara Temática, e o Município Metrópole terá o voto de qualidade.\n## § 4º O funcionamento das Câmaras Temáticas será disciplinado em resolução específica, aprovada pelos seus integrantes, aplicando-se, no que couber, as demais disposições relativas ao Colegiado Microrregional, constantes desta Lei Complementar e do Regimento Interno da Microrregião de Águas e Esgoto do Pará (MRAE).\n## CAPÍTULO IV\n## DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 14. Fica o Chefe do Poder Executivo estadual autorizado a celebrar convênio de cooperação entre entes da Federação para que os Municípios paraenses possam se conveniar com microrregiões instituídas por Estados limítrofes, ou que Municípios de Estados limítrofes possam se conveniar com a Microrregião de Águas e Esgoto do Pará (MRAE).\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A Microrregião de Águas e Esgoto do Pará (MRAE) pode ser designada como local de lotação e exercício de servidores estaduais, inclusive de entidades da Administração Pública indireta, de direito público ou privado, sem prejuízo de remuneração e demais vantagens aos servidores designados.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Até que seja editada a resolução prevista no inciso II do art. 7º desta Lei Complementar, as funções de secretaria e suporte administrativo da Microrregião de Águas e Esgoto do Pará (MRAE) serão desempenhadas, como ônus e de forma gratuita, pela Secretaria das Cidades e Integração Regional (SECIR).\nParágrafo único. Enquanto as funções de secretaria e suporte administrativo da Microrregião de Águas e Esgoto do Pará (MRAE) forem desempenhadas pela Secretaria das Cidades e Integração Regional (SECIR), a representação judicial e a atividade de consultoria e assessoramento jurídico da Microrregião de Águas e Esgoto do Pará (MRAE) serão exercidas pela Procuradoria-Geral do Estado do Pará (PGE).\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Enquanto não houver disposição em contrário do Colegiado Microrregional, as funções de regulação e de fiscalização dos serviços públicos de abastecimento de água e de esgotamento sanitário serão desempenhadas pela Agência de Regulação e Controle de Serviços Públicos do Estado do Pará (ARCON-PA) nos Municípios em que, nos 12 (doze) meses anteriores à vigência desta Lei Complementar, não se tenha atribuído o exercício dessas funções para outra entidade de regulação.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O Chefe do Poder Executivo estadual, por meio de decreto, editará o Regimento Interno provisório da Microrregião de Águas e Esgoto do Pará (MRAE).\nParágrafo único. O Regimento Interno provisório deve dispor sobre a convocação, a instalação e o funcionamento do Colegiado Microrregional, inclusive os procedimentos para a elaboração de seu primeiro Regimento Interno.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Os planos referentes aos serviços públicos de abastecimento de água e de esgotamento sanitário, editados pelos Municípios antes da vigência desta Lei Complementar, permanecerão em vigor enquanto não contrariem resoluções do Colegiado Microrregional.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A Microrregião de Águas e Esgoto do Pará (MRAE) criada por esta Lei Complementar, para os fins do art. 15 da Lei Federal nº 14.026, de 15 de julho de 2020, equipara-se à unidade regional de saneamento básico.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Enquanto não for instalado o Comitê Técnico, o Secretário-Geral acumulará as suas funções, e, até que seja constituído o Conselho Participativo, o Comitê Técnico acumulará as suas funções.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Os serviços públicos de abastecimento de água e de esgotamento sanitário deixam de ser função pública de interesse comum das regiões metropolitanas, aglomerações urbanas e microrregiões antes existentes no Estado do Pará.\n"
+      },
+      "art-0022-a": {
+       "label": "Art. 22-A",
+       "kind": "article",
+       "text": "Art. 22-A. Fica criada a Câmara Temática Metropolitana de Belém e Região, com atribuição deliberativa, em caráter permanente, sendo a Capital considerada como Município Metrópole, a ser regulamentada, no prazo de até 180 (cento e oitenta) dias, nos termos do art. 13-A desta Lei Complementar.\n§ 1º As atribuições previstas no art. 7º desta Lei Complementar serão exercidas exclusivamente pela Câmara Temática Metropolitana de Belém e Região em relação aos interesses comuns dos Municípios que a integram.\n§ 2º Nos Municípios integrantes da Câmara Temática Metropolitana de Belém e Região, onde haja Agência Reguladora Municipal criada e instalada nos 12 (doze) meses anteriores à vigência desta Lei Complementar, a regulação e a fiscalização dos serviços serão exercidas dentro da área de sua jurisdição, em regime de cooperação com a Agência de Regulação e Controle de Serviços Públicos do Estado do Pará (ARCONPA), mediante acordo ou convênio de cooperação técnica que disponha sobre a atuação conjunta.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 21 de dezembro de 2023.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.655, DE 21/12/2023 - EDIÇÃO EXTRA\n"
+      }
+     },
+     "note": "Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; Lei Complementar nº 171, de 2023 was altered on 2 date(s) its notes cite, the latest 2024-08-28."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-172",
+   "short": "LC 172/2024",
+   "title": "Lei Complementar nº 172, de 2024 (Altera o art. 3º da Lei Complementar Estadual nº 131, de 16 de abril de 2020.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei172_2024_42136.pdf",
+   "first_law": "lc-2024-172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-08",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei172_2024_42136.pdf",
+     "sha256": "3fb8955f566298c8975deeaefe9c751b985f0f6139b9d6fefb91c1105d7c08f9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 172, DE 5 DE JANEIRO DE 2024.\nAltera e acrescenta dispositivos à Lei Complementar nº 054, de 7 de fevereiro de 2006, que dispõe sobre a reorganização da Defensoria Pública do Estado do Pará e da carreira de seus Membros.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O §9º do art. 3º da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 3º ..................................................... ..................................................................\n§9º O Defensor Público-Geral será substituído em suas faltas, licenças, férias e impedimentos, obedecida a ordem, pelos Subdefensores Públicos-Gerais de Gestão e Institucional, nomeados pelo Defensor Público-Geral dentre os integrantes estáveis da carreira.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 7º da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 7º A Defensoria Pública do Estado do Pará compreende:\nI - Órgãos de Administração Superior:\na) Defensoria Pública-Geral;\nb) Subdefensoria Pública-Geral de Gestão;\nc) Subdefensoria Pública-Geral Institucional;\nd) Conselho Superior da Defensoria Pública;\ne) Corregedoria-Geral da Defensoria Pública;\nII - Órgãos de Atuação:\na) Defensorias Públicas;\nb) Núcleos da Defensoria Pública;\nIII - Órgãos de Execução:\na) Defensores Públicos de Classe Inicial Substitutos;\nb) Defensores Públicos de Classe Inicial Titularizados;\nc) Defensores Públicos de Classe Intermediária;\nd) Defensores Públicos de Classe Final;\ne) Defensores Públicos de Classe Especial.\nIV - Órgão Auxiliar: Ouvidoria-Geral da Defensoria Pública do Estado.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 8º, inciso XXVI da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 8º .................................................... .................................................................\nXXVI - nomear o Subdefensor Público-Geral de Gestão, o Subdefensor Público-Geral Institucional e o Corregedor-Geral;\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica acrescido ao art. 8º da Lei Complementar nº 054, de 7 de fevereiro de 2006, o inciso XXXV, com a seguinte redação:\n\"Art. 8º .................................................... .................................................................\nXXXV - delegar funções administrativas.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O §2º do art. 8º da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 8º ..................................................... ..................................................................\n§2º Ocorrendo a hipótese do parágrafo anterior, exercerá interinamente o cargo de Defensor Público-Geral, o Subdefensor Público-Geral de Gestão até a posse do novo Chefe da Defensoria Pública eleito para complemento do mandato, que ocorrerá no prazo de 30 (trinta) dias contados da vacância, observado, no que couber, o disposto nesta Lei.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Subseção II da Seção I do Capítulo II do Título II da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a ser denominada \"DOS SUBDEFENSORES PÚBLICOS GERAIS\".\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O art. 9º da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 9º O Subdefensor Público-Geral de Gestão e o Subdefensor Público-Geral Institucional, Órgãos da Administração Superior, serão nomeados pelo Defensor Público-Geral, dentre os integrantes estáveis da carreira, maiores de 35 (trinta e cinco) anos.\n§1º Incumbe ao Subdefensor Público-Geral de Gestão:\nI - substituir o Defensor Público-Geral em suas faltas, licenças, férias e impedimentos;\nII - supervisionar o planejamento da Defensoria Pública sobre as normas técnicas de elaboração\ndos\nplanos,\nprogramas,\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## projetos\n## e\n## orçamento,\n## promovendo\n## o acompanhamento de sua execução;\n## III - auxiliar o Defensor Público-Geral nos contatos com autoridades, órgãos públicos e particulares, e com o público em geral, no que concerne a assuntos da Defensoria Pública;\n## IV - supervisionar e acompanhar as atividades administrativas da Defensoria Pública;\n## V - exercer as atribuições que lhe forem delegadas pelo Defensor Público-Geral.\n## §2º Incumbe ao Subdefensor Público-Geral Institucional:\n## I - substituir o Subdefensor Público-Geral de Gestão em suas faltas, licenças, férias e impedimentos;\n## II - auxiliar o Defensor Público-Geral nos assuntos institucionais, em especial na organização e orientação dos órgãos que coordenam e executam a atividade-fim da Defensoria Pública;\n## III - coordenar os concursos para ingresso na carreira de Defensor Público;\n## IV - exercer as atribuições que lhe forem delegadas pelo Defensor PúblicoGeral.\"\nArt. 8º O art. 10, inciso I da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 10. ................................................... .................................................................\nI - como membros natos:\na) Defensor Público-Geral;\nb) Subdefensor Público-Geral de Gestão;\nc) Subdefensor Público-Geral Institucional;\nd) Corregedor-Geral da Defensoria Pública;\ne) Ouvidor-Geral da Defensoria Pública.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O art. 11, inciso XIII da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 11. ................................................... .................................................................\nXIII - dar posse aos Subdefensores Públicos-Gerais do Estado;\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O art. 18, incisos I e II da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"Art. 18. ................................................... .................................................................\nI - NÍVEL DE ASSESSORAMENTO:\na) Gabinete do Defensor Público-Geral;\nb) Núcleo de Planejamento;\nc) Núcleo de Controle Interno.\nII - NÍVEL DE GERÊNCIA SUPERIOR:\na) Diretoria Metropolitana;\nb) Diretoria do Interior;\nc) Escola Superior da Defensoria Pública;\nd) Diretoria de Administração e Finanças;\ne) Diretoria de Inovação e Transformação Tecnológica;\nf) Diretoria de Comunicação Social.\"\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Fica acrescida à Seção II do Capítulo II do Título III da Lei Complementar nº 054, de 7 de fevereiro de 2006, a seguinte Subseção V, composta pelo art. 24-A:\n\"Subseção V Da Diretoria de Inovação e Transformação Tecnológica\n"
+      },
+      "art-0024-a": {
+       "label": "Art. 24-A",
+       "kind": "article",
+       "text": "Art. 24-A. À Diretoria de Inovação e Transformação Tecnológica, diretamente subordinada ao Defensor Público-Geral, compete coordenar, controlar, executar, orientar e acompanhar todas as atividades de inovação e transformação tecnológica, no âmbito de sua competência.\"\nArt. 12. Fica acrescida à Seção II do Capítulo II do Título III da Lei Complementar nº 054, de 7 de fevereiro de 2006, a seguinte Subseção VI, composta pelo art. 24-B:\n\"Subseção VI Da Diretoria de Comunicação Social\n"
+      },
+      "art-0024-b": {
+       "label": "Art. 24-B",
+       "kind": "article",
+       "text": "Art. 24-B. À Diretoria de Comunicação Social, diretamente subordinada ao Defensor Público-Geral, compete coordenar, controlar, executar, orientar e acompanhar todas as atividades de comunicação da Defensoria Pública, no âmbito de sua competência.\"\nArt. 13. Fica alterado o art. 88 da Lei Complementar nº 054, de 7 de fevereiro de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 88. Ficam criados os cargos públicos de provimento em comissão e as funções de confiança, constantes do Anexo III desta Lei.\nParágrafo único. As funções de confiança de Diretor Metropolitano, Diretor do Interior, Diretor da Escola Superior, Coordenador de Núcleo Metropolitano, Coordenador de Núcleo Regional, Coordenador de Políticas e Assessor Especial de Gabinete serão exercidas exclusivamente por membros da carreira de Defensores Públicos e designados pelo Defensor Público-Geral.\"\nArt. 14. Ficam criados no Quadro de Cargos de Provimento em Comissão/ Funções de Confiança da Defensoria Pública:\nI - 01 (uma) função de Subdefensor Público-Geral, padrão FNE-DP02;\nII - 01 (um) cargo de Diretor de Inovação e Transformação Tecnológica, padrão DAS- DP06;\nIII - 01 (um) cargo de Diretor de Comunicação Social, padrão DAS-DP06;\nIV - 05 (cinco) funções de Coordenador de Núcleo Metropolitano, padrão FC-DP04; e\nV - 01 (uma) função de Coordenador de Núcleo Regional, padrão FC-DP04.\nArt. 15. Fica extinto o cargo de Assessor de Comunicação do Quadro de Cargos de Provimento em Comissão da Defensoria Pública.\nArt. 16. O Anexo III da Lei Complementar nº 054, de 7 de fevereiro de 2006, passa a vigorar com a seguinte redação:\n\"ANEXO III CARGOS DE PROVIMENTO EM COMISSÃO/FUNÇÕES DE\nCONFIANÇA\nCARGOS EM\nCOMISSÃO/FUNÇÕES DE\nCONFIANÇA\nQUANTIDA-\nDE\nREFERÊNCIA\nVALOR\nDEFENSOR PÚBLICO-GERAL DO\nESTADO\n1\nFNE-DP01\n26.838,55\nSUBDEFENSOR PÚBLICO-GERAL\nDO ESTADO\n2\nFNE-DP02\n14.869,74\nCORREGEDOR-GERAL\n1\nFNE-DP03\n6.114,20\nOUVIDOR-GERAL DA\nDEFENSORIA PÚBLICA\n1\nDAS-DP06\n6.114,20\nDIRETOR METROPOLITANO\n1\nFC-DP06\n6.114,20\nDIRETOR DO INTERIOR\n1\nFC-DP06\n6.114,20 DIRETOR DA ESCOLA SUPERIOR\n1\nFC-DP06\n6.114,20 DIRETOR DE ADMINISTRAÇÃO E\nFINANÇAS\n1\nDAS-DP06\n6.114,20\nDIRETOR DE INOVAÇÃO E\nTRANSFORMAÇÃO\nTECNOLÓGICA\n1\nDAS-DP06\n6.114,20\nDIRETOR DE COMUNICAÇÃO\nSOCIAL\n1\nDAS-DP06\n6.114,20\nCHEFE DE GABINETE\n1\nDAS-DP06\n6.114,20 COORDENADOR DE NÚCLEO DE\nINFORMÁTICA\n1\nDAS-DP05\n4.585,64\nCOORDENADOR DO NÚCLEO DE\nPLANEJAMENTO\n1\nDAS-DP05\n4.585,64\nCOORDENADOR DE POLÍTICAS CRIMINAIS METROPOLITANO\n1\nFC-DP05\n4.585,64\nCOORDENADOR DE POLÍTICAS\nCÍVEIS METROPOLITANO\n1\nFC-DP05\n4.585,64\nCOORDENADOR DE POLÍTICAS\nCRIMINAIS DO INTERIOR\n1\nFC-DP05\n4.585,64\nCOORDENADOR DE POLÍTICAS\nCIVEIS E DA INFÂNCIA E\nJUVENTUDE DO INTERIOR\n1\nFC-DP05\n4.585,64\nCOORDENADOR DE POLÍTICAS DA INFÂNCIA E JUVENTUDE\nMETROPOLITANO\n1\nFC-DP05\n4.585,64\nASSESSOR ESPECIAL DE\nGABINETE\n2\nFC-DP05\n4.585,64\nCOORDENADOR DE NÚCLEO\nREGIONAL\n13\nFC-DP04\n2.674,96\nCOORDENADOR DE NÚCLEO\nMETROPOLITANO\n13\nFC-DP04\n2.674,96\nCOORDENADOR DO NÚCLEO DE\nCONTROLE INTERNO\n1\nDAS-DP04\n2.674,96\nGERENTE DE GESTÃO DE\nPESSOAS\n1\nDAS-DP04\n2.674,96\nGERENTE DE MATERIAL E\nPATRIMÔNIO\n1\nDAS-DP04\n2.674,96\nGERENTE DE SERVIÇOS\n1\nDAS-DP04\n2.674,96 GERENTE DE DOCUMENTAÇÃO E\nINFORMAÇÃO\n1\nDAS-DP04\n2.674,96\nGERENTE DE PERÍCIAS E\nAVALIAÇÃO\n1\nDAS-DP04\n2.674,96\nGERENTE DE SERVIÇOS\nPSICOSSOCIAL\n1\nDAS-DP04\n2.674,96\nSECRETÁRIO-GERAL DA DIRETORIA METROPOLITANA\n1\nDAS-DP04\n2.674,96\nSECRETÁRIO-GERAL DA\nDIRETORIA DO INTERIOR\n1\nDAS-DP04\n2.674,96 COORDENADOR DE ENSINO E\nPESQUISA\n1\nDAS-DP04\n2.674,96\nCOORDENADOR DE\nADMINISTRAÇÃO\n1\nDAS-DP04\n2.674,96\nCOORDENADOR DE FINANÇAS\n1\nDAS-DP04\n1 2.674,96\nCOORDENADOR DE APOIO\nTÉCNICO\n1\nDAS-DP04\n2.674,96\nASSESSOR NÍVEL I\n5\nDAS-DP04\n2.674,96 GERENTE DE TRANSPORTES\n1\nDAS-DP04\n2.674,96\nSECRETÁRIO DE NÚCLEO\nMETROPOLITANO\n8\nDAS-DP03\n1.375,69\nSECRETÁRIO DE NÚCLEO DO\nINTERIOR\n12\nDAS-DP03\n1.375,69\nSECRETÁRIA DE GABINETE\n2\nDAS-DP03\n1.375,69 SECRETÁRIA DE DIRETORIA\n5\nDAS-DP02\n1.371,61\"\nArt. 17. As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias da Defensoria Pública do Estado do Pará.\nArt. 18. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 5 de janeiro de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.671, DE 08/01/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-01-08; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-173",
+   "short": "LC 173/2024",
+   "title": "Lei Complementar nº 173, de 2024 (Altera dispositivos da Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei173_2024_42316.pdf",
+   "first_law": "lc-2024-173",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-04-09",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei173_2024_42316.pdf",
+     "sha256": "4cd7f5476dac14f2b7d4700e74c8efc4e98c263e6fcf2d78e2d1533e0199d2ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 173, DE 8 DE ABRIL DE 2024.\nAltera dispositivos da Lei Complementar nº 057, de 06 de julho de 2006 (Lei Orgânica do Ministério Público do Estado do Pará).\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o inciso X ao art. 56 da Lei Complementar Estadual nº 057, de 6 de julho de 2006, com a seguinte redação:\n\"Art. 56 .......................................................... ........................................................................\nX - exercer a instância de revisão, para fins de homologação, dos inquéritos policiais ou quaisquer elementos informativos da mesma natureza, na forma do art. 28 do Código de Processo Penal Brasileiro.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 8 de abril de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.775, DE 09/04/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-04-09; in force on its publication."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-174",
+   "short": "LC 174/2024",
+   "title": "Lei Complementar nº 174, de 2024 (Dispõe sobre a elevação de Entrância das Promotorias de Justiça de Ananindeua, Santarém e Marabá.)",
+   "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei174_2024_64914.pdf",
+   "first_law": "lc-2024-174",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-26",
+     "source_url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei174_2024_64914.pdf",
+     "sha256": "8295ea36e63c94bde370e7a46dd7ab81ca32f79ea76c6b946057ef22f873e9a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 174, DE 25 DE JUNHO DE 2024.\nDispõe sobre a elevação de Entrância das Promotorias de Justiça de Ananindeua, Santarém e Marabá.\nA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ estatui e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam elevadas da Segunda para a Terceira Entrância as Promotorias de Justiça e os respectivos cargos de Promotor de Justiça de Ananindeua, Santarém e Marabá.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Aos atuais ocupantes dos cargos de Promotor de Justiça lotados nas Promotorias de Justiça elevadas na forma do art. 1º desta Lei Complementar, é garantido o direito de opção previsto no art. 107, §§ 1º, 2º e 3º da Lei Complementar Estadual nº 057, de 06 de julho de 2006.\nParágrafo único. Os atuais Promotores de Justiça de Segunda Entrância, titulares de Promotorias de Justiça sujeitas à elevação por ocasião da entrada em vigor da presente Lei Complementar, não serão automaticamente promovidos, e continuarão como Promotores de Justiça de Segunda Entrância para todos os fins de direito, titulares de Promotorias de Justiça de Terceira Entrância, até que haja sua efetiva promoção, a ocorrer pelas vias regulamentares.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes desta Lei Complementar correrão à conta das dotações orçamentárias do Ministério Público do Estado do Pará, respeitado o limite total de despesa com pessoal estabelecido na Lei Complementar nº 101, de 04 de maio de 2000 - Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO DO GOVERNO, 25 de junho de 2024.\nHELDER BARBALHO\nGovernador do Estado\nDOE Nº 35.870, DE 26/06/2024.\n"
+      }
+     },
+     "note": "As published in the Diário Oficial do Estado of 2024-06-26; in force on its publication."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the PDF of each act in the Banco de Leis of the Assembleia Legislativa (Assessoria Técnica), the act as published with the Assembleia's notes. An act whose PDF shows no alteration note, that no later Lei Complementar in the Banco de Leis cites next to words of alteration or repeal (\"altera\", \"acrescenta\", \"revoga\", \"passa a vigorar\", ...), whose final article says it takes effect on its publication (\"entra em vigor na data de sua publicação\"), is given as enacted, credited to itself and dated by the Diário Oficial do Estado the PDF names under the signature (\"DOE Nº 36.729, DE 12/08/2026\"). An act whose PDF carries alteration notes (\"*Redação do Inciso II alterada pela Lei Complementar nº 205, de 29 de abril de 2026, publicada no DOE ...\") is given only as its text in force, credited to the publisher and dated by the latest date those notes cite, provided every later Lei Complementar that cites it with words of alteration or repeal is named in its notes. Left out: acts the PDF marks as revoked (\"Legislação REVOGADA pela ...\"), acts touched by a later Lei Complementar their notes do not name, acts taking effect on another day, acts with no Diário Oficial date, and scanned PDFs.",
+  "The text in force leaves out every line and fragment printed in colour (the Assembleia's notes in blue, earlier wordings in red, inline notes such as \"(Redação dada pela Lei Complementar nº 149, de 2022)\"), lines starting \"*\" (notes on vetoes and the notice \"Este texto não substitui o publicado no Diário Oficial do Estado do Pará\") and the letterhead. Veto notes do not date a version. Ordinary laws and Emendas Constitucionais that might bear on a Lei Complementar are not checked.",
+  "One file per Art.; \"000-titulo\" holds the title, the ementa and the enacting formula. Text after the last article (place, date, signatures, the Diário Oficial line) stays with the last article. Tables are one line per PDF line. Paragraphs are rebuilt from the PDF's line layout."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the ALEPA Banco de Leis PDFs."
+ ]
+}
