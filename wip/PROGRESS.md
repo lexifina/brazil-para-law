@@ -19,3 +19,8 @@ Crawl-delay); no challenge; Lei 9.610/1998 art. 8 IV.
 - Checks: check_letters.py (pdftotext -raw, second reader): the PDF's letters and digits must be exactly the record
   interleaved with the set-aside lines; verify_parts_local.py clean before each PUBLISH.
 - fetch.py: one process, >= 3 s apart (server answers in ~5 s, so ~7 s per PDF). PID in my-pids.txt.
+
+State 2026-10-31: all fetched (Constituição + 208 LC PDFs; nothing missing). 142 LCs in, in 20-lc-01..15 (10 each, 15th
+has 2); LC 90/2014 left out (table cells read in another order by pdftotext). Every part letters-checked (143
+versions, 0 failing) and verify_parts_local clean. 10-constituicao + 20-lc-01..08 published (main a8836fa);
+20-lc-09..15 PUBLISHed 2026-10-31. Claim deleted. Next: Emendas Constitucionais (tipo=11), Leis Ordinárias (tipo=3).
