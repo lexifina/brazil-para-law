@@ -452,6 +452,9 @@ def lei_act(r):
 def lei_parts(today, size=50):
     """Parts 30-lei-NNN: the Leis listed, by number, 50 numbers each, counted over the whole list so a part's place
     never moves; a part is written once every Lei in it is judged, and never once published."""
+    if not (CACHE / 'lei-index.json').exists():
+        print('lei list not retrieved yet')
+        return
     recs = lei_records(today)
     nums = sorted({r['n'] for r in recs})
     pos = {n: i for i, n in enumerate(nums)}
