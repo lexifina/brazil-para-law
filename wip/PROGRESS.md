@@ -24,3 +24,14 @@ State 2026-10-31: all fetched (Constituição + 208 LC PDFs; nothing missing). 1
 has 2); LC 90/2014 left out (table cells read in another order by pdftotext). Every part letters-checked (143
 versions, 0 failing) and verify_parts_local clean. 10-constituicao + 20-lc-01..08 published (main a8836fa); all parts on main 3560a01;
 20-lc-09..15 PUBLISHed 2026-10-31. Claim deleted. Next: Emendas Constitucionais (tipo=11), Leis Ordinárias (tipo=3).
+
+## 2026-11-05 20:05 UTC: assembly-runner (gitlaw-scraper-hp-omen, lexifina-75 runner wave; Alan 11-05)
+- Owned by scripts/world-law/assembly-runner (claim, REASSIGNED, gpt-workers/hold-repos). One unattended runner for MG/SP/GO/PA,
+  one request in flight per host through gitlaw_common/fetch_scheduler; supervisor entry "brazil-assembly" (runners.json).
+- Collector: parse.py --only <series> writes the completed parts (new series only; published parts never rewritten) and the
+  runner marks each <part>.PUBLISH.pending; review.py (separate process) runs check_letters.py, a slug/law-key collision check,
+  a shadow build of the new parts + check.py + audit_push, then writes the hash-bound .PUBLISH. autopush publishes.
+- Series: MG lei/ldl/del/dec (30-lei, 32-ldl, 34-del, 40-dec; list = the 10-30 sitemap, kept fixed); SP dl/decreto (35-dl,
+  40-decreto; records added to .cache/index-more.jsonl); GO lei/ld/dec (30-lei, 32-ld, 40-decreto; .cache/<series>-index.json);
+  PA lei (30-lei; .cache/lei-index.json, a Lei is judged only once every later Lei is retrieved).
+- Status: scripts/world-law/assembly-runner/status.json, log runner.log; stop: create assembly-runner/STOP.

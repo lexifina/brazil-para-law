@@ -1,6 +1,6 @@
 """Builds corpus.d parts for Pará from the retrieved ALEPA Banco de Leis PDFs (no network). Private (never published).
 
-    python -X utf8 parse.py --today YYYY-MM-DD [--only constituicao|lc] [--list]
+    python -X utf8 parse.py --today YYYY-MM-DD [--only constituicao|lc|lei] [--list]
 
 The Constituição do Estado do Pará is one PDF compiled by the Assessoria Técnica of the Assembleia Legislativa
 (Word, text layer). The text in force is printed in black; each alteration is marked by a note in blue ("* Inciso III
@@ -308,6 +308,182 @@ def lc_act(r):
     return act, laws
 
 
+LEI_DECISIONS = [
+    'Leis Ordinárias: the PDF of each act in the Banco de Leis of the Assembleia Legislativa, the same rules as the Leis '
+    'Complementares: an act whose PDF shows no alteration note, that no later Lei or Lei Complementar in the Banco de '
+    'Leis cites (by number and year) next to words of alteration or repeal, and that takes effect on its publication, '
+    'is given as enacted, credited to itself and dated by the Diário Oficial the PDF names under the signature; an '
+    'act whose PDF carries alteration notes is given only as its text in force, credited to the publisher and dated by '
+    'the latest date those notes cite, provided every later act that cites it with words of alteration or repeal is '
+    'named in its notes. Left out: acts the PDF marks as revoked, acts touched by a later act their notes do not name, '
+    'acts taking effect on another day, acts with no Diário Oficial date or no date in their title, and scanned PDFs.',
+] + LC_DECISIONS[1:]
+LEI_CITE = re.compile(r'(?i)\bLei(?!\s+Complementar)(?:\s+(?:Estadual|Ordin[áa]ria))?\s*n[º°o.]*\s*0*(\d{1,2}(?:\.\d{3})+|\d+)'
+                      r'(?:\s*/\s*(\d{4}|\d{2})\b|,?\s*de\s[^.;]{0,30}?(\d{4})\b)?')
+LC_CITE = re.compile(r'(?i)Lei Complementar(?: Estadual)?\s*n[º°o.]*\s*0*(\d+)')
+
+
+def read_memo(b):
+    """parse.read(b, split_inline=True), remembered by the PDF's sha256 (.cache/read/), so a rerun over thousands of
+    PDFs reads each only once."""
+    d = CACHE / 'read'
+    d.mkdir(exist_ok=True)
+    p = d / (sha(b) + '.json')
+    if p.exists():
+        x = json.loads(p.read_text(encoding='utf-8'))
+        return [tuple(l) for l in x['lines']], x['aside'], x['notes']
+    lines, aside, notes, _ = read(b, split_inline=True)
+    p.write_text(json.dumps({'lines': lines, 'aside': aside, 'notes': notes}, ensure_ascii=False), encoding='utf-8')
+    return lines, aside, notes
+
+
+def lei_records(today):
+    """The Leis Ordinárias (.cache/lei-index.json, the Banco de Leis list tipo=3), judged like lc_records(). The
+    later acts that may touch a Lei: every later Lei (higher number) and every Lei Complementar of its year or later.
+    A Lei is judged only once every later Lei in the list has been retrieved (or is not served), so a part never
+    changes once written."""
+    idx = json.loads((CACHE / 'lei-index.json').read_text(encoding='utf-8'))
+    recs = []
+    for a in idx:
+        num = int(re.sub(r'\D', '', a['numero']) or 0)
+        b = raw(a['pdf']) if a['pdf'] else None
+        r = {'n': num, 'y': a['ano'], 'pdf': a['pdf'], 'ementa': norm(a['ementa']), 'b': b}
+        gone = a['pdf'] and any(Path(str(CACHE / 'raw' / sha(a['pdf'].encode())) + x).exists() for x in ('.404', '.skip'))
+        if b is None:
+            r['why'] = 'no PDF' if not a['pdf'] or gone else 'not fetched'
+        elif not b.startswith(b'%PDF'):
+            r['why'] = 'not a PDF'
+        else:
+            try:
+                r['lines'], r['aside'], r['notes'] = read_memo(b)
+            except Exception as e:  # noqa: BLE001
+                r['why'] = f'unreadable: {e}'[:120]
+            else:
+                r['text'] = ' '.join(l for _, l in r['lines'])
+                if len(r['text']) < 200:
+                    r['why'] = 'no text layer (scanned)'
+        recs.append(r)
+    recs.sort(key=lambda r: r['n'])
+    citers = [('lei', s['n'], s['y'], s['text'], s['ementa']) for s in recs if 'text' in s]
+    for s in lc_records(today):
+        if 'text' in s:
+            citers.append(('lc', s['n'], s['y'], s['text'], s['ementa']))
+    touches = {}  # (number, year) -> {(kind, number, year)} of acts citing it next to words of alteration or repeal
+    for kind, n, y, text, ementa in citers:
+        for m in LEI_CITE.finditer(text):
+            yr = m.group(2) or m.group(3)
+            if not yr:
+                continue
+            win = text[max(0, m.start() - 250):m.end() + 150]
+            if TOUCH.search(win) or TOUCH.search(ementa) and m.group(0) in ementa:
+                touches.setdefault((int(m.group(1).replace('.', '')), yr), set()).add((kind, n, y))
+    pending = [r['n'] for r in recs if r.get('why') == 'not fetched']
+    for r in recs:
+        if 'why' in r:
+            continue
+        if pending and max(pending) > r['n']:
+            r['why'] = 'a later Lei is not retrieved yet'
+            continue
+        hits = sorted({(k, n) for yr in (r['y'], r['y'][2:]) for k, n, y in touches.get((r['n'], yr), ())
+                       if (k == 'lei' and n > r['n']) or (k == 'lc' and y >= r['y'])})
+        notes = [n for n in r['notes'] if not re.search(r'(?i)n[ãa]o substitui o (texto )?publicado', n)]
+        alts = [n for n in notes if ALTER.search(n) and not re.search(r'(?i)vetad|veto', n)]
+        named = ({('lei', int(m.group(1).replace('.', ''))) for n in notes for m in LEI_CITE.finditer(n)}
+                 | {('lc', int(x)) for n in notes for x in LC_CITE.findall(n)})
+        unnamed = [h for h in hits if h not in named]
+        published = doe_date(r['lines'])
+        vig = re.findall(r'(?i)entra(?:rá)? em vigor[^.;]{0,60}', r['text'])
+        if any(re.search(r'(?i)legisla[çc][ãa]o\s+revogada|lei\s+revogada|revogada (integralmente|totalmente)', n)
+               for n in notes):
+            r['why'] = 'revoked (its PDF says so)'
+        elif unnamed:
+            r['why'] = f'touched later by {unnamed[0][0]} {unnamed[0][1]}, which its notes do not name'
+        elif not published:
+            r['why'] = 'no Diário Oficial date'
+        elif alts:
+            dts = sorted(d for n in alts for d in dates_in(n) if published < d <= today)
+            if not dts:
+                r['why'] = 'altered, no dated note'
+            else:
+                r['from'], r['altered'] = dts[-1], len(set(dts))
+        elif not vig or 'data de sua publica' not in vig[-1] and 'data da publica' not in vig[-1]:
+            r['why'] = 'takes effect otherwise than on publication: ' + (vig[-1][:60] if vig else 'no clause')
+        else:
+            r['from'] = published
+        if 'why' not in r:
+            r['published'] = published
+            m = re.search(r'(?i)\bLEI(?:\s+ORDIN[ÁA]RIA)?\s+N[º°o.]*\s*[\d.]+,?\s+DE\s+(\d{1,2})[º°]?\s+(?:DE\s+)?'
+                          r'([A-ZÇa-zç]+)\s+DE\s+(\d{4})', r['text'][:300])
+            r['enacted'] = (f'{int(m.group(3)):04d}-{MONTHS.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}'
+                            if m and m.group(2).lower() in MONTHS else None)
+            import datetime as dt
+            if not r['enacted']:
+                r['why'] = 'no date in its title'
+            elif r['enacted'][:4] != r['y']:
+                r['why'] = f'the date in its title {r["enacted"]} is not of its listed year {r["y"]}'
+            elif not 0 <= (dt.date.fromisoformat(published) - dt.date.fromisoformat(r['enacted'])).days <= 120:
+                r['why'] = f'Diário Oficial date {published} does not fit the date in its title {r["enacted"]}'
+            elif r['from'] > today:
+                r['why'] = f'takes effect {r["from"]}, after retrieval'
+    return recs
+
+
+def lei_act(r):
+    key = f'lei-{r["y"]}-{r["n"]:05d}'
+    label = f'Lei nº {r["n"]}, de {r["y"]}'
+    laws = {key: {'label': label, 'title': r['ementa'] or label, 'kind': 'law', 'enacted': r['enacted'],
+                  'published': r['published'], 'url': r['pdf'], 'temporary_until': None, 'restores': None,
+                  'note': None}}
+    units = units_of(r['lines'], adt=False)
+    altered = 'altered' in r
+    v = {'from': r['from'], 'source_url': r['pdf'], 'sha256': sha(r['b']), 'units': units}
+    if altered:
+        v['note'] = (f'Text in force as compiled by the Assessoria Técnica of the Assembleia Legislativa do Pará; '
+                     f'{label} was altered on {r["altered"]} date(s) its notes cite, the latest {r["from"]}.')
+    else:
+        v['note'] = f'As published in the Diário Oficial do Estado of {r["published"]}; in force on its publication.'
+    em = r['ementa']
+    act = {'slug': key, 'short': f'Lei {r["n"]}/{r["y"]}',
+           'title': label + (f' ({em})' if em and len(em) < 160 else ''), 'url': r['pdf'],
+           'first_law': None if altered else key, 'earlier_laws': [key] if altered else [], 'versions': [v]}
+    return act, laws
+
+
+def lei_parts(today, size=50):
+    """Parts 30-lei-NNN: the Leis listed, by number, 50 numbers each, counted over the whole list so a part's place
+    never moves; a part is written once every Lei in it is judged, and never once published."""
+    recs = lei_records(today)
+    nums = sorted({r['n'] for r in recs})
+    pos = {n: i for i, n in enumerate(nums)}
+    blocks = {}
+    for r in recs:
+        blocks.setdefault(pos[r['n']] // size, []).append(r)
+    done = 0
+    for k in sorted(blocks):
+        name = f'30-lei-{k + 1:03d}'
+        rs = blocks[k]
+        if (HERE / 'corpus.d' / f'{name}.PUBLISH').exists():
+            done += 1
+            continue
+        if any(r.get('why') in ('not fetched', 'a later Lei is not retrieved yet') for r in rs):
+            continue
+        seen, acts, laws = set(), [], {}
+        for r in rs:
+            if 'why' in r:
+                continue
+            act, l = lei_act(r)
+            if act['slug'] in seen:
+                continue
+            seen.add(act['slug'])
+            acts.append(act); laws.update(l)
+        if acts:
+            part(name, acts, laws, today, LEI_DECISIONS)
+        done += 1
+    import collections
+    print(done, 'Lei parts complete of', len(blocks), collections.Counter(
+        r.get('why', 'in').split(':')[0].split(',')[0] for r in recs).most_common(10))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--today', required=True)
@@ -332,6 +508,9 @@ def main():
                 acts.append(act); laws.update(l)
             print(part(f'20-lc-{n:02d}', acts, laws, a.today, LC_DECISIONS), len(acts), 'acts',
                   [x['slug'] for x in acts][:3], '..')
+        return
+    if a.only == 'lei':
+        lei_parts(a.today)
         return
     if a.only in ('', 'constituicao'):
         act, laws, alter = constituicao(a.today)
