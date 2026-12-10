@@ -135,7 +135,7 @@ DECISIONS = [
     'preamble. Text after the last article (place, date, signatures) stays with the last article. Paragraphs are rebuilt '
     'from the PDF\'s line layout (a blank line, a centred line, an indent or a new Art./§/inciso/alínea starts one).',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the ALEPA Banco de Leis PDFs."]
 
 
